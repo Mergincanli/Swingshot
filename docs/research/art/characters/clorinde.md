@@ -120,7 +120,7 @@ Observation:
 
 Technique:
 - Hair is built from solid clumps, with strand lines and the lighter lock painted on. [inferred]
-- One recreation reports that shine marks painted in the hair textures mask a real-time specular highlight. [breakdown: S4] The white marks in viewer A would fit such a mask shown as plain colour; this is unverified. See candidate C17 in [aesthetics/_candidates.md](../aesthetics/_candidates.md).
+- Highlights: see [Hair highlights](../aesthetics/hair-highlights.md). The white marks in viewer A would fit a painted mask shown as plain colour; this is unverified.
 
 ### 5. Skin: tone, shading bands, rim light
 

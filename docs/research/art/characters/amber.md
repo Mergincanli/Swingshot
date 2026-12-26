@@ -121,7 +121,7 @@ Observation:
 
 Technique:
 - Hair is built from solid clumps, with strand lines and the crown-to-tip gradient painted on. [inferred]
-- One recreation reports that shine marks painted in the hair textures mask a real-time specular highlight. [breakdown: S4] Another shows the highlight only where the hair is lit and trims it at the sides with a view-dependent term. [breakdown: S3] Neither is observed on Amber.
+- Highlights: see [Hair highlights](../aesthetics/hair-highlights.md).
 
 ### 5. Skin: tone, shading bands, rim light
 

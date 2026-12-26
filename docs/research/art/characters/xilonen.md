@@ -120,7 +120,7 @@ Observation:
 
 Technique:
 - Hair is built from solid clumps, with braids modelled as geometry and strand lines and the colour gradient painted on. [inferred]
-- One recreation reports that shine marks painted in the hair textures mask a real-time specular highlight. [breakdown: S4] If the flat marks on her hair are such shine marks, they would be part of that system; this is unverified.
+- Highlights: see [Hair highlights](../aesthetics/hair-highlights.md). If the flat marks on her hair are painted shine marks, they would be part of that system; this is unverified.
 
 ### 5. Skin: tone, shading bands, rim light
 
