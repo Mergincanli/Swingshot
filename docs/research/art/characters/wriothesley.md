@@ -171,7 +171,7 @@ Observation:
 - Boots: navy, from the knee down, with a dark red V-shaped stripe at the top, rows of straps with silver buckles and pointed tabs down the sides and back, and a thick treaded sole with a silver plate at the toe. [viewer: B front, B side, A Footwear]
 - How pieces end: every edge is marked by contrast. The jacket sleeves end in spikes with a red line, the coat in red piping and studded cuffs, the boots in a red stripe and a silver toe plate, the collar in fur. [viewer: B front, B back]
 
-Technique: Large forms, spikes, studs, chains and straps are geometry. [inferred] Seams, stitches and quilting lines: see [Painted lines and fold shapes](../aesthetics/painted-lines-and-fold-shapes.md). Whether the tears in the arm wraps are cut-outs in the texture or modelled is unverified; a close-up of a forearm would resolve it.
+Technique: Large forms, trims and how pieces end: see [Ornament and garment edges](../aesthetics/ornament-and-garment-edges.md). Seams, stitches and quilting lines: see [Painted lines and fold shapes](../aesthetics/painted-lines-and-fold-shapes.md). Whether the tears in the arm wraps are cut-outs in the texture or modelled is unverified; a close-up of a forearm would resolve it.
 
 ### 8. Detail and ornament
 
@@ -191,7 +191,7 @@ Observation:
 - Metal is silver throughout; the only gold is the frame of the round gem. [viewer: B front, B back]
 - Silver pieces carry three or four flat tones, one per facet. [viewer: A Face, B back]
 
-Technique: Chains, studs, spikes and buckles are simple faceted geometry with one flat tone per facet. [inferred] Which emblems are raised and which are only painted is unverified; a close-up at a raking angle would resolve it.
+Technique: How ornament is built: see [Ornament and garment edges](../aesthetics/ornament-and-garment-edges.md). Which emblems are raised and which are only painted is unverified; a close-up at a raking angle would resolve it.
 
 ### 9. Materials
 

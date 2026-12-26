@@ -163,7 +163,7 @@ Observation:
 - Boots: near-black and tall, ending in heavy shoes with a pale gold double band at the ankle and silver-white plates at heel and sole. [viewer: A Front, A Footwear]
 - How pieces end: every edge is marked by contrast. Coat, collar, cuff, cape and belt pouch are all piped in pale gold; the cape, the mantle and the boot tops end in dark fur or feather shapes. [viewer: A Front, A Back]
 
-Technique: Large forms, armour plates, studs, cords and tassels are geometry. [inferred] Lattice lines and line art: see [Painted lines and fold shapes](../aesthetics/painted-lines-and-fold-shapes.md). Whether the fur and feather bands are solid pointed shapes or flat cut-out pieces is unverified; a close-up would resolve it.
+Technique: Large forms, trims and how pieces end: see [Ornament and garment edges](../aesthetics/ornament-and-garment-edges.md). Lattice lines and line art: see [Painted lines and fold shapes](../aesthetics/painted-lines-and-fold-shapes.md). Whether the fur and feather bands are solid pointed shapes or flat cut-out pieces is unverified; a close-up would resolve it.
 
 ### 8. Detail and ornament
 
@@ -178,7 +178,7 @@ Observation:
 - Gems: small. A violet gem on the left forearm armour and pale blue rhombi on the cape. [viewer: A 3/4 Back, A Back]
 - Pale gold pieces carry two or three flat tones, one per facet. [viewer: A Face]
 
-Technique: Plates, studs, drops and clasps are simple faceted geometry with one flat tone per facet. [inferred] Which line art is raised and which is only painted is unverified; a close-up at a raking angle would resolve it.
+Technique: How ornament is built: see [Ornament and garment edges](../aesthetics/ornament-and-garment-edges.md). Which line art is raised and which is only painted is unverified; a close-up at a raking angle would resolve it.
 
 ### 9. Materials
 
