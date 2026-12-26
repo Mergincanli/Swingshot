@@ -132,7 +132,7 @@ Observation:
 - Soft darker lines mark the spine and shoulder blades on the bare back. [viewer: B back] Whether they are painted or come from the viewer's lighting is unverified.
 - Shading bands and rim light: Not observable. In-game shots in direct sun and in shade would resolve it.
 
-Technique: Knee strokes, thigh diamonds and speckles are painted in the skin texture. [inferred] Shading: see [Shadow colour and self-shadowing](../aesthetics/shadow-colour-and-self-shadowing.md).
+Technique: Knee strokes, thigh diamonds and speckles are painted in the skin texture. [inferred] Shading: see [Shadow colour and self-shadowing](../aesthetics/shadow-colour-and-self-shadowing.md). Rim light: see [Rim light](../aesthetics/rim-light.md).
 
 ### 6. Outlines and inner lines
 
