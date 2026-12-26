@@ -66,7 +66,7 @@ Observation:
 - The legs are slim and read as one smooth shape from skirt to ankle, ending in ankle boots with a wide white cuff and a thin high heel. [viewer: A Front, B side]
 - The outfit front capture shows the arms lowered; every other view shows them in bind pose. [viewer: B outfit front, B front]
 
-Technique: Proportions belong to the mesh. [inferred] The developer describes character models as built from three-view drawings to shared standards for tessellation, topology and textures. [official: S1]
+Technique: How proportions are made, and how this build compares with the others: see [Body build](../aesthetics/body-build.md).
 
 ### 2. Head and face construction
 
@@ -84,7 +84,7 @@ Observation:
 - Face shading: Not observable. In-game face shots lit from the front and from the side would resolve it.
 
 Technique:
-- Brows, lash bands, lip line and the nose dot are painted in the face texture. [inferred]
+- Face surface, brows, lip line and nose dot: see [Face construction](../aesthetics/face-construction.md).
 - The developer says faces use a dedicated shadow mask that responds to light direction, because standard shading could not give the wanted face. [official: S1] Two recreations describe it as a face shadow texture [breakdown: S3] and a custom face light map. [breakdown: S4]
 
 ### 3. Eyes
@@ -99,7 +99,7 @@ Observation:
 - Each iris has one white crescent at the bottom centre, sitting on the pink band. It is in the same place in both eyes and unchanged across three camera angles and both viewers. [viewer: A Face, A 1/4 Face, A 3/4 Face, B front]
 - The iris is about 17 px wide in the largest view, so pupil shape and finer detail are Not observable. An in-game face close-up would resolve it.
 
-Technique: Iris, lashes and highlight are painted in a texture, since the highlight does not move with the viewer's camera. [inferred] Whether the game shades the eyes or adds a moving highlight: Not observable. In-game face close-ups from two angles would resolve it.
+Technique: How the iris, lashes and highlights are built: see [Eyes](../aesthetics/eyes.md). Whether the game shades the eyes or adds a moving highlight: Not observable. In-game face close-ups from two angles would resolve it.
 
 ### 4. Hair: shape language, clumps, highlight, shadow
 
@@ -119,7 +119,7 @@ Observation:
 - Highlight shape, shadow tone and whether the highlight moves with the camera: Not observable. Two in-game hair close-ups from different camera heights, in daylight, would resolve it.
 
 Technique:
-- Hair is built from solid clumps, with strand lines and the lighter lock painted on. [inferred]
+- Cap, locks, strand lines and the lighter lock: see [Hair construction](../aesthetics/hair-construction.md).
 - One recreation reports that shine marks painted in the hair textures mask a real-time specular highlight. [breakdown: S4] The white marks in viewer A would fit such a mask shown as plain colour; this is unverified. See candidate C17 in [aesthetics/_candidates.md](../aesthetics/_candidates.md).
 
 ### 5. Skin: tone, shading bands, rim light
@@ -170,7 +170,7 @@ Observation:
 - Boots: ankle boots with a near-black pointed toe section, a white upper section with gold studs, a wide folded white cuff with a gold ornament on its outer side, and a thin gold heel and gold sole edge. [viewer: A Footwear, B side]
 - How pieces end: every edge is marked by contrast. The banner ends in a gold border and tassels, the sleeves in white cuffs with a gold band, the cape in dark knot shapes over a brighter lining, the skirt slit in a blue lining, the boots in a white cuff and gold trim. No edge is frayed or faded. [viewer: B outfit front, B front, B back]
 
-Technique: Large forms, trims, drops and tassels are geometry. [inferred] Seams, patterns and painted folds: see [Painted lines and fold shapes](../aesthetics/painted-lines-and-fold-shapes.md). Whether the crossed straps on the corset panel are modelled or painted is unverified; a close-up at a raking angle would resolve it.
+Technique: Large forms, trims and how pieces end: see [Ornament and garment edges](../aesthetics/ornament-and-garment-edges.md). Seams, patterns and painted folds: see [Painted lines and fold shapes](../aesthetics/painted-lines-and-fold-shapes.md). Whether the crossed straps on the corset panel are modelled or painted is unverified; a close-up at a raking angle would resolve it.
 
 ### 8. Detail and ornament
 
@@ -188,7 +188,7 @@ Observation:
 - A gold diamond stud sits at the back of the right garter; the banner hides the left one. [viewer: B back]
 - Gold pieces carry two or three flat tones, one per facet. [viewer: B outfit front, B back]
 
-Technique: Drops, studs, beads and tassels are simple faceted geometry with one flat tone per facet. [inferred] Which emblems are raised and which are only painted is unverified; a close-up at a raking angle would resolve it.
+Technique: How ornament is built: see [Ornament and garment edges](../aesthetics/ornament-and-garment-edges.md). Which emblems are raised and which are only painted is unverified; a close-up at a raking angle would resolve it.
 
 ### 9. Materials
 
