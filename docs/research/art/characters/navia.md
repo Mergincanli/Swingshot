@@ -202,7 +202,7 @@ Observation:
 - The long sleeves and the glove read as a warm brown-black, about `#4E4841`, against the neutral near-black of the hat, about `#343337`. [viewer: B front] A community description calls the glove sheer. [community: S6] Whether skin shows through it in-game: Not observable.
 - The inner face of the skirt tails reads differently in each viewer: a yellow that fades to cream in viewer A, a dull khaki, about `#937753`, in viewer B. [viewer: A Front, B front] Both are the viewers' own shading of a surface turned away from their light.
 
-Technique: Unverified. One recreation describes metal as a matcap combined with a real-time specular term [breakdown: S4]; the other uses a matcap-style gradient lookup driven by the view and light directions. [breakdown: S3] Neither covers lace or sheer cloth.
+Technique: Unverified in-game. How recreations shade metal: see [Palette and metal colour](../aesthetics/palette-and-metal-colour.md). Neither S3 nor S4 covers lace or sheer cloth.
 
 ### 10. Colour
 
@@ -239,7 +239,7 @@ Observation: Base colours were sampled from B front, B side and B back, the more
 - Viewer A, sampled as a check, agrees within a few percent: skin `#E8DDD3`, hat `#3D3D44`, boots `#423D39`, white `#DDDCDD`, lit hair `#E8CC9E`. [viewer: A Front]
 - Lit tone and shadow tone per colour: Not observable. In-game shots of the same pose in direct sun and in shade would resolve it.
 
-Technique: Each material region holds one flat base colour in the texture, with painted darker shapes at ruffles and tier edges. [inferred] One recreation reports that the game sets shadow colours per character with shadow ramps. [breakdown: S4] Unverified on Navia.
+Technique: Flat base colours: see [Palette and metal colour](../aesthetics/palette-and-metal-colour.md). Painted darker shapes sit at ruffles and tier edges. [inferred] One recreation reports that the game sets shadow colours per character with shadow ramps. [breakdown: S4] Unverified on Navia.
 
 ### 11. Weapon
 
