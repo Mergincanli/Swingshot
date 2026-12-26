@@ -57,7 +57,7 @@ Characters checked so far: Amber, Xilonen, Clorinde, Navia, Zhongli, Wriothesley
 ## C4. Eye highlights are painted and placed the same way in both eyes
 
 - Side: shape
-- Outcome: open
+- Outcome: promoted to [eyes.md](eyes.md). The placement holds. "Painted" is disputed: two sources that opened the models found the highlights as separate geometry
 - Holds for: 4 of 7
 - Amber: Holds. Two highlights per iris, on the same side in both eyes. [viewer: A Face, A 1/4 Face, A 3/4 Face] [doc: amber, axis 3]
 - Xilonen: Holds. One highlight per iris, at the top centre of both. [viewer: A Face, A 1/4 Face, A 3/4 Face] [doc: xilonen, axis 3]
@@ -200,7 +200,7 @@ Characters checked so far: Amber, Xilonen, Clorinde, Navia, Zhongli, Wriothesley
 ## C15. Eye recipe: thick upper lash band with a wing and one upward spike, iris darker at the top, grey band on the white
 
 - Side: shape
-- Outcome: open
+- Outcome: promoted to [eyes.md](eyes.md), with the upward spike as a common trait of the women, not a rule
 - Holds for: 3 of 7, and 4 in part
 - Amber: Holds. [viewer: A Face, B front] [doc: amber, axis 3]
 - Xilonen: Holds, with lashes in two colours and a slit pupil. [viewer: A Face, B front] [doc: xilonen, axis 3]

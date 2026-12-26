@@ -97,7 +97,7 @@ Observation:
 - No separate white highlight can be made out. The pale crescent sits in the same place in both eyes. [viewer: A Face]
 - The iris is about 12 px wide in the largest view, so pupil shape and finer detail are Not observable. An in-game face close-up would resolve it.
 
-Technique: Iris and lashes are painted in a texture. [inferred] Whether the game shades the eyes or adds a moving highlight: Not observable. In-game face close-ups from two angles would resolve it.
+Technique: How the iris, lashes and highlights are built: see [Eyes](../aesthetics/eyes.md). Whether the game shades the eyes or adds a moving highlight: Not observable. In-game face close-ups from two angles would resolve it.
 
 ### 4. Hair: shape language, clumps, highlight, shadow
 

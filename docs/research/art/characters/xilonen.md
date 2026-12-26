@@ -101,7 +101,7 @@ Observation:
 - The eye opening is flat: its height is about 0.35 of the eye's width. [viewer: A Face]
 - The iris is about 20 px wide in the largest view, so finer detail is Not observable. An in-game face close-up would resolve it.
 
-Technique: Iris, lashes and highlight are painted in a texture, since the highlight does not move with the viewer's camera. [inferred] Whether the game shades the eyes or adds a moving highlight: Not observable. In-game face close-ups from two angles would resolve it.
+Technique: How the iris, lashes and highlights are built: see [Eyes](../aesthetics/eyes.md). Whether the game shades the eyes or adds a moving highlight: Not observable. In-game face close-ups from two angles would resolve it.
 
 ### 4. Hair: shape language, clumps, highlight, shadow
 

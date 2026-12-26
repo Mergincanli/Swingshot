@@ -99,7 +99,7 @@ Observation:
 - Each iris has one white crescent at the bottom centre, sitting on the pink band. It is in the same place in both eyes and unchanged across three camera angles and both viewers. [viewer: A Face, A 1/4 Face, A 3/4 Face, B front]
 - The iris is about 17 px wide in the largest view, so pupil shape and finer detail are Not observable. An in-game face close-up would resolve it.
 
-Technique: Iris, lashes and highlight are painted in a texture, since the highlight does not move with the viewer's camera. [inferred] Whether the game shades the eyes or adds a moving highlight: Not observable. In-game face close-ups from two angles would resolve it.
+Technique: How the iris, lashes and highlights are built: see [Eyes](../aesthetics/eyes.md). Whether the game shades the eyes or adds a moving highlight: Not observable. In-game face close-ups from two angles would resolve it.
 
 ### 4. Hair: shape language, clumps, highlight, shadow
 
