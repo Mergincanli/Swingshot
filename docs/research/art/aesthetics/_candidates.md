@@ -44,7 +44,7 @@ Characters checked so far: Amber, Xilonen, Clorinde, Navia, Zhongli, Wriothesley
 ## C3. The face is nearly featureless geometry, shaded by a light-direction mask
 
 - Side: shape for the geometry, rendering for the mask
-- Outcome: open
+- Outcome: rendering half promoted to [face-shading.md](face-shading.md); shape half open
 - Holds for: 7 of 7 for the geometry; 0 of 7 for the mask
 - Amber: Holds for the geometry. [viewer: A Face] [doc: amber, axis 2] The mask is Not observable; the developer describes it. [official: [Famitsu's report of the GDC 2021 talk](https://www.famitsu.com/news/202107/23228135.html)]
 - Xilonen: Holds for the geometry, with slightly raised lips. [viewer: A Face] [doc: xilonen, axis 2] The mask is Not observable.
