@@ -119,7 +119,7 @@ Observation:
 - Highlight shape, shadow tone and whether the highlight moves with the camera: Not observable. Two in-game hair close-ups from different camera heights, in daylight, would resolve it.
 
 Technique:
-- Hair is built from solid clumps, with braids modelled as geometry and strand lines and the colour gradient painted on. [inferred]
+- Cap, locks, braids, strand lines and the colour shift: see [Hair construction](../aesthetics/hair-construction.md).
 - One recreation reports that shine marks painted in the hair textures mask a real-time specular highlight. [breakdown: S4] If the flat marks on her hair are such shine marks, they would be part of that system; this is unverified.
 
 ### 5. Skin: tone, shading bands, rim light

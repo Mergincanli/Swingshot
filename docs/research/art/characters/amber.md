@@ -121,7 +121,7 @@ Observation:
 - In-game the hair reads as a dark wine-brown, about `#5A2D3A`, redder and more saturated than the viewers' base colour. [shot: ingame-front]
 
 Technique:
-- Hair is built from solid clumps, with strand lines and the crown-to-tip gradient painted on. [inferred]
+- Cap, locks, strand lines and the colour shift: see [Hair construction](../aesthetics/hair-construction.md).
 - One recreation reports that shine marks painted in the hair textures mask a real-time specular highlight. [breakdown: S4] Another shows the highlight only where the hair is lit and trims it at the sides with a view-dependent term. [breakdown: S3] Neither is observed on Amber.
 
 ### 5. Skin: tone, shading bands, rim light

@@ -20,3 +20,4 @@ Every doc in `docs/research/art/`, one row each. Add or update the row whenever 
 | [aesthetics/face-construction.md](aesthetics/face-construction.md) | aesthetics | draft | Established | 2026-12-26 |
 | [aesthetics/eyes.md](aesthetics/eyes.md) | aesthetics | draft | Established | 2026-12-26 |
 | [aesthetics/ornament-and-garment-edges.md](aesthetics/ornament-and-garment-edges.md) | aesthetics | draft | Established | 2026-12-26 |
+| [aesthetics/hair-construction.md](aesthetics/hair-construction.md) | aesthetics | draft | Established | 2026-12-26 |
