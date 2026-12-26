@@ -135,7 +135,7 @@ Observation:
 - A nail on the left hand is painted pale blue. [viewer: B front]
 - Shading bands and rim light: Not observable. In-game shots in direct sun and in shade would resolve it.
 
-Technique: Unverified. See candidates C9, C10 and C12 in [aesthetics/_candidates.md](../aesthetics/_candidates.md).
+Technique: Shading: see [Shadow colour and self-shadowing](../aesthetics/shadow-colour-and-self-shadowing.md). Rim light: unverified. See candidate C12 in [aesthetics/_candidates.md](../aesthetics/_candidates.md).
 
 ### 6. Outlines and inner lines
 
@@ -239,7 +239,7 @@ Observation: Base colours were sampled from B front, B side and B back, the more
 - Viewer A, sampled as a check, agrees within a few percent: skin `#E8DDD3`, hat `#3D3D44`, boots `#423D39`, white `#DDDCDD`, lit hair `#E8CC9E`. [viewer: A Front]
 - Lit tone and shadow tone per colour: Not observable. In-game shots of the same pose in direct sun and in shade would resolve it.
 
-Technique: Each material region holds one flat base colour in the texture, with painted darker shapes at ruffles and tier edges. [inferred] One recreation reports that the game sets shadow colours per character with shadow ramps. [breakdown: S4] Unverified on Navia.
+Technique: Each material region holds one flat base colour in the texture, with painted darker shapes at ruffles and tier edges. [inferred] Shadow colours: see [Shadow colour and self-shadowing](../aesthetics/shadow-colour-and-self-shadowing.md).
 
 ### 11. Weapon
 

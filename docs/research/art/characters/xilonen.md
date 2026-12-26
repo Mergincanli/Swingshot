@@ -132,7 +132,7 @@ Observation:
 - Soft darker lines mark the spine and shoulder blades on the bare back. [viewer: B back] Whether they are painted or come from the viewer's lighting is unverified.
 - Shading bands and rim light: Not observable. In-game shots in direct sun and in shade would resolve it.
 
-Technique: Knee strokes, thigh diamonds and speckles are painted in the skin texture. [inferred] Shading: unverified. See candidates C9 and C10 in [aesthetics/_candidates.md](../aesthetics/_candidates.md).
+Technique: Knee strokes, thigh diamonds and speckles are painted in the skin texture. [inferred] Shading: see [Shadow colour and self-shadowing](../aesthetics/shadow-colour-and-self-shadowing.md).
 
 ### 6. Outlines and inner lines
 
@@ -230,7 +230,7 @@ Observation: Base colours were sampled from B front and B back, the more evenly 
 - Iris and braid-pink values were not sampled: Not observable at this size. A close-up would resolve it.
 - Lit tone and shadow tone per colour: Not observable. In-game shots of the same pose in direct sun and in shade would resolve it.
 
-Technique: Each material region holds one flat base colour in the texture; the hair gradient is painted. [inferred] One recreation reports that the game sets shadow colours per character with shadow ramps. [breakdown: S4] Unverified on Xilonen.
+Technique: Each material region holds one flat base colour in the texture; the hair gradient is painted. [inferred] Shadow colours: see [Shadow colour and self-shadowing](../aesthetics/shadow-colour-and-self-shadowing.md).
 
 ### 11. Weapon
 

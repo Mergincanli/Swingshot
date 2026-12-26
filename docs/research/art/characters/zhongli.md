@@ -127,7 +127,7 @@ Observation:
 - Skin takes about 2% of the figure's area from the front. [viewer: B front]
 - Shading bands and rim light: Not observable. In-game shots in direct sun and in shade would resolve it.
 
-Technique: Unverified. See candidates C9, C10 and C12 in [aesthetics/_candidates.md](../aesthetics/_candidates.md).
+Technique: Shading: see [Shadow colour and self-shadowing](../aesthetics/shadow-colour-and-self-shadowing.md). Rim light: unverified. See candidate C12 in [aesthetics/_candidates.md](../aesthetics/_candidates.md).
 
 ### 6. Outlines and inner lines
 
@@ -229,7 +229,7 @@ Observation: Base colours were sampled from B front and B back, the more evenly 
 - Iris values were not sampled: Not observable at this size. A close-up would resolve it.
 - Lit tone and shadow tone per colour: Not observable. In-game shots of the same pose in direct sun and in shade would resolve it.
 
-Technique: Each material region holds one flat base colour in the texture; the hair's colour change and the sleeve's shift from dark to warm brown are painted. [inferred] One recreation reports that the game sets shadow colours per character with shadow ramps. [breakdown: S4] Unverified on Zhongli.
+Technique: Each material region holds one flat base colour in the texture; the hair's colour change and the sleeve's shift from dark to warm brown are painted. [inferred] Shadow colours: see [Shadow colour and self-shadowing](../aesthetics/shadow-colour-and-self-shadowing.md).
 
 ### 11. Weapon
 
