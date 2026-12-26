@@ -199,7 +199,7 @@ Observation:
 - How cloth, fur, silver, the wraps and the gems respond to light: Not observable. In-game close-ups of the chest emblem, a chain, the belt buckle, the fur collar and the round gem in direct sun, from two camera angles, would resolve it.
 - The viewers show only the painting underneath. Silver is painted in three or four flat greys per piece, each gem in lighter and darker facets, and the fur in two or three flat greys with darker lines. [viewer: A Face, B back]
 
-Technique: Unverified. One recreation describes metal as a matcap combined with a real-time specular term [breakdown: S4]; the other uses a matcap-style gradient lookup driven by the view and light directions. [breakdown: S3] Neither covers fur.
+Technique: Unverified in-game. How recreations shade metal: see [Palette and metal colour](../aesthetics/palette-and-metal-colour.md). Neither S3 nor S4 covers fur.
 
 ### 10. Colour
 
@@ -233,7 +233,7 @@ Observation: Base colours were sampled from B front and B back, the more evenly 
 - The grey of the lighter hair locks and the gold of the gem frame were not sampled: Not observable at this size. A close-up would resolve it.
 - Lit tone and shadow tone per colour: Not observable. In-game shots of the same pose in direct sun and in shade would resolve it.
 
-Technique: Each material region holds one flat base colour in the texture, with a few painted darker shapes. [inferred] One recreation reports that the game sets shadow colours per character with shadow ramps. [breakdown: S4] Unverified on Wriothesley.
+Technique: Flat base colours: see [Palette and metal colour](../aesthetics/palette-and-metal-colour.md). A few darker shapes are painted. [inferred] One recreation reports that the game sets shadow colours per character with shadow ramps. [breakdown: S4] Unverified on Wriothesley.
 
 ### 11. Weapon
 

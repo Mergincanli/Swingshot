@@ -83,7 +83,7 @@ Characters checked so far: Amber, Xilonen, Clorinde, Navia, Zhongli, Wriothesley
 ## C6. Gold metal is a desaturated khaki with flat facets
 
 - Side: shape
-- Outcome: open
+- Outcome: promoted to [palette-and-metal-colour.md](palette-and-metal-colour.md)
 - Holds for: 6 of 7
 - Amber: Holds. About `#BFAB86`. [viewer: B outfit front] [doc: amber, axes 8 and 10]
 - Xilonen: Holds. About `#AB9873`. [viewer: B front] [doc: xilonen, axes 8 and 10]
@@ -109,13 +109,13 @@ Characters checked so far: Amber, Xilonen, Clorinde, Navia, Zhongli, Wriothesley
 ## C8. Palette: dark low-saturation base, one saturated colour, white, small gold accent
 
 - Side: shape
-- Outcome: open
+- Outcome: promoted to [palette-and-metal-colour.md](palette-and-metal-colour.md)
 - Holds for: 3 of 7, and 3 in part
 - Amber: Holds. [viewer: B front] [doc: amber, axis 10]
 - Xilonen: Breaks. Skin is the largest area and several saturated hues sit side by side. [viewer: B front, A Front] [doc: xilonen, axis 10]
 - Clorinde: Holds. A charcoal and navy base, one blue-violet family at 38–48% saturation, white, and gold at 8% of the front view. Gold rises to 16% from behind, and sheer tights add a fifth tone. [viewer: B front, B back] [doc: clorinde, axis 10]
 - Navia: Holds. A base of near-black, brown-black and navy, one yellow at 54–57% saturation, white, and gold. The yellow sits mostly behind the figure, and pale blonde hair is a second large light area. [viewer: B front, B back] [doc: navia, axis 10]
-- Zhongli: Holds in part. A dark base, white and pale gold are there; the colour family is brown at low to medium saturation, and the saturated amber stays under 2% of the area. [viewer: B front, B back] [doc: zhongli, axis 10]
+- Zhongli: Holds in part. A dark base, white and pale gold are there; the colour family is brown at low to medium saturation, and the saturated amber takes at most about 2% of the area. [viewer: B front, B back] [doc: zhongli, axis 10]
 - Wriothesley: Holds in part. A dark base and one dark red are there; there is no white and almost no gold. Light grey and silver take their places. [viewer: B front, B back] [doc: wriothesley, axis 10]
 - Valeriy: Holds in part. A dark base, one violet, white and gold are there; the violet is low in saturation and the gold is 11% of the front view and 16% of the back, not a small accent. [viewer: A Front, A Back] [doc: valeriy, axis 10]
 
@@ -213,7 +213,7 @@ Characters checked so far: Amber, Xilonen, Clorinde, Navia, Zhongli, Wriothesley
 ## C16. No pure black; the darkest values sit at about 20–25%
 
 - Side: shape
-- Outcome: open
+- Outcome: promoted to [palette-and-metal-colour.md](palette-and-metal-colour.md)
 - Holds for: 5 of 7, and 2 in part
 - Amber: Holds. Darkest areas at 20–24% value, mostly leaning red. [viewer: B front] [doc: amber, axis 10]
 - Xilonen: Holds. Darkest areas at 20–25% value, close to neutral. [viewer: B front, A Front] [doc: xilonen, axis 10]

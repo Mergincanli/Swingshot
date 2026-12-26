@@ -186,7 +186,7 @@ Observation:
 - How cloth, plate armour, fur and the sash respond to light: Not observable. In-game close-ups of the armour shoulder, the chest ornament, the cape's fur hem and the sash in direct sun, from two camera angles, would resolve it.
 - The sheet shows only the painting underneath, under its own lighting. The armour is painted in a few flat greys per plate, and the pale gold in two or three flat tones per piece. [viewer: A Face, A 3/4 Back Detail]
 
-Technique: Unverified. One recreation describes metal as a matcap combined with a real-time specular term [breakdown: S4]; the other uses a matcap-style gradient lookup driven by the view and light directions. [breakdown: S3] Neither covers fur.
+Technique: Unverified in-game. How recreations shade metal: see [Palette and metal colour](../aesthetics/palette-and-metal-colour.md). Neither S3 nor S4 covers fur.
 
 ### 10. Colour
 
@@ -216,7 +216,7 @@ Observation: Base colours were sampled from viewer A, the only viewer for this c
 - The sash's red stripe and the iris were not sampled: Not observable at this size. A close-up would resolve it.
 - Lit tone and shadow tone per colour: Not observable. In-game shots of the same pose in direct sun and in shade would resolve it.
 
-Technique: Each material region holds one flat base colour in the texture. [inferred] One recreation reports that the game sets shadow colours per character with shadow ramps. [breakdown: S4] Unverified on Valeriy.
+Technique: Flat base colours: see [Palette and metal colour](../aesthetics/palette-and-metal-colour.md). One recreation reports that the game sets shadow colours per character with shadow ramps. [breakdown: S4] Unverified on Valeriy.
 
 ### 11. Weapon
 

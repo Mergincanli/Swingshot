@@ -194,7 +194,7 @@ Observation:
 - The viewers show only the painting underneath. Gold is painted in two or three flat tones per piece, each gem in lighter and darker amber facets, and each shoulder plate in a few flat greys. [viewer: A Face, B front, B back]
 - The forearm swirls are lighter than the cloth round them and sit in the same place in both viewers, so they are painted pattern, not a lighting effect of one viewer. [viewer: A Front, B front]
 
-Technique: Unverified. One recreation describes metal as a matcap combined with a real-time specular term [breakdown: S4]; the other uses a matcap-style gradient lookup driven by the view and light directions. [breakdown: S3]
+Technique: Unverified in-game. How recreations shade metal: see [Palette and metal colour](../aesthetics/palette-and-metal-colour.md).
 
 ### 10. Colour
 
@@ -229,7 +229,7 @@ Observation: Base colours were sampled from B front and B back, the more evenly 
 - Iris values were not sampled: Not observable at this size. A close-up would resolve it.
 - Lit tone and shadow tone per colour: Not observable. In-game shots of the same pose in direct sun and in shade would resolve it.
 
-Technique: Each material region holds one flat base colour in the texture; the hair's colour change and the sleeve's shift from dark to warm brown are painted. [inferred] One recreation reports that the game sets shadow colours per character with shadow ramps. [breakdown: S4] Unverified on Zhongli.
+Technique: Flat base colours: see [Palette and metal colour](../aesthetics/palette-and-metal-colour.md). The hair's colour change and the sleeve's shift from dark to warm brown are painted. [inferred] One recreation reports that the game sets shadow colours per character with shadow ramps. [breakdown: S4] Unverified on Zhongli.
 
 ### 11. Weapon
 

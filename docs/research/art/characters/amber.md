@@ -201,7 +201,7 @@ Observation:
 - The viewers show only the painting underneath. Gold trim is painted in two or three flat tones. The goggle lenses are painted as a vertical gradient from dark brown to orange-brown. The gem is painted with a bright rim. [viewer: B outfit front, B front]
 - In-game the corset emblem samples at about `#B99C7F`, close in saturation and value to the viewer's `#BFAB86`, and the goggle rims carry brighter spots up to about `#F3CDAF`. [shot: ingame-front]
 
-Technique: Unverified. One recreation describes metal as a matcap combined with a real-time specular term. [breakdown: S4] The other uses a matcap-style gradient lookup driven by the view and light directions. [breakdown: S3]
+Technique: Unverified in-game. How recreations shade metal: see [Palette and metal colour](../aesthetics/palette-and-metal-colour.md).
 
 ### 10. Colour
 
@@ -232,7 +232,7 @@ Observation: Base colours were sampled from B front and B back, the most evenly 
 - Daylight still: red `#902126`, hair `#5A2D3A`, corset `#43262B`, white `#C0B5B4`, skin `#F5CCB0`. Against the viewer's base colours these are darker, more saturated and shifted toward red. The white reading suggests the figure is in shade or the still has a warm cast. [shot: ingame-front]
 - In dim light the white boots split into two flat tones with a hard edge, lit about `#A4A5A4` and shadow about `#756B78`. The shadow tone is cooler and leans purple; it is not just darker. [shot: ingame-back]
 
-Technique: Each material region holds one flat base colour in the texture, with a few painted darker shapes. [inferred] One recreation reports that the game sets the colours on each side of the shadow edge per character with shadow ramps. [breakdown: S4] Unverified on Amber.
+Technique: Flat base colours: see [Palette and metal colour](../aesthetics/palette-and-metal-colour.md). A few darker shapes are painted. [inferred] One recreation reports that the game sets the colours on each side of the shadow edge per character with shadow ramps. [breakdown: S4] Unverified on Amber.
 
 ### 11. Weapon
 

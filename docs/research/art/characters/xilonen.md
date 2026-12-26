@@ -196,7 +196,7 @@ Observation:
 - The viewers show only the painting underneath. Silver studs and gold plates are painted in three or four flat tones per piece. The fur is one flat dark grey with a jagged edge. The chest gem is painted with a symbol and a lighter rim. [viewer: B front, A Face, A Front]
 - The neck panel is see-through in both viewers. [viewer: A Face, B front] How the game renders it: Not observable.
 
-Technique: Unverified. One recreation describes metal as a matcap combined with a real-time specular term [breakdown: S4]; the other uses a matcap-style gradient lookup driven by the view and light directions. [breakdown: S3]
+Technique: Unverified in-game. How recreations shade metal: see [Palette and metal colour](../aesthetics/palette-and-metal-colour.md).
 
 ### 10. Colour
 
@@ -230,7 +230,7 @@ Observation: Base colours were sampled from B front and B back, the more evenly 
 - Iris and braid-pink values were not sampled: Not observable at this size. A close-up would resolve it.
 - Lit tone and shadow tone per colour: Not observable. In-game shots of the same pose in direct sun and in shade would resolve it.
 
-Technique: Each material region holds one flat base colour in the texture; the hair gradient is painted. [inferred] One recreation reports that the game sets shadow colours per character with shadow ramps. [breakdown: S4] Unverified on Xilonen.
+Technique: Flat base colours: see [Palette and metal colour](../aesthetics/palette-and-metal-colour.md). The hair gradient is painted. [inferred] One recreation reports that the game sets shadow colours per character with shadow ramps. [breakdown: S4] Unverified on Xilonen.
 
 ### 11. Weapon
 
