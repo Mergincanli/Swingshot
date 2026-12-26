@@ -99,7 +99,7 @@ Observation:
 - No separate white highlight can be made out. The brightest part of the iris, the yellow patch, sits in the same place in both eyes and across three camera angles and both viewers. [viewer: A Face, A 1/4 Face, A 3/4 Face, B front]
 - The iris is about 14 px wide in the largest view, so pupil shape and finer detail are Not observable. An in-game face close-up would resolve it.
 
-Technique: Iris, lashes and the lower-lid mark are painted in a texture, since they do not change with the viewer's camera. [inferred] Whether the game shades the eyes or adds a moving highlight: Not observable. In-game face close-ups from two angles would resolve it.
+Technique: How the iris, lashes and highlights are built: see [Eyes](../aesthetics/eyes.md). Whether the game shades the eyes or adds a moving highlight: Not observable. In-game face close-ups from two angles would resolve it.
 
 ### 4. Hair: shape language, clumps, highlight, shadow
 

@@ -103,7 +103,7 @@ Observation:
 - The iris is about 35 px wide in the largest view, so finer detail is Not observable. An in-game face close-up would resolve it.
 - In-game the irises read yellower than in either viewer. [shot: ingame-front]
 
-Technique: Iris, lashes and highlights are painted in a texture, since the highlights do not move with the viewer's camera. [inferred] Whether the game shades the eyes or adds a moving highlight: Not observable. In-game face close-ups from two angles would resolve it.
+Technique: How the iris, lashes and highlights are built: see [Eyes](../aesthetics/eyes.md). Whether the game shades the eyes or adds a moving highlight: Not observable. In-game face close-ups from two angles would resolve it.
 
 ### 4. Hair: shape language, clumps, highlight, shadow
 
