@@ -85,7 +85,7 @@ Observation:
 
 Technique:
 - Face surface, brows, lip line and nose dot: see [Face construction](../aesthetics/face-construction.md).
-- The developer says faces use a dedicated shadow mask that responds to light direction, because standard shading could not give the wanted face. [official: S1] Two recreations describe it as a face shadow texture [breakdown: S3] and a custom face light map. [breakdown: S4]
+- Face shading: see [Face shading](../aesthetics/face-shading.md).
 
 ### 3. Eyes
 

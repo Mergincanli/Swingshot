@@ -87,8 +87,7 @@ Observation:
 
 Technique:
 - Face surface, brows and mouth: see [Face construction](../aesthetics/face-construction.md).
-- The developer says standard shading could not give the wanted face, so faces use a dedicated shadow mask that responds to light direction. [official: S1]
-- Third-party recreations describe the same idea: a face shadow texture whose channels cover light angles 0–180° and 180–360° [breakdown: S3], and a custom face light map in place of edited normals. [breakdown: S4]
+- Face shading: see [Face shading](../aesthetics/face-shading.md).
 
 ### 3. Eyes
 
