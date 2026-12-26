@@ -6,7 +6,7 @@ Checked on: no character in-game. Amber's two stills show no readable highlight 
 
 Candidates taken in: C17, the rendering half.
 
-This doc covers how the shine on hair lights up. The shape of the hair, its clumps and strand lines are a separate topic. The colour bands at a shadow edge on hair are in [Shadow colour and self-shadowing](shadow-colour-and-self-shadowing.md).
+This doc covers how the shine on hair lights up. The shape of the hair, its clumps and strand lines are in [Hair construction](hair-construction.md). The colour bands at a shadow edge on hair are in [Shadow colour and self-shadowing](shadow-colour-and-self-shadowing.md).
 
 ## Production brief: Blender
 
@@ -53,19 +53,7 @@ Per character, in-game:
 - Amber: not observable in either still. [doc: amber, axis 4]
 - Xilonen, Clorinde, Navia, Zhongli, Wriothesley, Valeriy: not observable. A hair close-up from two camera heights, in sun and in shade, would resolve it.
 
-What the model viewers show, recorded as a lead and not as evidence:
-
-| Character | Viewer A | Viewer B |
-|---|---|---|
-| Amber | No hard marks | No hard marks |
-| Xilonen | Not noted | Small flat marks on the fringe and in a row on the back; ornament or highlight is unverified |
-| Clorinde | Crisp white jagged marks round the crown and low on the tail | None there |
-| Navia | White marks with jagged ends on fringe and ringlets | The same places, a paler blonde with softer edges |
-| Zhongli | Crisp white jagged marks in a ring round the crown | None |
-| Wriothesley | One crisp white jagged mark on the fringe | None |
-| Valeriy | Crisp white jagged marks in a row across the fringe | No second viewer |
-
-[doc: amber, xilonen, clorinde, navia, zhongli, wriothesley and valeriy, axis 4]
+What the model viewers show is a lead and not evidence. The full table is in [Hair construction](hair-construction.md). In short, viewer A draws crisp white marks on five of the seven characters. Viewer B draws none on crown, tail or fringe for three of those five, draws paler and softer marks in the same places on Navia, and has no captures of Valeriy. [doc: clorinde, zhongli, wriothesley, navia and valeriy, axis 4]
 
 A painted mask that one viewer draws as plain colour and the other uses or ignores would explain the difference. [inferred] It is not proven.
 

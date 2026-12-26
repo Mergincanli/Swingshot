@@ -6,7 +6,7 @@ Checked on: Amber, Xilonen, Clorinde, Navia, Zhongli, Wriothesley, Valeriy.
 
 Candidates taken in: C6, C8, C16.
 
-This doc covers which colours a character carries, how much of each, and how metal is coloured. Shadow colours, hair gradients, eye colours and darker shapes painted at folds are other topics; for the last, see [painted-lines-and-fold-shapes.md](painted-lines-and-fold-shapes.md).
+This doc covers which colours a character carries, how much of each, and how metal is coloured. Other colours have their own docs: shadow colours are in [Shadow colour and self-shadowing](shadow-colour-and-self-shadowing.md), hair gradients in [Hair construction](hair-construction.md), eye colours in [Eyes](eyes.md), and darker shapes painted at folds in [Painted lines and fold shapes](painted-lines-and-fold-shapes.md).
 
 How to read the numbers:
 - Every colour is a viewer reading unless it is tagged as a shot. Valeriy, Xilonen's coat and chest gem, and Navia's iris and lashes were read in viewer A; everything else in viewer B. Neither viewer is a reference for brightness, as recorded in [references/viewers.md](../references/viewers.md).

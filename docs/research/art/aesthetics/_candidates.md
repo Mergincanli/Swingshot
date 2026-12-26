@@ -226,7 +226,7 @@ Characters checked so far: Amber, Xilonen, Clorinde, Navia, Zhongli, Wriothesley
 ## C17. Hair highlights are flat, hard-edged marks painted for the hair, not a soft sheen
 
 - Side: shape for the painted marks, rendering for the highlight they would drive
-- Outcome: rendering half promoted to [hair-highlights.md](hair-highlights.md); shape half, where the pale marks sit, goes to hair-construction.md
+- Outcome: promoted. What light does in [hair-highlights.md](hair-highlights.md); where the pale marks sit in [hair-construction.md](hair-construction.md)
 - Holds for: 0 of 7. Not observable in-game; the viewers disagree on whether the marks are there or on how strong they are, and a viewer is not evidence for highlights
 - Amber: Not observable. Neither viewer shows hard-edged marks; the phoshco sheet shows a soft pale band across the back of the head, read there as viewer lighting. [viewer: A Back of Head] [doc: amber, axis 4] A recreation reports that shine marks painted in the hair textures mask a real-time specular highlight. [breakdown: [bjayers](https://bjayers.artstation.com/blog/category/5)]
 - Xilonen: Not observable. Small flat marks sit on the fringe and in a row on the back of the head; whether they are ornaments or painted highlights is unverified. [viewer: B front, B back] [doc: xilonen, axis 4]

@@ -6,7 +6,7 @@ Checked on: Amber, in one in-game still. No other character has an in-game shot,
 
 Candidates taken in: C3, the rendering half.
 
-This doc covers how light and shadow fall on the face. The shape of the face itself is a separate topic. So are the eyes. The shadow colours on the rest of the body, and shadows cast on the face by hair or a hat, are in [Shadow colour and self-shadowing](shadow-colour-and-self-shadowing.md).
+This doc covers how light and shadow fall on the face. The shape of the face itself is in [Face construction](face-construction.md), and the eyes are in [Eyes](eyes.md). The shadow colours on the rest of the body, and shadows cast on the face by hair or a hat, are in [Shadow colour and self-shadowing](shadow-colour-and-self-shadowing.md).
 
 ## Production brief: Blender
 
@@ -71,7 +71,7 @@ What the face looks like in different light:
 Range:
 - The edge: almost hard, with a setting that can soften it. [breakdown: G1]
 - Colour at the edge: the thin yellow and red bands seen on body skin and hair are missing on the face. [breakdown: S9]
-- Colour of the shadow on a face: not observable yet. The slightly darker neck, `#F5BFA1` against `#F5CCB0`, is the closest reading. Its hue is about 21° against 24° and its saturation 34% against 28%, at the same brightness. Whether the neck is in shadow there or simply painted darker is unverified. [doc: amber, axis 5]
+- Colour of the shadow on a face: not observable yet. The slightly darker neck, `#F5BFA1` against `#F5CCB0`, is the closest reading. Its hue is about 21° against 24° and its saturation 34% against 28%, at the same brightness. Whether the neck is in shadow there or simply painted darker is unverified. [doc: amber, axis 5] [Face construction](face-construction.md) records two authors who found shadows painted under the neck: one on a released model, one on some characters.
 - Dark places: before version 4.0, faces stayed clearly lit even in pitch darkness. [community: S11] Whether that changed later is unverified.
 
 Exceptions: none found.

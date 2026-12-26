@@ -6,7 +6,7 @@ Checked on: Amber, Xilonen, Clorinde, Navia, Zhongli, Wriothesley, Valeriy. Four
 
 Candidates taken in: C4, C15.
 
-This doc covers the opening, lashes, lids, white, iris, pupil and highlights, how they are built, and hair that falls in front of the eye. Where the eyes sit on the face, the brows and the blush belong to face construction. Light and shadow on the face belong to face shading.
+This doc covers the opening, lashes, lids, white, iris, pupil and highlights, how they are built, and hair that falls in front of the eye. Where the eyes sit on the face, the brows and the blush are in [Face construction](face-construction.md). Light and shadow on the face are in [Face shading](face-shading.md).
 
 Left and right in this doc are as the viewer sees them, not the character's own.
 

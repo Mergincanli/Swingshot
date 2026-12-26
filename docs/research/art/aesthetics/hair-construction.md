@@ -4,7 +4,7 @@ Status: Established. The finding is on the shape side: the cap, the pointed lock
 
 Checked on: Amber, Xilonen, Clorinde, Navia, Zhongli, Wriothesley, Valeriy. Adult builds only.
 
-Candidates taken in: C5. The painted marks of C17 are described here as shapes. What light does to them is not covered here; it belongs to the hair highlights doc, `aesthetics/hair-highlights.md`, which is being written at the same time.
+Candidates taken in: C5. The painted marks of C17 are described here as shapes. What light does to them is in [Hair highlights](hair-highlights.md).
 
 How to read the tags: "viewer A" and "viewer B" are the two model viewers behind our sheets, described in [references/viewers.md](../references/viewers.md); "axis 4" is the hair section of a character doc; C numbers are entries in [_candidates.md](_candidates.md). Left and right are the character's own. Colour values are viewer readings. In-game colours read darker and more saturated on the one character checked.
 
@@ -119,7 +119,7 @@ Recreations and breakdowns do:
 
 Disagreements:
 - **Solid locks or thin sheets.** Our character docs read the locks as solid. [inferred] One player article calls early fringes "sheet-style" ("片式刘海"). [community: S11] That may describe the look and not the mesh. A wireframe view, or an in-game close-up from below the fringe, would settle it.
-- **Where the pale marks are stored.** One author says they are painted into the character's texture. [breakdown: S2] But on Clorinde, Zhongli and Wriothesley one viewer draws them and the other does not, which would be odd if they were part of the base colour. [doc: clorinde, axis 4] [doc: zhongli, axis 4] [doc: wriothesley, axis 4] On Navia both draw them. [doc: navia, axis 4] The brief therefore keeps them on a separate image. The hair highlights doc takes this up.
+- **Where the pale marks are stored.** One author says they are painted into the character's texture. [breakdown: S2] But on Clorinde, Zhongli and Wriothesley one viewer draws them and the other does not, which would be odd if they were part of the base colour. [doc: clorinde, axis 4] [doc: zhongli, axis 4] [doc: wriothesley, axis 4] On Navia both draw them. [doc: navia, axis 4] The brief therefore keeps them on a separate image. [Hair highlights](hair-highlights.md) takes this up.
 - **What changed, and when.** The sources that name a character for see-through hair all name Skirk. [community: S7, S9, S10] That is version 5.7. [community: S8] Finer strands are a separate point: one article sees them in late Natlan and version 7.0 characters [community: S10], others praise them on Ineffa in 5.8. [community: S12] In-game close-ups of one character from before 5.7, one from 5.7 or 5.8 and one from 7.0 or later would show both.
 
 ## Sources
