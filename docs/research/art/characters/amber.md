@@ -68,7 +68,7 @@ Observation:
 - Hip accessories break the outline on both sides: a tall case on the right thigh, and on the left a pouch plus a hanging tassel that ends just below the top of the white boot. [viewer: A Front, B front]
 - In-game, in idle pose, the arms hang and the sleeves read as wide bells, so the outline is narrower than in bind pose. Height is at least 6.3 head-heights down to the ankle; grass hides the feet. [shot: ingame-front]
 
-Technique: Proportions belong to the mesh. [inferred] The developer describes character models as built from three-view drawings to shared standards for tessellation, topology and textures. [official: S1]
+Technique: How proportions are made, and how this build compares with the others: see [Body build](../aesthetics/body-build.md).
 
 ### 2. Head and face construction
 
@@ -86,7 +86,7 @@ Observation:
 - Viewer B's lighting shows lip and nose volume as soft shading, while the in-game face is one flat tone with a single small highlight dot on the nose and a short mouth line. [viewer: B front] [shot: ingame-front]
 
 Technique:
-- Brows, lash lines and mouth line are drawn in the face texture. [inferred]
+- Face surface, brows and mouth: see [Face construction](../aesthetics/face-construction.md).
 - The developer says standard shading could not give the wanted face, so faces use a dedicated shadow mask that responds to light direction. [official: S1]
 - Third-party recreations describe the same idea: a face shadow texture whose channels cover light angles 0–180° and 180–360° [breakdown: S3], and a custom face light map in place of edited normals. [breakdown: S4]
 
@@ -103,7 +103,7 @@ Observation:
 - The iris is about 35 px wide in the largest view, so finer detail is Not observable. An in-game face close-up would resolve it.
 - In-game the irises read yellower than in either viewer. [shot: ingame-front]
 
-Technique: Iris, lashes and highlights are painted in a texture, since the highlights do not move with the viewer's camera. [inferred] Whether the game shades the eyes or adds a moving highlight: Not observable. In-game face close-ups from two angles would resolve it.
+Technique: How the iris, lashes and highlights are built: see [Eyes](../aesthetics/eyes.md). Whether the game shades the eyes or adds a moving highlight: Not observable. In-game face close-ups from two angles would resolve it.
 
 ### 4. Hair: shape language, clumps, highlight, shadow
 
@@ -173,7 +173,8 @@ Observation:
 - Cuff outlines are visibly polygonal, made of straight segments. [viewer: B outfit back]
 
 Technique:
-- Large forms and the main trims are geometry. Folds are few and painted: the same darker fold shapes on sleeves and hood show under both viewers' lighting. [inferred]
+- Large forms, trims and how pieces end: see [Ornament and garment edges](../aesthetics/ornament-and-garment-edges.md).
+- Folds are few and painted: the same darker fold shapes on sleeves and hood show under both viewers' lighting. [inferred]
 - How painted folds are made across the game: see [Painted lines and fold shapes](../aesthetics/painted-lines-and-fold-shapes.md).
 
 ### 8. Detail and ornament
@@ -192,7 +193,7 @@ Observation:
 - Gold ornament carries lighter and darker flat facets. [viewer: B outfit front]
 - Which emblems are raised and which are flat: Not observable. A close-up at a raking angle would resolve it.
 
-Technique: Large trims are geometry; small ornament is painted or in low relief. [inferred]
+Technique: How ornament is built: see [Ornament and garment edges](../aesthetics/ornament-and-garment-edges.md).
 
 ### 9. Materials
 

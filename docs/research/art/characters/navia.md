@@ -71,7 +71,7 @@ Observation:
 - From the side, the ringlets and the skirt tails stand out behind the torso by about a quarter of the figure's height. [viewer: A Side]
 - Every view shows the bind pose. [viewer: A Front, B front]
 
-Technique: Proportions belong to the mesh. [inferred] The developer describes character models as built from three-view drawings to shared standards for tessellation, topology and textures. [official: S1]
+Technique: How proportions are made, and how this build compares with the others: see [Body build](../aesthetics/body-build.md).
 
 ### 2. Head and face construction
 
@@ -89,7 +89,7 @@ Observation:
 - Face shading: Not observable. In-game face shots lit from the front and from the side would resolve it.
 
 Technique:
-- Brows, lash bands, lip colour, the eye tint and the nose dot are painted in the face texture. [inferred]
+- Face surface, brows, lips, eye tint and nose dot: see [Face construction](../aesthetics/face-construction.md).
 - The developer says faces use a dedicated shadow mask that responds to light direction, because standard shading could not give the wanted face. [official: S1] Two recreations describe it as a face shadow texture [breakdown: S3] and a custom face light map. [breakdown: S4]
 
 ### 3. Eyes
@@ -105,7 +105,7 @@ Observation:
 - The eye opening is rounder than on Xilonen and Clorinde: its height under the lash is about 0.45 of the eye's width. [viewer: A Face]
 - The iris is about 20 px wide in the largest view, so finer detail is Not observable. An in-game face close-up would resolve it.
 
-Technique: Iris, lashes and highlights are painted in a texture, since the highlights do not move with the viewer's camera. [inferred] Whether the game shades the eyes or adds a moving highlight: Not observable. In-game face close-ups from two angles would resolve it.
+Technique: How the iris, lashes and highlights are built: see [Eyes](../aesthetics/eyes.md). Whether the game shades the eyes or adds a moving highlight: Not observable. In-game face close-ups from two angles would resolve it.
 
 ### 4. Hair: shape language, clumps, highlight, shadow
 
@@ -172,7 +172,7 @@ Observation:
 - Lace edges are cut out: the background shows through small holes at the glove and sleeve cuffs, and the yellow cloth shows through drop-shaped holes in the hems of the dark skirt panels. [viewer: B front, B back]
 - How pieces end: every edge is marked by contrast. The bodice ends in gold piping, the front skirt in a gold band, the skirt tiers in cream bands, lace hems or painted ruffles, the sleeves in lace cuffs, the boots in gold arches. [viewer: B front, B back]
 
-Technique: Large forms, bows, clasps and wheels are geometry. [inferred] Lacing, lace patterns, scrolls and painted ruffles: see [Painted lines and fold shapes](../aesthetics/painted-lines-and-fold-shapes.md). Whether the lace holes are cut with texture transparency or modelled is unverified; a close-up of a lace hem would resolve it.
+Technique: Large forms, trims and how pieces end: see [Ornament and garment edges](../aesthetics/ornament-and-garment-edges.md). Lacing, lace patterns, scrolls and painted ruffles: see [Painted lines and fold shapes](../aesthetics/painted-lines-and-fold-shapes.md). Whether the lace holes are cut with texture transparency or modelled is unverified; a close-up of a lace hem would resolve it.
 
 ### 8. Detail and ornament
 
@@ -192,7 +192,7 @@ Observation:
 - At the back of the waist a gold open-work frame holds a blue gem above a blue crystal drop; a narrow pale strip hangs from it down the split of the skirt. [viewer: B back]
 - Gold pieces carry three or four flat tones, one per facet. [viewer: A Face, B front]
 
-Technique: Bows, clasps, wheels and gems are simple geometry with one flat tone per facet. [inferred] Which scrolls are raised and which are only painted is unverified; a close-up at a raking angle would resolve it.
+Technique: How ornament is built: see [Ornament and garment edges](../aesthetics/ornament-and-garment-edges.md). Which scrolls are raised and which are only painted is unverified; a close-up at a raking angle would resolve it.
 
 ### 9. Materials
 

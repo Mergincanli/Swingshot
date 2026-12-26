@@ -66,7 +66,7 @@ Observation:
 - The legs are straight and slim, in tall boots that end in heavy shoes. [viewer: A Front, A Footwear]
 - Every view shows the bind pose. [viewer: A Front]
 
-Technique: Proportions belong to the mesh. [inferred] The developer describes character models as built from three-view drawings to shared standards for tessellation, topology and textures. [official: S1]
+Technique: How proportions are made, and how this build compares with the others: see [Body build](../aesthetics/body-build.md).
 
 ### 2. Head and face construction
 
@@ -83,7 +83,7 @@ Observation:
 - Face shading: Not observable. In-game face shots lit from the front and from the side would resolve it.
 
 Technique:
-- Brows, lash bands, crease lines and the mouth line are painted in the face texture. [inferred]
+- Face surface, brows and mouth: see [Face construction](../aesthetics/face-construction.md).
 - The developer says faces use a dedicated shadow mask that responds to light direction, because standard shading could not give the wanted face. [official: S1] Two recreations describe it as a face shadow texture [breakdown: S3] and a custom face light map. [breakdown: S4]
 
 ### 3. Eyes
@@ -97,7 +97,7 @@ Observation:
 - No separate white highlight can be made out. The pale crescent sits in the same place in both eyes. [viewer: A Face]
 - The iris is about 12 px wide in the largest view, so pupil shape and finer detail are Not observable. An in-game face close-up would resolve it.
 
-Technique: Iris and lashes are painted in a texture. [inferred] Whether the game shades the eyes or adds a moving highlight: Not observable. In-game face close-ups from two angles would resolve it.
+Technique: How the iris, lashes and highlights are built: see [Eyes](../aesthetics/eyes.md). Whether the game shades the eyes or adds a moving highlight: Not observable. In-game face close-ups from two angles would resolve it.
 
 ### 4. Hair: shape language, clumps, highlight, shadow
 
@@ -163,7 +163,7 @@ Observation:
 - Boots: near-black and tall, ending in heavy shoes with a pale gold double band at the ankle and silver-white plates at heel and sole. [viewer: A Front, A Footwear]
 - How pieces end: every edge is marked by contrast. Coat, collar, cuff, cape and belt pouch are all piped in pale gold; the cape, the mantle and the boot tops end in dark fur or feather shapes. [viewer: A Front, A Back]
 
-Technique: Large forms, armour plates, studs, cords and tassels are geometry. [inferred] Lattice lines and line art: see [Painted lines and fold shapes](../aesthetics/painted-lines-and-fold-shapes.md). Whether the fur and feather bands are solid pointed shapes or flat cut-out pieces is unverified; a close-up would resolve it.
+Technique: Large forms, trims and how pieces end: see [Ornament and garment edges](../aesthetics/ornament-and-garment-edges.md). Lattice lines and line art: see [Painted lines and fold shapes](../aesthetics/painted-lines-and-fold-shapes.md). Whether the fur and feather bands are solid pointed shapes or flat cut-out pieces is unverified; a close-up would resolve it.
 
 ### 8. Detail and ornament
 
@@ -178,7 +178,7 @@ Observation:
 - Gems: small. A violet gem on the left forearm armour and pale blue rhombi on the cape. [viewer: A 3/4 Back, A Back]
 - Pale gold pieces carry two or three flat tones, one per facet. [viewer: A Face]
 
-Technique: Plates, studs, drops and clasps are simple faceted geometry with one flat tone per facet. [inferred] Which line art is raised and which is only painted is unverified; a close-up at a raking angle would resolve it.
+Technique: How ornament is built: see [Ornament and garment edges](../aesthetics/ornament-and-garment-edges.md). Which line art is raised and which is only painted is unverified; a close-up at a raking angle would resolve it.
 
 ### 9. Materials
 
