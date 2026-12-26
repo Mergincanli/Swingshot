@@ -17,11 +17,11 @@ How each viewer differs from the in-game stills is recorded in [references/viewe
 
 ## Production brief: Blender
 
-These rules cover the model and its textures only. There are no rules yet for outlines, shading bands, highlights, rim light or how materials respond to light.
+These rules cover the model and its textures only. The rules for what light adds are game-wide and have their own docs: [Outlines](../aesthetics/outlines.md), [Face shading](../aesthetics/face-shading.md), [Shadow colour and self-shadowing](../aesthetics/shadow-colour-and-self-shadowing.md), [Hair highlights](../aesthetics/hair-highlights.md), [Rim light](../aesthetics/rim-light.md) and, for how metal responds to light, [Palette and metal colour](../aesthetics/palette-and-metal-colour.md). There are no rules yet for how other materials respond to light.
 
 1. Block out the body in an orthographic front view at about seven head-heights, with shoulders about one head wide and legs a little over half the height. (Axis 1)
-2. Model the face as a smooth surface whose only clear relief is a small nose tip, and draw brows, lash lines, eyelid crease and mouth line in the face texture. (Axis 2)
-3. Paint each iris, its pupil mark and its two highlights into the eye texture in Texture Paint, with the highlights on the same side in both eyes, not mirrored. (Axis 3)
+2. Model the face as a smooth surface whose only clear relief is a small nose tip, draw the mouth line and the lower lid line in the face texture, and build each brow as a thin strip of its own, held just off the skin with the Offset of a Shrinkwrap modifier. (Axis 2. Brows that float off the skin: [breakdown: S7]; that they are a piece of their own: [inferred]; not seen on Amber)
+3. Paint each iris and its pupil mark in Texture Paint, and build the upper lash, the crease line above it and the two highlights as separate pieces, with the highlights on the same side in both eyes, not mirrored. (Axis 3. Separate lash and crease line: [breakdown: S7]; separate highlights: [breakdown: S7, S8]; not seen on Amber)
 4. Build hair from a smooth cap plus a few thick, tapered clumps with pointed tips, and paint strand lines and a darker-crown-to-lighter-tip gradient onto them instead of modelling strands. (Axis 4)
 5. Draw stitches, seams, crease marks and trim edges as thin dark strokes on the base-colour texture in Texture Paint, and keep them out of the mesh. (Axis 6)
 6. End every garment piece with a trim band or a hard colour change, and model the largest trims, such as cuff bands and boot tops, as raised geometry. (Axis 7)
@@ -34,20 +34,30 @@ Sources for this brief:
 - Orthographic view: [Blender Manual, Perspective/Orthographic](https://docs.blender.org/manual/en/latest/editors/3dview/navigate/projections.html)
 - Texture Paint: [Blender Manual, Texture Paint introduction](https://docs.blender.org/manual/en/latest/sculpt_paint/texture_paint/introduction.html)
 - Mirror modifier: [Blender Manual, Mirror Modifier](https://docs.blender.org/manual/en/latest/modeling/modifiers/generate/mirror.html)
+- Shrinkwrap modifier and its Offset: [Blender Manual, Shrinkwrap Modifier](https://www.blender.org/manual/en/modeling/modifiers/deform/shrinkwrap.html)
+- Separate pieces in rules 2 and 3: [a study of one model released by miHoYo](https://blog.tenp-kukan.com/10741/) and, for the highlights, [a frame capture of the mobile version](https://habr.com/en/articles/874866). Game-wide: [Face construction](../aesthetics/face-construction.md) and [Eyes](../aesthetics/eyes.md).
+
+Changed on 2026-12-26: rules 2 and 3 used to say that the brows, lash lines, crease line and highlights are painted.
 
 ## Production brief: Three.js / WebGPU
 
-The model and textures are authored elsewhere; these rules cover what the runtime must keep intact. There are no rules yet for shading, outlines or lighting.
+The model and textures are authored elsewhere; these rules cover what the runtime must keep intact. The rules for shading, outlines and lighting are game-wide and have their own docs: [Outlines](../aesthetics/outlines.md), [Face shading](../aesthetics/face-shading.md), [Shadow colour and self-shadowing](../aesthetics/shadow-colour-and-self-shadowing.md), [Hair highlights](../aesthetics/hair-highlights.md), [Rim light](../aesthetics/rim-light.md) and, for how metal responds to light, [Palette and metal colour](../aesthetics/palette-and-metal-colour.md).
 
 1. Check proportions through an `OrthographicCamera`, because a close perspective camera changed the measured height from 6.9 to 5.7 head-heights between the two viewers. (Axis 1)
 2. Set `colorSpace = SRGBColorSpace` on every base-colour texture so the flat colours display as authored. (Axis 10)
 3. Take stitches, seams and crease marks from the base-colour map, and do not generate them with an edge-detection pass. (Axis 6)
-4. Keep both eye highlights in the eye's base-colour map, and do not add a specular or reflection highlight to the eye material. (Axis 3)
+4. Draw both eye highlights as small meshes of their own with a `MeshBasicMaterial`, fixed in front of the iris, and do not add a specular or reflection highlight to the eye material. (Axis 3. Separate highlights: [breakdown: S7, S8], not seen on Amber)
 5. Render hair clumps as opaque geometry with no alpha fade at the tips. (Axis 4)
+6. Load the brows, the upper lashes and the crease lines as meshes of their own, and set `polygonOffset = true` with a negative factor and negative units on their materials, so they do not flicker against the skin. (Axes 2 and 3. Separate lash and crease line: [breakdown: S7]; separate brows: [inferred] from brows that float off the skin in the same model; not seen on Amber)
 
 Sources for this brief:
 - Orthographic camera: [three.js docs, OrthographicCamera](https://threejs.org/docs/pages/OrthographicCamera.html)
 - Texture colour space: [three.js manual, Color Management](https://threejs.org/manual/pages/color-management.html) and [three.js docs, Texture](https://threejs.org/docs/pages/Texture.html)
+- Unlit material for the highlights: [three.js docs, MeshBasicMaterial](https://threejs.org/docs/pages/MeshBasicMaterial.html)
+- Depth offset: [three.js docs, Material](https://threejs.org/docs/pages/Material.html)
+- Separate pieces in rules 4 and 6: [a study of one model released by miHoYo](https://blog.tenp-kukan.com/10741/) and, for the highlights, [a frame capture of the mobile version](https://habr.com/en/articles/874866).
+
+Changed on 2026-12-26: rule 4 used to keep the eye highlights in the base-colour map, and rule 6 is new.
 
 ## Dissection
 
@@ -284,6 +294,8 @@ The candidates and their evidence are in [aesthetics/_candidates.md](../aestheti
 - S4. [bjayers on ArtStation, "Blender NPR: Recreating the Genshin Impact Shader"](https://bjayers.artstation.com/blog/category/5). A recreation in Blender, mixed with statements about how the game behaves. Covers painted shadows in textures, shadow ramps, the face light map, hair shine masks, metal, inverted-hull outlines and rim light.
 - S5. [Game8, "How to Get the 5-Star Outrider Outfit"](https://game8.co/games/Genshin-Impact/archives/355423). Names 5-Star Outrider as Amber's default outfit.
 - S6. [Screen Rant, Rain Kengly, 28 January 2022, on the alternate outfits](https://screenrant.com/genshin-impact-alternate-outfits-jean-mona-rosaria-amber/). Lists what changed between Amber's original outfit and 100% Outrider.
+- S7. [点P空間, a look at the structure of an MMD model in Blender (in Japanese)](https://blog.tenp-kukan.com/10741/). Describes one model released by miHoYo without naming the character: the upper lash, the crease line and the highlights are objects of their own, the lower lashes are painted, and the brows float slightly off the skin. Its author suspects that the released model differs from the one in the game.
+- S8. [Pavel Kornev on Habr, frame capture of the mobile version (in Russian)](https://habr.com/en/articles/874866). Says that the highlights in the eyes are geometry. Not tied to a named character.
 
 Tool documentation is listed under each brief.
 
