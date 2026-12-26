@@ -66,7 +66,7 @@ Observation:
 - The legs are straight and slim, in tall boots that end in heavy shoes. [viewer: A Front, A Footwear]
 - Every view shows the bind pose. [viewer: A Front]
 
-Technique: Proportions belong to the mesh. [inferred] The developer describes character models as built from three-view drawings to shared standards for tessellation, topology and textures. [official: S1]
+Technique: How proportions are made, and how this build compares with the others: see [Body build](../aesthetics/body-build.md).
 
 ### 2. Head and face construction
 
@@ -83,7 +83,7 @@ Observation:
 - Face shading: Not observable. In-game face shots lit from the front and from the side would resolve it.
 
 Technique:
-- Brows, lash bands, crease lines and the mouth line are painted in the face texture. [inferred]
+- Face surface, brows and mouth: see [Face construction](../aesthetics/face-construction.md).
 - The developer says faces use a dedicated shadow mask that responds to light direction, because standard shading could not give the wanted face. [official: S1] Two recreations describe it as a face shadow texture [breakdown: S3] and a custom face light map. [breakdown: S4]
 
 ### 3. Eyes
