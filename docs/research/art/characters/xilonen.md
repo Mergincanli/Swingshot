@@ -67,7 +67,7 @@ Observation:
 - With the coat on, the outline changes: fur puffs widen both shoulders past the upper arms, and long pointed coat tails fall to mid-calf on both sides of the legs. [viewer: A Front, A Back]
 - Without the coat, the outline is narrow and close to the body, broken only by ears, hair, tail and one sleeved arm. [viewer: B front]
 
-Technique: Proportions belong to the mesh. [inferred] The developer describes character models as built from three-view drawings to shared standards for tessellation, topology and textures. [official: S1]
+Technique: How proportions are made, and how this build compares with the others: see [Body build](../aesthetics/body-build.md).
 
 ### 2. Head and face construction
 

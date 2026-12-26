@@ -239,7 +239,7 @@ Characters checked so far: Amber, Xilonen, Clorinde, Navia, Zhongli, Wriothesley
 ## C18. Build: about seven head-heights tall with shoes included, legs a little over half the height
 
 - Side: shape
-- Outcome: open
+- Outcome: promoted to [body-build.md](body-build.md), as two builds, one for women and one for men
 - Holds for: 3 of 7, and 1 in part; 3 break on head-heights. The four women hold or hold in part; the three men break. Adult builds only
 - Amber: Holds. 6.9 head-heights; legs, crotch to sole, 54%. [viewer: A Front] [doc: amber, axis 1]
 - Xilonen: Holds. 7.4 head-heights including platform shoes; legs, crotch to sole, 56%. [viewer: A Front] [doc: xilonen, axis 1]

@@ -66,7 +66,7 @@ Observation:
 - The legs are slim and read as one smooth shape from skirt to ankle, ending in ankle boots with a wide white cuff and a thin high heel. [viewer: A Front, B side]
 - The outfit front capture shows the arms lowered; every other view shows them in bind pose. [viewer: B outfit front, B front]
 
-Technique: Proportions belong to the mesh. [inferred] The developer describes character models as built from three-view drawings to shared standards for tessellation, topology and textures. [official: S1]
+Technique: How proportions are made, and how this build compares with the others: see [Body build](../aesthetics/body-build.md).
 
 ### 2. Head and face construction
 
