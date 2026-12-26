@@ -150,7 +150,7 @@ Observation:
   - A dark-on-dark pointed shape at the bottom of the corset. [viewer: B outfit front]
 - Knee creases: none visible on the tights. [viewer: B front, B back]
 
-Technique: Surface lines and flat shapes: see [Painted lines and fold shapes](../aesthetics/painted-lines-and-fold-shapes.md). The outline method is unverified; the two recreations opened for Amber use different methods. [breakdown: S3, S4]
+Technique: Surface lines and flat shapes: see [Painted lines and fold shapes](../aesthetics/painted-lines-and-fold-shapes.md). Outlines: see [Outlines](../aesthetics/outlines.md).
 
 ### 7. Clothing: structure, layering, trim, how pieces end
 

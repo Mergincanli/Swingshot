@@ -147,7 +147,7 @@ Observation:
 - Knee creases: none visible on the trousers. [viewer: B front, B back]
 - Darker fold shapes: none can be made out at the size of the views. [viewer: B front]
 
-Technique: Surface lines and flat shapes: see [Painted lines and fold shapes](../aesthetics/painted-lines-and-fold-shapes.md). The outline method is unverified; the two recreations opened for Amber use different methods. [breakdown: S3, S4]
+Technique: Surface lines and flat shapes: see [Painted lines and fold shapes](../aesthetics/painted-lines-and-fold-shapes.md). Outlines: see [Outlines](../aesthetics/outlines.md).
 
 ### 7. Clothing: structure, layering, trim, how pieces end
 

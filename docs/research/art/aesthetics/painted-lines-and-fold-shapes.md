@@ -64,7 +64,7 @@ Recreations do:
 - On lines, what was taken from the two recreations concerns outlines only: one builds a slightly larger back-facing shell [breakdown: S4], the other finds edges in screen space from depth and normals. [breakdown: S3] Whether either also discusses painted seam lines was not recorded when they were read.
 - That the lines are painted into the base-colour texture is our own inference from the viewers: the lines do not move with the light and follow the surface across both viewers. [inferred]
 
-Disagreements: none on this topic. The two recreations disagree on how outlines are made [breakdown: S3, S4], which decides whether the game could also add inner lines of its own on top of the painted ones. That belongs to the outlines topic. Close-ups of a seam in-game at two distances would show whether its width stays fixed to the surface or to the screen.
+Disagreements: none on this topic. The two recreations disagree on how outlines are made [breakdown: S3, S4], which decides whether the game could also add inner lines of its own on top of the painted ones. That is covered in [Outlines](outlines.md). Close-ups of a seam in-game at two distances would show whether its width stays fixed to the surface or to the screen.
 
 ## Sources
 
@@ -82,6 +82,6 @@ Tool documentation is listed under each brief.
 1. Do the painted lines and fold shapes show in-game on the other three characters? Only Amber's knee creases and corset seams have been seen in an in-game shot. Full-body in-game shots in flat light would settle it.
 2. How do the painted fold shapes behave in shade: do they stay visible under the game's shadow tone, or merge with it? This waits for the shading topic and for in-game shots of one pose in sun and in shade.
 3. Which patterns and emblems are painted, and which are raised geometry? A close-up at a raking angle would show it.
-4. Does the game draw any inner line of its own on top of the painted ones? This waits for the outlines topic.
+4. Does the game draw any inner line of its own on top of the painted ones? [Outlines](outlines.md) records one lead: a texture of detail lines whose thickness changes with distance. Close-ups of a seam at two distances would show whether it is used here.
 5. Do the two recreations say anything about painted seam lines? Re-reading them for this point would settle it.
 6. No male character is covered yet.

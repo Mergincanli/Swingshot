@@ -16,3 +16,4 @@ Every doc in `docs/research/art/`, one row each. Add or update the row whenever 
 | [characters/wriothesley.md](characters/wriothesley.md) | character | draft | Shape only | 2026-11-13 |
 | [characters/valeriy.md](characters/valeriy.md) | character | draft | Shape only | 2026-11-13 |
 | [aesthetics/painted-lines-and-fold-shapes.md](aesthetics/painted-lines-and-fold-shapes.md) | aesthetics | draft | Established | 2026-11-13 |
+| [aesthetics/outlines.md](aesthetics/outlines.md) | aesthetics | draft | Sourced | 2026-12-26 |

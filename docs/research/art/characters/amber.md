@@ -154,7 +154,7 @@ Observation:
 
 Technique:
 - Surface lines: see [Painted lines and fold shapes](../aesthetics/painted-lines-and-fold-shapes.md).
-- The outline method is unverified. Two third-party recreations use different methods and neither says which the game uses. One builds an inverted hull, a second back-facing shell slightly larger than the model, and notes that some game materials tint the outline to match. [breakdown: S4] The other detects edges in screen space from depth and normals and suppresses them on the face. [breakdown: S3]
+- Outlines: see [Outlines](../aesthetics/outlines.md).
 
 ### 7. Clothing: structure, layering, trim, how pieces end
 
@@ -305,6 +305,6 @@ Tool documentation is listed under each brief.
    | Figure small in frame in Mondstadt, by day | Axes 12, 13 |
    | Three frames of a run cycle | Axis 12 |
 
-4. Which outline method does the game use? S3 and S4 disagree. An official talk on character rendering, or close-ups of the outline at concave folds and at several distances, would settle it.
+4. Which outline method does the game use? What is known, and what would settle it, is in [Outlines](../aesthetics/outlines.md).
 5. Are the darker fold shapes part of the base-colour texture, or does viewer B's shader add them? They also show under viewer A's lighting, which points to the texture. An in-game shot in flat light would confirm it.
 6. Do brows and eyes show through the fringe in-game?
