@@ -151,7 +151,7 @@ Observation:
 - Darker fold shapes: soft darker shapes sit under the chest on the waistcoat in both viewers. [viewer: A Face, B front]
 - Knee creases: none visible; the knee plates cover the knees. [viewer: B front]
 
-Technique: Surface lines, flat shapes and painted folds: see [Painted lines and fold shapes](../aesthetics/painted-lines-and-fold-shapes.md). The outline method is unverified; the two recreations opened for Amber use different methods. [breakdown: S3, S4]
+Technique: Surface lines, flat shapes and painted folds: see [Painted lines and fold shapes](../aesthetics/painted-lines-and-fold-shapes.md). Outlines: see [Outlines](../aesthetics/outlines.md).
 
 ### 7. Clothing: structure, layering, trim, how pieces end
 

@@ -148,7 +148,7 @@ Characters checked so far: Amber, Xilonen, Clorinde, Navia, Zhongli, Wriothesley
 ## C11. Outline colour follows the local material and is not black
 
 - Side: rendering
-- Outcome: open
+- Outcome: promoted to [outlines.md](outlines.md)
 - Holds for: 1 of 7
 - Amber: Holds, on hair and skin. The line samples as dark wine around the hair, warm brown at the jaw and dark brown beside the thigh; none is black. [shot: ingame-front, ingame-back] [doc: amber, axis 6] A recreation notes that some game materials tint the outline to match. [breakdown: [bjayers](https://bjayers.artstation.com/blog/category/5)]
 - Xilonen: Not observable. No in-game shot. [doc: xilonen, axis 6]

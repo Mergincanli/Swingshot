@@ -144,7 +144,7 @@ Observation:
 - Darker fold shapes: Not observable. With one viewer, a painted shape cannot be told from the viewer's own shading. A second viewer's capture would resolve it.
 - Knee creases: none visible; guards cover the knees. [viewer: A Front]
 
-Technique: Surface lines and flat shapes: see [Painted lines and fold shapes](../aesthetics/painted-lines-and-fold-shapes.md). The outline method is unverified; the two recreations opened for Amber use different methods. [breakdown: S3, S4]
+Technique: Surface lines and flat shapes: see [Painted lines and fold shapes](../aesthetics/painted-lines-and-fold-shapes.md). Outlines: see [Outlines](../aesthetics/outlines.md).
 
 ### 7. Clothing: structure, layering, trim, how pieces end
 
