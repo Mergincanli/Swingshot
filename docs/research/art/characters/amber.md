@@ -132,7 +132,7 @@ Observation:
 - In-game, in daylight, the face is one flat tone, about `#F5CCB0`. The neck is slightly darker and more saturated, about `#F5BFA1`, and meets the face at a hard edge under the jaw. The thigh is one flat tone across its width. [shot: ingame-front]
 - In-game, a lighter strip, about `#E6CFC6` against `#C0B5B4`, sits just inside the outline on the same side of both boots. [shot: ingame-front]
 
-Technique: Unverified. See candidates C9, C10 and C12 in [aesthetics/_candidates.md](../aesthetics/_candidates.md).
+Technique: Shading: see [Shadow colour and self-shadowing](../aesthetics/shadow-colour-and-self-shadowing.md). Rim light: unverified. See candidate C12 in [aesthetics/_candidates.md](../aesthetics/_candidates.md).
 
 ### 6. Outlines and inner lines
 
@@ -232,7 +232,7 @@ Observation: Base colours were sampled from B front and B back, the most evenly 
 - Daylight still: red `#902126`, hair `#5A2D3A`, corset `#43262B`, white `#C0B5B4`, skin `#F5CCB0`. Against the viewer's base colours these are darker, more saturated and shifted toward red. The white reading suggests the figure is in shade or the still has a warm cast. [shot: ingame-front]
 - In dim light the white boots split into two flat tones with a hard edge, lit about `#A4A5A4` and shadow about `#756B78`. The shadow tone is cooler and leans purple; it is not just darker. [shot: ingame-back]
 
-Technique: Flat base colours: see [Palette and metal colour](../aesthetics/palette-and-metal-colour.md). A few darker shapes are painted. [inferred] One recreation reports that the game sets the colours on each side of the shadow edge per character with shadow ramps. [breakdown: S4] Unverified on Amber.
+Technique: Flat base colours: see [Palette and metal colour](../aesthetics/palette-and-metal-colour.md). A few darker shapes are painted. [inferred] Shadow colours: see [Shadow colour and self-shadowing](../aesthetics/shadow-colour-and-self-shadowing.md).
 
 ### 11. Weapon
 

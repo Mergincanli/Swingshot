@@ -24,3 +24,4 @@ Every doc in `docs/research/art/`, one row each. Add or update the row whenever 
 | [aesthetics/palette-and-metal-colour.md](aesthetics/palette-and-metal-colour.md) | aesthetics | draft | Established | 2026-12-26 |
 | [aesthetics/outlines.md](aesthetics/outlines.md) | aesthetics | draft | Sourced | 2026-12-26 |
 | [aesthetics/face-shading.md](aesthetics/face-shading.md) | aesthetics | draft | Sourced | 2026-12-26 |
+| [aesthetics/shadow-colour-and-self-shadowing.md](aesthetics/shadow-colour-and-self-shadowing.md) | aesthetics | draft | Emerging | 2026-12-26 |

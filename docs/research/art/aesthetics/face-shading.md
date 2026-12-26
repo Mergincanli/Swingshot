@@ -6,7 +6,7 @@ Checked on: Amber, in one in-game still. No other character has an in-game shot,
 
 Candidates taken in: C3, the rendering half.
 
-This doc covers how light and shadow fall on the face. The shape of the face itself is a separate topic. So are the eyes, the shadow colours used on the rest of the body, and shadows cast on the face by hair or a hat.
+This doc covers how light and shadow fall on the face. The shape of the face itself is a separate topic. So are the eyes. The shadow colours on the rest of the body, and shadows cast on the face by hair or a hat, are in [Shadow colour and self-shadowing](shadow-colour-and-self-shadowing.md).
 
 ## Production brief: Blender
 

@@ -122,7 +122,7 @@ Characters checked so far: Amber, Xilonen, Clorinde, Navia, Zhongli, Wriothesley
 ## C9. Shadow tones shift hue and are set per character, not just darkened
 
 - Side: rendering
-- Outcome: open
+- Outcome: promoted to [shadow-colour-and-self-shadowing.md](shadow-colour-and-self-shadowing.md)
 - Holds for: 1 of 7
 - Amber: Holds for the hue shift, on the white boots in dim light. [shot: ingame-back] [doc: amber, axis 10] That shadow colours are set per character comes from a recreation. [breakdown: [bjayers](https://bjayers.artstation.com/blog/category/5)]
 - Xilonen: Not observable. No in-game shot. [doc: xilonen, axis 10]
@@ -135,7 +135,7 @@ Characters checked so far: Amber, Xilonen, Clorinde, Navia, Zhongli, Wriothesley
 ## C10. A character does not cast shadows on itself and goes fully into shade, not partly
 
 - Side: rendering
-- Outcome: open
+- Outcome: promoted to [shadow-colour-and-self-shadowing.md](shadow-colour-and-self-shadowing.md), where the sources disagree on both halves
 - Holds for: 0 of 7
 - Amber: Not observable. In daylight, face and thigh each read as one flat tone, which fits the claim but does not test it. [shot: ingame-front] [doc: amber, axis 5] A recreation states it. [breakdown: [bjayers](https://bjayers.artstation.com/blog/category/5)]
 - Xilonen: Not observable. No in-game shot. [doc: xilonen, axis 5]
