@@ -6,7 +6,7 @@ Checked on: Amber, in two in-game stills. No other character has an in-game shot
 
 Candidates taken in: C11.
 
-This doc covers the line the game draws around a character. Seams, creases and other lines painted on the surface are in [Painted lines and fold shapes](painted-lines-and-fold-shapes.md).
+This doc covers the line the game draws around a character. Seams, creases and other lines painted on the surface are in [Painted lines and fold shapes](painted-lines-and-fold-shapes.md). The light strip just inside the line is in [Rim light](rim-light.md).
 
 ## Production brief: Blender
 

@@ -132,7 +132,7 @@ Observation:
 - In-game, in daylight, the face is one flat tone, about `#F5CCB0`. The neck is slightly darker and more saturated, about `#F5BFA1`, and meets the face at a hard edge under the jaw. The thigh is one flat tone across its width. [shot: ingame-front]
 - In-game, a lighter strip, about `#E6CFC6` against `#C0B5B4`, sits just inside the outline on the same side of both boots. [shot: ingame-front]
 
-Technique: Shading: see [Shadow colour and self-shadowing](../aesthetics/shadow-colour-and-self-shadowing.md). Rim light: unverified. See candidate C12 in [aesthetics/_candidates.md](../aesthetics/_candidates.md).
+Technique: Shading: see [Shadow colour and self-shadowing](../aesthetics/shadow-colour-and-self-shadowing.md). Rim light: see [Rim light](../aesthetics/rim-light.md).
 
 ### 6. Outlines and inner lines
 

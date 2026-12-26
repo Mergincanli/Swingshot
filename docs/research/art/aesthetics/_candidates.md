@@ -161,7 +161,7 @@ Characters checked so far: Amber, Xilonen, Clorinde, Navia, Zhongli, Wriothesley
 ## C12. An even-width light rim runs along silhouette edges
 
 - Side: rendering
-- Outcome: open
+- Outcome: promoted to [rim-light.md](rim-light.md); which edges carry it is still disputed
 - Holds for: 1 of 7, in part
 - Amber: Holds in part, on the white boots in one still. A lighter strip sits just inside the outline on the same side of both boots; the other side and other materials were not sampled. [shot: ingame-front] [doc: amber, axis 5] One recreation says the rim does not follow the mesh shape [breakdown: [bjayers](https://bjayers.artstation.com/blog/category/5)]; another builds it in screen space from depth. [breakdown: [Adrian Mendez](https://adrianmendez.artstation.com/projects/wJZ4Gg)]
 - Xilonen: Not observable. No in-game shot. [doc: xilonen, axis 5]

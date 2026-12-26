@@ -135,7 +135,7 @@ Observation:
 - A nail on the left hand is painted pale blue. [viewer: B front]
 - Shading bands and rim light: Not observable. In-game shots in direct sun and in shade would resolve it.
 
-Technique: Shading: see [Shadow colour and self-shadowing](../aesthetics/shadow-colour-and-self-shadowing.md). Rim light: unverified. See candidate C12 in [aesthetics/_candidates.md](../aesthetics/_candidates.md).
+Technique: Shading: see [Shadow colour and self-shadowing](../aesthetics/shadow-colour-and-self-shadowing.md). Rim light: see [Rim light](../aesthetics/rim-light.md).
 
 ### 6. Outlines and inner lines
 
