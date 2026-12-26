@@ -85,7 +85,7 @@ Observation:
 - Face shading: Not observable. In-game face shots lit from the front and from the side would resolve it.
 
 Technique:
-- Brows, lash lines, lip colour and the nose dot are painted in the face texture: the dot sits in the same place under both viewers' lighting. [inferred]
+- Face surface, brows, lips and nose dot: see [Face construction](../aesthetics/face-construction.md).
 - The developer says faces use a dedicated shadow mask that responds to light direction, because standard shading could not give the wanted face. [official: S1] Two recreations describe it as a face shadow texture [breakdown: S3] and a custom face light map. [breakdown: S4]
 
 ### 3. Eyes

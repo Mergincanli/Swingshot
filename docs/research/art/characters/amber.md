@@ -86,7 +86,7 @@ Observation:
 - Viewer B's lighting shows lip and nose volume as soft shading, while the in-game face is one flat tone with a single small highlight dot on the nose and a short mouth line. [viewer: B front] [shot: ingame-front]
 
 Technique:
-- Brows, lash lines and mouth line are drawn in the face texture. [inferred]
+- Face surface, brows and mouth: see [Face construction](../aesthetics/face-construction.md).
 - The developer says standard shading could not give the wanted face, so faces use a dedicated shadow mask that responds to light direction. [official: S1]
 - Third-party recreations describe the same idea: a face shadow texture whose channels cover light angles 0–180° and 180–360° [breakdown: S3], and a custom face light map in place of edited normals. [breakdown: S4]
 
