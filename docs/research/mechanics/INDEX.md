@@ -10,13 +10,13 @@ Every doc in `docs/research/mechanics/`, one row each, including docs that are p
 
 | Doc | Type | Status | Confidence | Reference version | Open questions | Updated |
 |---|---|---|---|---|---|---|
-| [versions.md](versions.md) | versions | draft | Low | IJJI | 13 | 2026-11-13 |
-| systems/animation-cancel.md | system | not started |  | IJJI |  |  |
-| systems/movement.md | system | not started |  | IJJI |  |  |
-| systems/melee.md | system | not started |  | IJJI |  |  |
-| systems/blocking.md | system | not started |  | IJJI |  |  |
-| systems/ranged.md | system | not started |  | IJJI |  |  |
-| systems/hit-registration.md | system | not started |  | IJJI |  |  |
+| [versions.md](versions.md) | versions | draft | Low | IJJI | 15 | 2026-12-26 |
+| [systems/animation-cancel.md](systems/animation-cancel.md) | system | draft | Medium | IJJI | 9 | 2026-12-26 |
+| [systems/movement.md](systems/movement.md) | system | draft | Medium | IJJI | 12 | 2026-12-26 |
+| [systems/melee.md](systems/melee.md) | system | draft | Medium | IJJI | 14 | 2026-12-26 |
+| [systems/blocking.md](systems/blocking.md) | system | draft | Medium | IJJI | 9 | 2026-12-26 |
+| [systems/ranged.md](systems/ranged.md) | system | draft | Medium | IJJI | 8 | 2026-12-26 |
+| [systems/hit-registration.md](systems/hit-registration.md) | system | draft | Medium | IJJI | 12 | 2026-12-26 |
 | techniques/butterfly.md | technique | not started |  | IJJI |  |  |
 | techniques/slash-shot.md | technique | not started |  | IJJI |  |  |
 | techniques/reload-shot.md | technique | not started |  | IJJI |  |  |
