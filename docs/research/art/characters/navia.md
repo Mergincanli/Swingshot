@@ -172,7 +172,7 @@ Observation:
 - Lace edges are cut out: the background shows through small holes at the glove and sleeve cuffs, and the yellow cloth shows through drop-shaped holes in the hems of the dark skirt panels. [viewer: B front, B back]
 - How pieces end: every edge is marked by contrast. The bodice ends in gold piping, the front skirt in a gold band, the skirt tiers in cream bands, lace hems or painted ruffles, the sleeves in lace cuffs, the boots in gold arches. [viewer: B front, B back]
 
-Technique: Large forms, bows, clasps and wheels are geometry. [inferred] Lacing, lace patterns, scrolls and painted ruffles: see [Painted lines and fold shapes](../aesthetics/painted-lines-and-fold-shapes.md). Whether the lace holes are cut with texture transparency or modelled is unverified; a close-up of a lace hem would resolve it.
+Technique: Large forms, trims and how pieces end: see [Ornament and garment edges](../aesthetics/ornament-and-garment-edges.md). Lacing, lace patterns, scrolls and painted ruffles: see [Painted lines and fold shapes](../aesthetics/painted-lines-and-fold-shapes.md). Whether the lace holes are cut with texture transparency or modelled is unverified; a close-up of a lace hem would resolve it.
 
 ### 8. Detail and ornament
 
@@ -192,7 +192,7 @@ Observation:
 - At the back of the waist a gold open-work frame holds a blue gem above a blue crystal drop; a narrow pale strip hangs from it down the split of the skirt. [viewer: B back]
 - Gold pieces carry three or four flat tones, one per facet. [viewer: A Face, B front]
 
-Technique: Bows, clasps, wheels and gems are simple geometry with one flat tone per facet. [inferred] Which scrolls are raised and which are only painted is unverified; a close-up at a raking angle would resolve it.
+Technique: How ornament is built: see [Ornament and garment edges](../aesthetics/ornament-and-garment-edges.md). Which scrolls are raised and which are only painted is unverified; a close-up at a raking angle would resolve it.
 
 ### 9. Materials
 

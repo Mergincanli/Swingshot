@@ -96,7 +96,7 @@ Characters checked so far: Amber, Xilonen, Clorinde, Navia, Zhongli, Wriothesley
 ## C7. Every garment edge is marked by contrast
 
 - Side: shape
-- Outcome: open
+- Outcome: promoted to [ornament-and-garment-edges.md](ornament-and-garment-edges.md)
 - Holds for: 7 of 7
 - Amber: Holds, as trim bands and hard colour changes. [viewer: B outfit front, B outfit back] [doc: amber, axis 7]
 - Xilonen: Holds, as a frayed fringe, a printed cuff, plates and pendants. The fringe and rips are irregular edges, not bands. [viewer: B front, A Front] [doc: xilonen, axis 7]
@@ -174,7 +174,7 @@ Characters checked so far: Amber, Xilonen, Clorinde, Navia, Zhongli, Wriothesley
 ## C13. The body is symmetric; asymmetry comes from one-sided accessories
 
 - Side: shape
-- Outcome: open
+- Outcome: promoted to [ornament-and-garment-edges.md](ornament-and-garment-edges.md)
 - Holds for: 7 of 7
 - Amber: Holds. Four one-sided items on an otherwise mirror-symmetric design. [viewer: B front, B back] [doc: amber, axis 8]
 - Xilonen: Holds. More than a dozen one-sided items. [viewer: B front, B back] [doc: xilonen, axis 8]
@@ -187,7 +187,7 @@ Characters checked so far: Amber, Xilonen, Clorinde, Navia, Zhongli, Wriothesley
 ## C14. Detail sits in clusters separated by large plain areas of cloth or skin
 
 - Side: shape
-- Outcome: open
+- Outcome: promoted to [ornament-and-garment-edges.md](ornament-and-garment-edges.md)
 - Holds for: 7 of 7
 - Amber: Holds. Five clusters; the plain areas are cloth and hair. [viewer: A Front, B front] [doc: amber, axis 8]
 - Xilonen: Holds. Five clusters; the plain areas are mostly bare skin. [viewer: B front, B back] [doc: xilonen, axis 8]

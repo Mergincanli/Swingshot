@@ -165,7 +165,7 @@ Observation:
 - Coat faces: the inside is orange-brown with chevron bands in orange, yellow, cream and teal near the hem. The outside is dark purple-brown with gold edging and zigzag lines, two long cream tails and red points near the hem. [viewer: A Front, A Back]
 - How pieces end: every edge is marked by contrast. The shorts end in a frayed white fringe, the sleeve in a printed cuff, the wraps in gold plates, the coat tails in points with hanging pendants. [viewer: B front, A Front] The fringe and rips are irregular edges, unlike the clean trim bands on Amber.
 
-Technique: Large forms, trims, fringe pieces and pendants are geometry. [inferred] Weave lines and patterns: see [Painted lines and fold shapes](../aesthetics/painted-lines-and-fold-shapes.md). Whether the fringe is solid geometry or flat cut-out pieces is unverified; a close-up would resolve it.
+Technique: Large forms, trims and how pieces end: see [Ornament and garment edges](../aesthetics/ornament-and-garment-edges.md). Weave lines and patterns: see [Painted lines and fold shapes](../aesthetics/painted-lines-and-fold-shapes.md). Whether the fringe is solid geometry or flat cut-out pieces is unverified; a close-up would resolve it.
 
 ### 8. Detail and ornament
 
@@ -187,7 +187,7 @@ Observation:
 - Coat: gold brackets with orange wedge shapes below the lattice at the back, gold studs along the edges, and gold chevron-and-diamond pendants hanging from the points of the tails. [viewer: A Back Detail, A Front]
 - Studs and plates carry three or four flat tones, one per facet. [viewer: B front]
 
-Technique: Studs, plates and pendants are simple faceted geometry with one flat tone per facet. [inferred] Which facets are modelled and which are only painted is unverified; a close-up at a raking angle would resolve it.
+Technique: How ornament is built: see [Ornament and garment edges](../aesthetics/ornament-and-garment-edges.md). Which facets are modelled and which are only painted is unverified; a close-up at a raking angle would resolve it.
 
 ### 9. Materials
 

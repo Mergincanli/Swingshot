@@ -170,7 +170,7 @@ Observation:
 - Boots: ankle boots with a near-black pointed toe section, a white upper section with gold studs, a wide folded white cuff with a gold ornament on its outer side, and a thin gold heel and gold sole edge. [viewer: A Footwear, B side]
 - How pieces end: every edge is marked by contrast. The banner ends in a gold border and tassels, the sleeves in white cuffs with a gold band, the cape in dark knot shapes over a brighter lining, the skirt slit in a blue lining, the boots in a white cuff and gold trim. No edge is frayed or faded. [viewer: B outfit front, B front, B back]
 
-Technique: Large forms, trims, drops and tassels are geometry. [inferred] Seams, patterns and painted folds: see [Painted lines and fold shapes](../aesthetics/painted-lines-and-fold-shapes.md). Whether the crossed straps on the corset panel are modelled or painted is unverified; a close-up at a raking angle would resolve it.
+Technique: Large forms, trims and how pieces end: see [Ornament and garment edges](../aesthetics/ornament-and-garment-edges.md). Seams, patterns and painted folds: see [Painted lines and fold shapes](../aesthetics/painted-lines-and-fold-shapes.md). Whether the crossed straps on the corset panel are modelled or painted is unverified; a close-up at a raking angle would resolve it.
 
 ### 8. Detail and ornament
 
@@ -188,7 +188,7 @@ Observation:
 - A gold diamond stud sits at the back of the right garter; the banner hides the left one. [viewer: B back]
 - Gold pieces carry two or three flat tones, one per facet. [viewer: B outfit front, B back]
 
-Technique: Drops, studs, beads and tassels are simple faceted geometry with one flat tone per facet. [inferred] Which emblems are raised and which are only painted is unverified; a close-up at a raking angle would resolve it.
+Technique: How ornament is built: see [Ornament and garment edges](../aesthetics/ornament-and-garment-edges.md). Which emblems are raised and which are only painted is unverified; a close-up at a raking angle would resolve it.
 
 ### 9. Materials
 

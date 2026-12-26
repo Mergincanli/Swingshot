@@ -173,7 +173,8 @@ Observation:
 - Cuff outlines are visibly polygonal, made of straight segments. [viewer: B outfit back]
 
 Technique:
-- Large forms and the main trims are geometry. Folds are few and painted: the same darker fold shapes on sleeves and hood show under both viewers' lighting. [inferred]
+- Large forms, trims and how pieces end: see [Ornament and garment edges](../aesthetics/ornament-and-garment-edges.md).
+- Folds are few and painted: the same darker fold shapes on sleeves and hood show under both viewers' lighting. [inferred]
 - How painted folds are made across the game: see [Painted lines and fold shapes](../aesthetics/painted-lines-and-fold-shapes.md).
 
 ### 8. Detail and ornament
@@ -192,7 +193,7 @@ Observation:
 - Gold ornament carries lighter and darker flat facets. [viewer: B outfit front]
 - Which emblems are raised and which are flat: Not observable. A close-up at a raking angle would resolve it.
 
-Technique: Large trims are geometry; small ornament is painted or in low relief. [inferred]
+Technique: How ornament is built: see [Ornament and garment edges](../aesthetics/ornament-and-garment-edges.md).
 
 ### 9. Materials
 

@@ -168,7 +168,7 @@ Observation:
 - Shoes: low, dark brown, with a strap across the instep and a red-brown sole and low heel. [viewer: A Footwear, B side]
 - How pieces end: every edge is marked by contrast. The lapels end in pale scroll trim, the panels in tan piping, the cuffs in a gold ornament, the front points in tassels. No edge is frayed or faded. [viewer: B front, B back]
 
-Technique: Large forms, plates, tassels and gems are geometry. [inferred] Seams and patterns: see [Painted lines and fold shapes](../aesthetics/painted-lines-and-fold-shapes.md). Whether the scroll trim on the lapels is raised or painted is unverified; a close-up at a raking angle would resolve it.
+Technique: Large forms, trims and how pieces end: see [Ornament and garment edges](../aesthetics/ornament-and-garment-edges.md). Seams and patterns: see [Painted lines and fold shapes](../aesthetics/painted-lines-and-fold-shapes.md). Whether the scroll trim on the lapels is raised or painted is unverified; a close-up at a raking angle would resolve it.
 
 ### 8. Detail and ornament
 
@@ -185,7 +185,7 @@ Observation:
 - A chain of pale beads hangs in a swag between the two waist gems on the back. [viewer: B back, A Back Detail]
 - Gold pieces carry two or three flat tones, one per facet. [viewer: A Face, B front]
 
-Technique: Plates, studs, rings and tassels are simple faceted geometry with one flat tone per facet. [inferred] Which emblems are raised and which are only painted is unverified; a close-up at a raking angle would resolve it.
+Technique: How ornament is built: see [Ornament and garment edges](../aesthetics/ornament-and-garment-edges.md). Which emblems are raised and which are only painted is unverified; a close-up at a raking angle would resolve it.
 
 ### 9. Materials
 
