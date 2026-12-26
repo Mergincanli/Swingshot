@@ -66,7 +66,7 @@ Observation:
 - The legs are slim and read as one smooth shape from skirt to ankle, ending in ankle boots with a wide white cuff and a thin high heel. [viewer: A Front, B side]
 - The outfit front capture shows the arms lowered; every other view shows them in bind pose. [viewer: B outfit front, B front]
 
-Technique: Proportions belong to the mesh. [inferred] The developer describes character models as built from three-view drawings to shared standards for tessellation, topology and textures. [official: S1]
+Technique: How proportions are made, and how this build compares with the others: see [Body build](../aesthetics/body-build.md).
 
 ### 2. Head and face construction
 
@@ -84,7 +84,7 @@ Observation:
 - Face shading: Not observable. In-game face shots lit from the front and from the side would resolve it.
 
 Technique:
-- Brows, lash bands, lip line and the nose dot are painted in the face texture. [inferred]
+- Face surface, brows, lip line and nose dot: see [Face construction](../aesthetics/face-construction.md).
 - The developer says faces use a dedicated shadow mask that responds to light direction, because standard shading could not give the wanted face. [official: S1] Two recreations describe it as a face shadow texture [breakdown: S3] and a custom face light map. [breakdown: S4]
 
 ### 3. Eyes
@@ -99,7 +99,7 @@ Observation:
 - Each iris has one white crescent at the bottom centre, sitting on the pink band. It is in the same place in both eyes and unchanged across three camera angles and both viewers. [viewer: A Face, A 1/4 Face, A 3/4 Face, B front]
 - The iris is about 17 px wide in the largest view, so pupil shape and finer detail are Not observable. An in-game face close-up would resolve it.
 
-Technique: Iris, lashes and highlight are painted in a texture, since the highlight does not move with the viewer's camera. [inferred] Whether the game shades the eyes or adds a moving highlight: Not observable. In-game face close-ups from two angles would resolve it.
+Technique: How the iris, lashes and highlights are built: see [Eyes](../aesthetics/eyes.md). Whether the game shades the eyes or adds a moving highlight: Not observable. In-game face close-ups from two angles would resolve it.
 
 ### 4. Hair: shape language, clumps, highlight, shadow
 

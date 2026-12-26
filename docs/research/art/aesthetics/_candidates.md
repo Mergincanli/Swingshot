@@ -44,7 +44,7 @@ Characters checked so far: Amber, Xilonen, Clorinde, Navia, Zhongli, Wriothesley
 ## C3. The face is nearly featureless geometry, shaded by a light-direction mask
 
 - Side: shape for the geometry, rendering for the mask
-- Outcome: open
+- Outcome: geometry promoted to [face-construction.md](face-construction.md); mask open
 - Holds for: 7 of 7 for the geometry; 0 of 7 for the mask
 - Amber: Holds for the geometry. [viewer: A Face] [doc: amber, axis 2] The mask is Not observable; the developer describes it. [official: [Famitsu's report of the GDC 2021 talk](https://www.famitsu.com/news/202107/23228135.html)]
 - Xilonen: Holds for the geometry, with slightly raised lips. [viewer: A Face] [doc: xilonen, axis 2] The mask is Not observable.
@@ -57,7 +57,7 @@ Characters checked so far: Amber, Xilonen, Clorinde, Navia, Zhongli, Wriothesley
 ## C4. Eye highlights are painted and placed the same way in both eyes
 
 - Side: shape
-- Outcome: open
+- Outcome: promoted to [eyes.md](eyes.md). The placement holds. "Painted" is disputed: two sources that opened the models found the highlights as separate geometry
 - Holds for: 4 of 7
 - Amber: Holds. Two highlights per iris, on the same side in both eyes. [viewer: A Face, A 1/4 Face, A 3/4 Face] [doc: amber, axis 3]
 - Xilonen: Holds. One highlight per iris, at the top centre of both. [viewer: A Face, A 1/4 Face, A 3/4 Face] [doc: xilonen, axis 3]
@@ -200,7 +200,7 @@ Characters checked so far: Amber, Xilonen, Clorinde, Navia, Zhongli, Wriothesley
 ## C15. Eye recipe: thick upper lash band with a wing and one upward spike, iris darker at the top, grey band on the white
 
 - Side: shape
-- Outcome: open
+- Outcome: promoted to [eyes.md](eyes.md), with the upward spike as a common trait of the women, not a rule
 - Holds for: 3 of 7, and 4 in part
 - Amber: Holds. [viewer: A Face, B front] [doc: amber, axis 3]
 - Xilonen: Holds, with lashes in two colours and a slit pupil. [viewer: A Face, B front] [doc: xilonen, axis 3]
@@ -239,7 +239,7 @@ Characters checked so far: Amber, Xilonen, Clorinde, Navia, Zhongli, Wriothesley
 ## C18. Build: about seven head-heights tall with shoes included, legs a little over half the height
 
 - Side: shape
-- Outcome: open
+- Outcome: promoted to [body-build.md](body-build.md), as two builds, one for women and one for men
 - Holds for: 3 of 7, and 1 in part; 3 break on head-heights. The four women hold or hold in part; the three men break. Adult builds only
 - Amber: Holds. 6.9 head-heights; legs, crotch to sole, 54%. [viewer: A Front] [doc: amber, axis 1]
 - Xilonen: Holds. 7.4 head-heights including platform shoes; legs, crotch to sole, 56%. [viewer: A Front] [doc: xilonen, axis 1]

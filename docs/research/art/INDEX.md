@@ -15,5 +15,8 @@ Every doc in `docs/research/art/`, one row each. Add or update the row whenever 
 | [characters/zhongli.md](characters/zhongli.md) | character | draft | Shape only | 2026-12-26 |
 | [characters/wriothesley.md](characters/wriothesley.md) | character | draft | Shape only | 2026-12-26 |
 | [characters/valeriy.md](characters/valeriy.md) | character | draft | Shape only | 2026-12-26 |
-| [aesthetics/ornament-and-garment-edges.md](aesthetics/ornament-and-garment-edges.md) | aesthetics | draft | Established | 2026-12-26 |
 | [aesthetics/painted-lines-and-fold-shapes.md](aesthetics/painted-lines-and-fold-shapes.md) | aesthetics | draft | Established | 2026-11-13 |
+| [aesthetics/body-build.md](aesthetics/body-build.md) | aesthetics | draft | Established | 2026-12-26 |
+| [aesthetics/face-construction.md](aesthetics/face-construction.md) | aesthetics | draft | Established | 2026-12-26 |
+| [aesthetics/eyes.md](aesthetics/eyes.md) | aesthetics | draft | Established | 2026-12-26 |
+| [aesthetics/ornament-and-garment-edges.md](aesthetics/ornament-and-garment-edges.md) | aesthetics | draft | Established | 2026-12-26 |

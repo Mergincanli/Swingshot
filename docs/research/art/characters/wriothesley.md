@@ -70,7 +70,7 @@ Observation:
 - A chain with a pointed end hangs from the coat's back and stands out behind the figure in the Side view. [viewer: A Side, B side]
 - Every view shows the bind pose. [viewer: A Front, B front]
 
-Technique: Proportions belong to the mesh. [inferred] The developer describes character models as built from three-view drawings to shared standards for tessellation, topology and textures. [official: S1]
+Technique: How proportions are made, and how this build compares with the others: see [Body build](../aesthetics/body-build.md).
 
 ### 2. Head and face construction
 
@@ -89,7 +89,7 @@ Observation:
 - Face shading: Not observable. In-game face shots lit from the front and from the side would resolve it.
 
 Technique:
-- Brows, lash bands, crease lines, the mouth line, the mark under the eye and the throat lines are painted in the skin texture. [inferred]
+- Face surface, brows and mouth: see [Face construction](../aesthetics/face-construction.md). The mark under the eye and the throat lines are painted in the skin texture. [inferred]
 - The developer says faces use a dedicated shadow mask that responds to light direction, because standard shading could not give the wanted face. [official: S1] Two recreations describe it as a face shadow texture [breakdown: S3] and a custom face light map. [breakdown: S4]
 
 ### 3. Eyes
@@ -103,7 +103,7 @@ Observation:
 - No separate white highlight can be made out. The pale crescent sits in the same place in both eyes. [viewer: A Face, B front]
 - The iris is about 13 px wide in the largest view, so finer detail is Not observable. An in-game face close-up would resolve it.
 
-Technique: Iris and lashes are painted in a texture. [inferred] Whether the game shades the eyes or adds a moving highlight: Not observable. In-game face close-ups from two angles would resolve it.
+Technique: How the iris, lashes and highlights are built: see [Eyes](../aesthetics/eyes.md). Whether the game shades the eyes or adds a moving highlight: Not observable. In-game face close-ups from two angles would resolve it.
 
 ### 4. Hair: shape language, clumps, highlight, shadow
 
