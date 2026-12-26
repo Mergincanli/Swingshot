@@ -67,7 +67,7 @@ Observation:
 - With the coat on, the outline changes: fur puffs widen both shoulders past the upper arms, and long pointed coat tails fall to mid-calf on both sides of the legs. [viewer: A Front, A Back]
 - Without the coat, the outline is narrow and close to the body, broken only by ears, hair, tail and one sleeved arm. [viewer: B front]
 
-Technique: Proportions belong to the mesh. [inferred] The developer describes character models as built from three-view drawings to shared standards for tessellation, topology and textures. [official: S1]
+Technique: How proportions are made, and how this build compares with the others: see [Body build](../aesthetics/body-build.md).
 
 ### 2. Head and face construction
 
@@ -85,7 +85,7 @@ Observation:
 - Face shading: Not observable. In-game face shots lit from the front and from the side would resolve it.
 
 Technique:
-- Brows, lash lines, lip colour and the nose dot are painted in the face texture: the dot sits in the same place under both viewers' lighting. [inferred]
+- Face surface, brows, lips and nose dot: see [Face construction](../aesthetics/face-construction.md).
 - Face shading: see [Face shading](../aesthetics/face-shading.md).
 
 ### 3. Eyes
@@ -101,7 +101,7 @@ Observation:
 - The eye opening is flat: its height is about 0.35 of the eye's width. [viewer: A Face]
 - The iris is about 20 px wide in the largest view, so finer detail is Not observable. An in-game face close-up would resolve it.
 
-Technique: Iris, lashes and highlight are painted in a texture, since the highlight does not move with the viewer's camera. [inferred] Whether the game shades the eyes or adds a moving highlight: Not observable. In-game face close-ups from two angles would resolve it.
+Technique: How the iris, lashes and highlights are built: see [Eyes](../aesthetics/eyes.md). Whether the game shades the eyes or adds a moving highlight: Not observable. In-game face close-ups from two angles would resolve it.
 
 ### 4. Hair: shape language, clumps, highlight, shadow
 
@@ -119,7 +119,7 @@ Observation:
 - Highlight shape, shadow tone and whether the highlight moves with the camera: Not observable. Two in-game hair close-ups from different camera heights, in daylight, would resolve it.
 
 Technique:
-- Hair is built from solid clumps, with braids modelled as geometry and strand lines and the colour gradient painted on. [inferred]
+- Cap, locks, braids, strand lines and the colour shift: see [Hair construction](../aesthetics/hair-construction.md).
 - One recreation reports that shine marks painted in the hair textures mask a real-time specular highlight. [breakdown: S4] If the flat marks on her hair are such shine marks, they would be part of that system; this is unverified.
 
 ### 5. Skin: tone, shading bands, rim light
@@ -165,7 +165,7 @@ Observation:
 - Coat faces: the inside is orange-brown with chevron bands in orange, yellow, cream and teal near the hem. The outside is dark purple-brown with gold edging and zigzag lines, two long cream tails and red points near the hem. [viewer: A Front, A Back]
 - How pieces end: every edge is marked by contrast. The shorts end in a frayed white fringe, the sleeve in a printed cuff, the wraps in gold plates, the coat tails in points with hanging pendants. [viewer: B front, A Front] The fringe and rips are irregular edges, unlike the clean trim bands on Amber.
 
-Technique: Large forms, trims, fringe pieces and pendants are geometry. [inferred] Weave lines and patterns: see [Painted lines and fold shapes](../aesthetics/painted-lines-and-fold-shapes.md). Whether the fringe is solid geometry or flat cut-out pieces is unverified; a close-up would resolve it.
+Technique: Large forms, trims and how pieces end: see [Ornament and garment edges](../aesthetics/ornament-and-garment-edges.md). Weave lines and patterns: see [Painted lines and fold shapes](../aesthetics/painted-lines-and-fold-shapes.md). Whether the fringe is solid geometry or flat cut-out pieces is unverified; a close-up would resolve it.
 
 ### 8. Detail and ornament
 
@@ -187,7 +187,7 @@ Observation:
 - Coat: gold brackets with orange wedge shapes below the lattice at the back, gold studs along the edges, and gold chevron-and-diamond pendants hanging from the points of the tails. [viewer: A Back Detail, A Front]
 - Studs and plates carry three or four flat tones, one per facet. [viewer: B front]
 
-Technique: Studs, plates and pendants are simple faceted geometry with one flat tone per facet. [inferred] Which facets are modelled and which are only painted is unverified; a close-up at a raking angle would resolve it.
+Technique: How ornament is built: see [Ornament and garment edges](../aesthetics/ornament-and-garment-edges.md). Which facets are modelled and which are only painted is unverified; a close-up at a raking angle would resolve it.
 
 ### 9. Materials
 
@@ -196,7 +196,7 @@ Observation:
 - The viewers show only the painting underneath. Silver studs and gold plates are painted in three or four flat tones per piece. The fur is one flat dark grey with a jagged edge. The chest gem is painted with a symbol and a lighter rim. [viewer: B front, A Face, A Front]
 - The neck panel is see-through in both viewers. [viewer: A Face, B front] How the game renders it: Not observable.
 
-Technique: Unverified. One recreation describes metal as a matcap combined with a real-time specular term [breakdown: S4]; the other uses a matcap-style gradient lookup driven by the view and light directions. [breakdown: S3]
+Technique: Unverified in-game. How recreations shade metal: see [Palette and metal colour](../aesthetics/palette-and-metal-colour.md).
 
 ### 10. Colour
 
@@ -230,7 +230,7 @@ Observation: Base colours were sampled from B front and B back, the more evenly 
 - Iris and braid-pink values were not sampled: Not observable at this size. A close-up would resolve it.
 - Lit tone and shadow tone per colour: Not observable. In-game shots of the same pose in direct sun and in shade would resolve it.
 
-Technique: Each material region holds one flat base colour in the texture; the hair gradient is painted. [inferred] One recreation reports that the game sets shadow colours per character with shadow ramps. [breakdown: S4] Unverified on Xilonen.
+Technique: Flat base colours: see [Palette and metal colour](../aesthetics/palette-and-metal-colour.md). The hair gradient is painted. [inferred] One recreation reports that the game sets shadow colours per character with shadow ramps. [breakdown: S4] Unverified on Xilonen.
 
 ### 11. Weapon
 

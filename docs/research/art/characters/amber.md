@@ -68,7 +68,7 @@ Observation:
 - Hip accessories break the outline on both sides: a tall case on the right thigh, and on the left a pouch plus a hanging tassel that ends just below the top of the white boot. [viewer: A Front, B front]
 - In-game, in idle pose, the arms hang and the sleeves read as wide bells, so the outline is narrower than in bind pose. Height is at least 6.3 head-heights down to the ankle; grass hides the feet. [shot: ingame-front]
 
-Technique: Proportions belong to the mesh. [inferred] The developer describes character models as built from three-view drawings to shared standards for tessellation, topology and textures. [official: S1]
+Technique: How proportions are made, and how this build compares with the others: see [Body build](../aesthetics/body-build.md).
 
 ### 2. Head and face construction
 
@@ -86,7 +86,7 @@ Observation:
 - Viewer B's lighting shows lip and nose volume as soft shading, while the in-game face is one flat tone with a single small highlight dot on the nose and a short mouth line. [viewer: B front] [shot: ingame-front]
 
 Technique:
-- Brows, lash lines and mouth line are drawn in the face texture. [inferred]
+- Face surface, brows and mouth: see [Face construction](../aesthetics/face-construction.md).
 - Face shading: see [Face shading](../aesthetics/face-shading.md).
 
 ### 3. Eyes
@@ -102,7 +102,7 @@ Observation:
 - The iris is about 35 px wide in the largest view, so finer detail is Not observable. An in-game face close-up would resolve it.
 - In-game the irises read yellower than in either viewer. [shot: ingame-front]
 
-Technique: Iris, lashes and highlights are painted in a texture, since the highlights do not move with the viewer's camera. [inferred] Whether the game shades the eyes or adds a moving highlight: Not observable. In-game face close-ups from two angles would resolve it.
+Technique: How the iris, lashes and highlights are built: see [Eyes](../aesthetics/eyes.md). Whether the game shades the eyes or adds a moving highlight: Not observable. In-game face close-ups from two angles would resolve it.
 
 ### 4. Hair: shape language, clumps, highlight, shadow
 
@@ -120,7 +120,7 @@ Observation:
 - In-game the hair reads as a dark wine-brown, about `#5A2D3A`, redder and more saturated than the viewers' base colour. [shot: ingame-front]
 
 Technique:
-- Hair is built from solid clumps, with strand lines and the crown-to-tip gradient painted on. [inferred]
+- Cap, locks, strand lines and the colour shift: see [Hair construction](../aesthetics/hair-construction.md).
 - One recreation reports that shine marks painted in the hair textures mask a real-time specular highlight. [breakdown: S4] Another shows the highlight only where the hair is lit and trims it at the sides with a view-dependent term. [breakdown: S3] Neither is observed on Amber.
 
 ### 5. Skin: tone, shading bands, rim light
@@ -172,7 +172,8 @@ Observation:
 - Cuff outlines are visibly polygonal, made of straight segments. [viewer: B outfit back]
 
 Technique:
-- Large forms and the main trims are geometry. Folds are few and painted: the same darker fold shapes on sleeves and hood show under both viewers' lighting. [inferred]
+- Large forms, trims and how pieces end: see [Ornament and garment edges](../aesthetics/ornament-and-garment-edges.md).
+- Folds are few and painted: the same darker fold shapes on sleeves and hood show under both viewers' lighting. [inferred]
 - How painted folds are made across the game: see [Painted lines and fold shapes](../aesthetics/painted-lines-and-fold-shapes.md).
 
 ### 8. Detail and ornament
@@ -191,7 +192,7 @@ Observation:
 - Gold ornament carries lighter and darker flat facets. [viewer: B outfit front]
 - Which emblems are raised and which are flat: Not observable. A close-up at a raking angle would resolve it.
 
-Technique: Large trims are geometry; small ornament is painted or in low relief. [inferred]
+Technique: How ornament is built: see [Ornament and garment edges](../aesthetics/ornament-and-garment-edges.md).
 
 ### 9. Materials
 
@@ -200,7 +201,7 @@ Observation:
 - The viewers show only the painting underneath. Gold trim is painted in two or three flat tones. The goggle lenses are painted as a vertical gradient from dark brown to orange-brown. The gem is painted with a bright rim. [viewer: B outfit front, B front]
 - In-game the corset emblem samples at about `#B99C7F`, close in saturation and value to the viewer's `#BFAB86`, and the goggle rims carry brighter spots up to about `#F3CDAF`. [shot: ingame-front]
 
-Technique: Unverified. One recreation describes metal as a matcap combined with a real-time specular term. [breakdown: S4] The other uses a matcap-style gradient lookup driven by the view and light directions. [breakdown: S3]
+Technique: Unverified in-game. How recreations shade metal: see [Palette and metal colour](../aesthetics/palette-and-metal-colour.md).
 
 ### 10. Colour
 
@@ -231,7 +232,7 @@ Observation: Base colours were sampled from B front and B back, the most evenly 
 - Daylight still: red `#902126`, hair `#5A2D3A`, corset `#43262B`, white `#C0B5B4`, skin `#F5CCB0`. Against the viewer's base colours these are darker, more saturated and shifted toward red. The white reading suggests the figure is in shade or the still has a warm cast. [shot: ingame-front]
 - In dim light the white boots split into two flat tones with a hard edge, lit about `#A4A5A4` and shadow about `#756B78`. The shadow tone is cooler and leans purple; it is not just darker. [shot: ingame-back]
 
-Technique: Each material region holds one flat base colour in the texture, with a few painted darker shapes. [inferred] One recreation reports that the game sets the colours on each side of the shadow edge per character with shadow ramps. [breakdown: S4] Unverified on Amber.
+Technique: Flat base colours: see [Palette and metal colour](../aesthetics/palette-and-metal-colour.md). A few darker shapes are painted. [inferred] One recreation reports that the game sets the colours on each side of the shadow edge per character with shadow ramps. [breakdown: S4] Unverified on Amber.
 
 ### 11. Weapon
 
