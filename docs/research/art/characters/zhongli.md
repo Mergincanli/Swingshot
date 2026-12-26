@@ -67,7 +67,7 @@ Observation:
 - The legs are straight and slim under the coat and end in low shoes with a low heel. [viewer: B front, B side]
 - Every view shows the bind pose. [viewer: A Front, B front]
 
-Technique: Proportions belong to the mesh. [inferred] The developer describes character models as built from three-view drawings to shared standards for tessellation, topology and textures. [official: S1]
+Technique: How proportions are made, and how this build compares with the others: see [Body build](../aesthetics/body-build.md).
 
 ### 2. Head and face construction
 
