@@ -8,14 +8,20 @@ Every doc in `docs/research/art/`, one row each. Add or update the row whenever 
 
 | Doc | Type | Status | Confidence | Updated |
 |---|---|---|---|---|
-| [characters/amber.md](characters/amber.md) | character | draft | Low | 2026-11-13 |
-| [characters/xilonen.md](characters/xilonen.md) | character | draft | Shape only | 2026-11-13 |
-| [characters/clorinde.md](characters/clorinde.md) | character | draft | Shape only | 2026-11-13 |
-| [characters/navia.md](characters/navia.md) | character | draft | Shape only | 2026-11-13 |
-| [characters/zhongli.md](characters/zhongli.md) | character | draft | Shape only | 2026-11-13 |
-| [characters/wriothesley.md](characters/wriothesley.md) | character | draft | Shape only | 2026-11-13 |
-| [characters/valeriy.md](characters/valeriy.md) | character | draft | Shape only | 2026-11-13 |
+| [characters/amber.md](characters/amber.md) | character | draft | Low | 2026-12-26 |
+| [characters/xilonen.md](characters/xilonen.md) | character | draft | Shape only | 2026-12-26 |
+| [characters/clorinde.md](characters/clorinde.md) | character | draft | Shape only | 2026-12-26 |
+| [characters/navia.md](characters/navia.md) | character | draft | Shape only | 2026-12-26 |
+| [characters/zhongli.md](characters/zhongli.md) | character | draft | Shape only | 2026-12-26 |
+| [characters/wriothesley.md](characters/wriothesley.md) | character | draft | Shape only | 2026-12-26 |
+| [characters/valeriy.md](characters/valeriy.md) | character | draft | Shape only | 2026-12-26 |
 | [aesthetics/painted-lines-and-fold-shapes.md](aesthetics/painted-lines-and-fold-shapes.md) | aesthetics | draft | Established | 2026-11-13 |
+| [aesthetics/body-build.md](aesthetics/body-build.md) | aesthetics | draft | Established | 2026-12-26 |
+| [aesthetics/face-construction.md](aesthetics/face-construction.md) | aesthetics | draft | Established | 2026-12-26 |
+| [aesthetics/eyes.md](aesthetics/eyes.md) | aesthetics | draft | Established | 2026-12-26 |
+| [aesthetics/ornament-and-garment-edges.md](aesthetics/ornament-and-garment-edges.md) | aesthetics | draft | Established | 2026-12-26 |
+| [aesthetics/hair-construction.md](aesthetics/hair-construction.md) | aesthetics | draft | Established | 2026-12-26 |
+| [aesthetics/palette-and-metal-colour.md](aesthetics/palette-and-metal-colour.md) | aesthetics | draft | Established | 2026-12-26 |
 | [aesthetics/outlines.md](aesthetics/outlines.md) | aesthetics | draft | Sourced | 2026-12-26 |
 | [aesthetics/face-shading.md](aesthetics/face-shading.md) | aesthetics | draft | Sourced | 2026-12-26 |
 | [aesthetics/shadow-colour-and-self-shadowing.md](aesthetics/shadow-colour-and-self-shadowing.md) | aesthetics | draft | Emerging | 2026-12-26 |
