@@ -44,7 +44,7 @@ Characters checked so far: Amber, Xilonen, Clorinde, Navia, Zhongli, Wriothesley
 ## C3. The face is nearly featureless geometry, shaded by a light-direction mask
 
 - Side: shape for the geometry, rendering for the mask
-- Outcome: open
+- Outcome: geometry promoted to [face-construction.md](face-construction.md); mask open
 - Holds for: 7 of 7 for the geometry; 0 of 7 for the mask
 - Amber: Holds for the geometry. [viewer: A Face] [doc: amber, axis 2] The mask is Not observable; the developer describes it. [official: [Famitsu's report of the GDC 2021 talk](https://www.famitsu.com/news/202107/23228135.html)]
 - Xilonen: Holds for the geometry, with slightly raised lips. [viewer: A Face] [doc: xilonen, axis 2] The mask is Not observable.
@@ -57,7 +57,7 @@ Characters checked so far: Amber, Xilonen, Clorinde, Navia, Zhongli, Wriothesley
 ## C4. Eye highlights are painted and placed the same way in both eyes
 
 - Side: shape
-- Outcome: open
+- Outcome: promoted to [eyes.md](eyes.md). The placement holds. "Painted" is disputed: two sources that opened the models found the highlights as separate geometry
 - Holds for: 4 of 7
 - Amber: Holds. Two highlights per iris, on the same side in both eyes. [viewer: A Face, A 1/4 Face, A 3/4 Face] [doc: amber, axis 3]
 - Xilonen: Holds. One highlight per iris, at the top centre of both. [viewer: A Face, A 1/4 Face, A 3/4 Face] [doc: xilonen, axis 3]
@@ -70,7 +70,7 @@ Characters checked so far: Amber, Xilonen, Clorinde, Navia, Zhongli, Wriothesley
 ## C5. Hair is a cap plus thick pointed clumps with painted strand lines and gradient
 
 - Side: shape
-- Outcome: open
+- Outcome: promoted to [hair-construction.md](hair-construction.md)
 - Holds for: 7 of 7 for the cap, the clumps and the strand lines; 3 of 7 for the gradient
 - Amber: Holds. Straight locks and a slight crown-to-tip shift. [viewer: B back] [doc: amber, axis 4]
 - Xilonen: Holds. Curled clumps, braids modelled as geometry and a three-stop gradient. [viewer: B back] [doc: xilonen, axis 4]
@@ -83,7 +83,7 @@ Characters checked so far: Amber, Xilonen, Clorinde, Navia, Zhongli, Wriothesley
 ## C6. Gold metal is a desaturated khaki with flat facets
 
 - Side: shape
-- Outcome: open
+- Outcome: promoted to [palette-and-metal-colour.md](palette-and-metal-colour.md)
 - Holds for: 6 of 7
 - Amber: Holds. About `#BFAB86`. [viewer: B outfit front] [doc: amber, axes 8 and 10]
 - Xilonen: Holds. About `#AB9873`. [viewer: B front] [doc: xilonen, axes 8 and 10]
@@ -96,7 +96,7 @@ Characters checked so far: Amber, Xilonen, Clorinde, Navia, Zhongli, Wriothesley
 ## C7. Every garment edge is marked by contrast
 
 - Side: shape
-- Outcome: open
+- Outcome: promoted to [ornament-and-garment-edges.md](ornament-and-garment-edges.md)
 - Holds for: 7 of 7
 - Amber: Holds, as trim bands and hard colour changes. [viewer: B outfit front, B outfit back] [doc: amber, axis 7]
 - Xilonen: Holds, as a frayed fringe, a printed cuff, plates and pendants. The fringe and rips are irregular edges, not bands. [viewer: B front, A Front] [doc: xilonen, axis 7]
@@ -109,13 +109,13 @@ Characters checked so far: Amber, Xilonen, Clorinde, Navia, Zhongli, Wriothesley
 ## C8. Palette: dark low-saturation base, one saturated colour, white, small gold accent
 
 - Side: shape
-- Outcome: open
+- Outcome: promoted to [palette-and-metal-colour.md](palette-and-metal-colour.md)
 - Holds for: 3 of 7, and 3 in part
 - Amber: Holds. [viewer: B front] [doc: amber, axis 10]
 - Xilonen: Breaks. Skin is the largest area and several saturated hues sit side by side. [viewer: B front, A Front] [doc: xilonen, axis 10]
 - Clorinde: Holds. A charcoal and navy base, one blue-violet family at 38–48% saturation, white, and gold at 8% of the front view. Gold rises to 16% from behind, and sheer tights add a fifth tone. [viewer: B front, B back] [doc: clorinde, axis 10]
 - Navia: Holds. A base of near-black, brown-black and navy, one yellow at 54–57% saturation, white, and gold. The yellow sits mostly behind the figure, and pale blonde hair is a second large light area. [viewer: B front, B back] [doc: navia, axis 10]
-- Zhongli: Holds in part. A dark base, white and pale gold are there; the colour family is brown at low to medium saturation, and the saturated amber stays under 2% of the area. [viewer: B front, B back] [doc: zhongli, axis 10]
+- Zhongli: Holds in part. A dark base, white and pale gold are there; the colour family is brown at low to medium saturation, and the saturated amber takes at most about 2% of the area. [viewer: B front, B back] [doc: zhongli, axis 10]
 - Wriothesley: Holds in part. A dark base and one dark red are there; there is no white and almost no gold. Light grey and silver take their places. [viewer: B front, B back] [doc: wriothesley, axis 10]
 - Valeriy: Holds in part. A dark base, one violet, white and gold are there; the violet is low in saturation and the gold is 11% of the front view and 16% of the back, not a small accent. [viewer: A Front, A Back] [doc: valeriy, axis 10]
 
@@ -174,7 +174,7 @@ Characters checked so far: Amber, Xilonen, Clorinde, Navia, Zhongli, Wriothesley
 ## C13. The body is symmetric; asymmetry comes from one-sided accessories
 
 - Side: shape
-- Outcome: open
+- Outcome: promoted to [ornament-and-garment-edges.md](ornament-and-garment-edges.md)
 - Holds for: 7 of 7
 - Amber: Holds. Four one-sided items on an otherwise mirror-symmetric design. [viewer: B front, B back] [doc: amber, axis 8]
 - Xilonen: Holds. More than a dozen one-sided items. [viewer: B front, B back] [doc: xilonen, axis 8]
@@ -187,7 +187,7 @@ Characters checked so far: Amber, Xilonen, Clorinde, Navia, Zhongli, Wriothesley
 ## C14. Detail sits in clusters separated by large plain areas of cloth or skin
 
 - Side: shape
-- Outcome: open
+- Outcome: promoted to [ornament-and-garment-edges.md](ornament-and-garment-edges.md)
 - Holds for: 7 of 7
 - Amber: Holds. Five clusters; the plain areas are cloth and hair. [viewer: A Front, B front] [doc: amber, axis 8]
 - Xilonen: Holds. Five clusters; the plain areas are mostly bare skin. [viewer: B front, B back] [doc: xilonen, axis 8]
@@ -200,7 +200,7 @@ Characters checked so far: Amber, Xilonen, Clorinde, Navia, Zhongli, Wriothesley
 ## C15. Eye recipe: thick upper lash band with a wing and one upward spike, iris darker at the top, grey band on the white
 
 - Side: shape
-- Outcome: open
+- Outcome: promoted to [eyes.md](eyes.md), with the upward spike as a common trait of the women, not a rule
 - Holds for: 3 of 7, and 4 in part
 - Amber: Holds. [viewer: A Face, B front] [doc: amber, axis 3]
 - Xilonen: Holds, with lashes in two colours and a slit pupil. [viewer: A Face, B front] [doc: xilonen, axis 3]
@@ -213,7 +213,7 @@ Characters checked so far: Amber, Xilonen, Clorinde, Navia, Zhongli, Wriothesley
 ## C16. No pure black; the darkest values sit at about 20–25%
 
 - Side: shape
-- Outcome: open
+- Outcome: promoted to [palette-and-metal-colour.md](palette-and-metal-colour.md)
 - Holds for: 5 of 7, and 2 in part
 - Amber: Holds. Darkest areas at 20–24% value, mostly leaning red. [viewer: B front] [doc: amber, axis 10]
 - Xilonen: Holds. Darkest areas at 20–25% value, close to neutral. [viewer: B front, A Front] [doc: xilonen, axis 10]
@@ -239,7 +239,7 @@ Characters checked so far: Amber, Xilonen, Clorinde, Navia, Zhongli, Wriothesley
 ## C18. Build: about seven head-heights tall with shoes included, legs a little over half the height
 
 - Side: shape
-- Outcome: open
+- Outcome: promoted to [body-build.md](body-build.md), as two builds, one for women and one for men
 - Holds for: 3 of 7, and 1 in part; 3 break on head-heights. The four women hold or hold in part; the three men break. Adult builds only
 - Amber: Holds. 6.9 head-heights; legs, crotch to sole, 54%. [viewer: A Front] [doc: amber, axis 1]
 - Xilonen: Holds. 7.4 head-heights including platform shoes; legs, crotch to sole, 56%. [viewer: A Front] [doc: xilonen, axis 1]
