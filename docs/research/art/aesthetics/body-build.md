@@ -14,7 +14,7 @@ How the numbers are counted:
 - Hats, Amber's bow and Zhongli's crown tuft are left out.
 - All values are approximate.
 
-Face, hair, clothing shapes and ornament are other topics.
+The face is in [Face construction](face-construction.md), the hair in [Hair construction](hair-construction.md), and garment edges and ornament in [Ornament and garment edges](ornament-and-garment-edges.md).
 
 ## Production brief: Blender
 

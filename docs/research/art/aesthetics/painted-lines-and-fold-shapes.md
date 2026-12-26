@@ -6,7 +6,7 @@ Checked on: Amber, Xilonen, Clorinde, Navia.
 
 Candidates taken in: C1, C2.
 
-This doc covers lines and darker shapes on cloth, skin, boots and gloves. Lines on the face and in the hair, outlines, and shading are other topics.
+This doc covers lines and darker shapes on cloth, skin, boots and gloves. Lines on the face are in [Face construction](face-construction.md) and lines in the hair in [Hair construction](hair-construction.md). Outlines are in [Outlines](outlines.md), and shading is in [Shadow colour and self-shadowing](shadow-colour-and-self-shadowing.md).
 
 ## Production brief: Blender
 
@@ -80,7 +80,7 @@ Tool documentation is listed under each brief.
 ## Open questions
 
 1. Do the painted lines and fold shapes show in-game on the other three characters? Only Amber's knee creases and corset seams have been seen in an in-game shot. Full-body in-game shots in flat light would settle it.
-2. How do the painted fold shapes behave in shade: do they stay visible under the game's shadow tone, or merge with it? This waits for the shading topic and for in-game shots of one pose in sun and in shade.
+2. How do the painted fold shapes behave in shade: do they stay visible under the game's shadow tone, or merge with it? [Shadow colour and self-shadowing](shadow-colour-and-self-shadowing.md) records one author who says the game's painted shadows stay visible in dark places. That is about painted shadows in general, not about fold shapes. In-game shots of one pose in sun and in shade would show it.
 3. Which patterns and emblems are painted, and which are raised geometry? A close-up at a raking angle would show it.
 4. Does the game draw any inner line of its own on top of the painted ones? [Outlines](outlines.md) records one lead: a texture of detail lines whose thickness changes with distance. Close-ups of a seam at two distances would show whether it is used here.
 5. Do the two recreations say anything about painted seam lines? Re-reading them for this point would settle it.

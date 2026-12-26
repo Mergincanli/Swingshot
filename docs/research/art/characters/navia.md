@@ -124,7 +124,7 @@ Observation:
 
 Technique:
 - Cap, locks, ringlets and strand lines: see [Hair construction](../aesthetics/hair-construction.md).
-- One recreation reports that shine marks painted in the hair textures mask a real-time specular highlight. [breakdown: S4] The marks both viewers show would fit such a mask; this is unverified. See candidate C17 in [aesthetics/_candidates.md](../aesthetics/_candidates.md).
+- Highlights: see [Hair highlights](../aesthetics/hair-highlights.md). The marks both viewers show would fit a painted mask; this is unverified.
 
 ### 5. Skin: tone, shading bands, rim light
 

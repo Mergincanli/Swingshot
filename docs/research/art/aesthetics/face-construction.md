@@ -6,7 +6,7 @@ Checked on: Amber, Xilonen, Clorinde, Navia, Zhongli, Wriothesley, Valeriy. Adul
 
 Candidates taken in: C3, geometry side only.
 
-This doc covers the surface of the face, nose, mouth, jaw, brows, ears, painted face marks, and where the eyes sit. The eye itself, the hair, outlines and the way light falls on the face are other topics. The shading side of C3 stays in [_candidates.md](_candidates.md); the sources on it are in section 2 of the [character rendering report](../references/reports/2026-12-26-character-rendering.md).
+This doc covers the surface of the face, nose, mouth, jaw, brows, ears, painted face marks, and where the eyes sit. The eye itself is in [Eyes](eyes.md), the hair in [Hair construction](hair-construction.md), and outlines in [Outlines](outlines.md). The way light falls on the face, which is the shading side of C3, is in [Face shading](face-shading.md).
 
 ## Production brief: Blender
 
@@ -82,7 +82,7 @@ All values in the table: axis 2 of each character's doc. [doc: amber, axis 2] [d
 - Eye size: on three women, each eye with its lash wings takes about a third of the face width. [doc: amber, axis 2] [doc: xilonen, axis 2] [doc: navia, axis 2] With the gaps above, both eyes and the space between them fill about 90% to 100% of the face from the front. [inferred] It was not measured on the other four.
 - Women and men: the three men have longer faces than the four women and no lip colour. [doc: zhongli, axis 2] [doc: wriothesley, axis 2] [doc: valeriy, axis 2] The gap between the eyes does not separate the two groups, and neither does brow thickness, because Valeriy's brows are thin. [inferred]
 - Lip colour is muted. Navia's reading works out at about 16% saturation and 81% value. [doc: navia, axis 2]
-- Pink tint near the eyes: faint under each eye on Amber, soft round the outer corner on Navia. [doc: amber, axis 2] [doc: navia, axis 2] None is recorded on the other five; a red-orange mark on Zhongli's lower lids belongs to the eyes topic.
+- Pink tint near the eyes: faint under each eye on Amber, soft round the outer corner on Navia. [doc: amber, axis 2] [doc: navia, axis 2] None is recorded on the other five; the red-orange mark on Zhongli's lower lids is in [Eyes](eyes.md).
 - Nose dot: recorded on all four women, on Amber only in-game. [doc: amber, axis 2] [doc: xilonen, axis 2] [doc: clorinde, axis 2] [doc: navia, axis 2] None is recorded on the men, whose heads are 62 to 84 px tall in the view used, against 98 and 102 px for Amber and Xilonen. [doc: zhongli, axis 1] [doc: wriothesley, axis 1] [doc: valeriy, axis 1] [doc: amber, axis 1] [doc: xilonen, axis 1]
 - Face colour, viewer readings (Xilonen was sampled on the body only): Amber `#FFEDD7`, Clorinde `#E5D7CB`, Navia `#E7DBD0`, Zhongli `#F3E3D0`, Wriothesley `#E2CABF`, and Valeriy `#ECD5CF` from the other viewer. [doc: amber, axis 5] [doc: clorinde, axis 5] [doc: navia, axis 5] [doc: zhongli, axis 5] [doc: wriothesley, axis 5] [doc: valeriy, axis 5] In-game, in daylight, Amber's face reads about `#F5CCB0` and her neck about `#F5BFA1`, with a hard edge between them under the jaw. [shot: ingame-front] [doc: amber, axis 5] Neither viewer is a reference for brightness, as recorded in [viewers.md](../references/viewers.md).
 
@@ -122,7 +122,7 @@ Disagreements:
 - **Released model or game model.** The authors of S6 and S7 each suspect that the game's own model or data differs from the released one. In-game close-ups from the side would settle it for the visible shape, not for the parts.
 - **Brows behind hair.** A player wiki says Skirk and Dahlia are the first characters whose hair is see-through, and that up close their eyes and brows show through it. [community: S11] Both arrived in version 5.7. [official: S12] The version Luna V notes fix a fault on Nefer "where her bangs overlap with her eyebrows and eyelashes", so the game treats that overlap as a special case on at least one more character. [official: S13] For older characters no source was found that says whether the game draws brows over the hair.
 - **Blush.** S6 found it as a hidden shape in a released model. The research report notes, from a project that works from the game's own settings, that blush is a mask on the face. [report: character rendering, section 2] That project's page could not be reopened for this doc.
-- **Nose dot.** It shows under both viewers on Xilonen [doc: xilonen, axis 2], which suggests paint. [inferred] The version 5.7 notes fix a "nose highlight" on Escoffier. [official: S12] Whether the dot is paint, a light effect or both is a question for the face shading topic.
+- **Nose dot.** It shows under both viewers on Xilonen [doc: xilonen, axis 2], which suggests paint. [inferred] The version 5.7 notes fix a "nose highlight" on Escoffier. [official: S12] Whether the dot is paint, a light effect or both is an open question in [Face shading](face-shading.md).
 
 ## Sources
 

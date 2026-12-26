@@ -6,7 +6,7 @@ Checked on: Amber, Xilonen, Clorinde, Navia, Zhongli, Wriothesley, Valeriy. All 
 
 Candidates taken in: C7, C13, C14.
 
-This doc covers how garment pieces end, where ornament sits and what is left plain, and what sits on one side only. Lines and folds painted on the surface are in [painted-lines-and-fold-shapes.md](painted-lines-and-fold-shapes.md). The colour of gold and silver is candidate C6, and the palette is C8, both in [_candidates.md](_candidates.md). Outlines, rim light and shading are other topics.
+This doc covers how garment pieces end, where ornament sits and what is left plain, and what sits on one side only. Lines and folds painted on the surface are in [painted-lines-and-fold-shapes.md](painted-lines-and-fold-shapes.md). The colour of gold and silver and the palette are in [Palette and metal colour](palette-and-metal-colour.md). Outlines, rim light and shading have their own docs: [Outlines](outlines.md), [Rim light](rim-light.md) and [Shadow colour and self-shadowing](shadow-colour-and-self-shadowing.md).
 
 All colour numbers are viewer readings. Neither viewer is a reference for brightness, as recorded in [references/viewers.md](../references/viewers.md). Use the numbers as gaps between two tones, not as exact targets.
 
@@ -143,7 +143,7 @@ Disagreements:
 - S2. [Pavel Kornev on Habr, frame capture of the mobile build](https://habr.com/en/articles/874866), 20 January 2025, in Russian. Triangle counts and texture sheets of characters. The author also took models and textures out of the game; only the facts are used here.
 - S3. [himoqiuhan, recreation of Genshin character rendering](https://himoqiuhan.github.io/2023/12/07/Projects-GenshinLikeRenderingInURP2-Avatar/index.html), 7 December 2023, in Chinese. What the alpha channel of character textures holds; clipping of petals.
 - S4. [ShaderJoy on Juejin](https://juejin.cn/post/7207631397094948920), 7 March 2023, in Chinese. A repost of a Zhihu article; the alpha channel as a glow mask.
-- [Famitsu report of miHoYo's GDC 2021 talk](https://www.famitsu.com/news/202107/23228135.html), [bjayers](https://bjayers.artstation.com/blog/category/5) and [Adrian Mendez](https://adrianmendez.artstation.com/projects/wJZ4Gg) were read again for this topic. All three are silent on trims, clusters and one-sided items. The last two describe the shine on metal, which belongs to C6.
+- [Famitsu report of miHoYo's GDC 2021 talk](https://www.famitsu.com/news/202107/23228135.html), [bjayers](https://bjayers.artstation.com/blog/category/5) and [Adrian Mendez](https://adrianmendez.artstation.com/projects/wJZ4Gg) were read again for this topic. All three are silent on trims, clusters and one-sided items. The last two describe the shine on metal, which is in [Palette and metal colour](palette-and-metal-colour.md).
 - Character docs: [amber.md](../characters/amber.md), [xilonen.md](../characters/xilonen.md), [clorinde.md](../characters/clorinde.md), [navia.md](../characters/navia.md), [zhongli.md](../characters/zhongli.md), [wriothesley.md](../characters/wriothesley.md), [valeriy.md](../characters/valeriy.md).
 - Viewer limits: [references/viewers.md](../references/viewers.md).
 
