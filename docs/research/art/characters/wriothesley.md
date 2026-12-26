@@ -70,7 +70,7 @@ Observation:
 - A chain with a pointed end hangs from the coat's back and stands out behind the figure in the Side view. [viewer: A Side, B side]
 - Every view shows the bind pose. [viewer: A Front, B front]
 
-Technique: Proportions belong to the mesh. [inferred] The developer describes character models as built from three-view drawings to shared standards for tessellation, topology and textures. [official: S1]
+Technique: How proportions are made, and how this build compares with the others: see [Body build](../aesthetics/body-build.md).
 
 ### 2. Head and face construction
 
@@ -89,7 +89,7 @@ Observation:
 - Face shading: Not observable. In-game face shots lit from the front and from the side would resolve it.
 
 Technique:
-- Brows, lash bands, crease lines, the mouth line, the mark under the eye and the throat lines are painted in the skin texture. [inferred]
+- Face surface, brows and mouth: see [Face construction](../aesthetics/face-construction.md). The mark under the eye and the throat lines are painted in the skin texture. [inferred]
 - Face shading: see [Face shading](../aesthetics/face-shading.md).
 
 ### 3. Eyes
@@ -103,7 +103,7 @@ Observation:
 - No separate white highlight can be made out. The pale crescent sits in the same place in both eyes. [viewer: A Face, B front]
 - The iris is about 13 px wide in the largest view, so finer detail is Not observable. An in-game face close-up would resolve it.
 
-Technique: Iris and lashes are painted in a texture. [inferred] Whether the game shades the eyes or adds a moving highlight: Not observable. In-game face close-ups from two angles would resolve it.
+Technique: How the iris, lashes and highlights are built: see [Eyes](../aesthetics/eyes.md). Whether the game shades the eyes or adds a moving highlight: Not observable. In-game face close-ups from two angles would resolve it.
 
 ### 4. Hair: shape language, clumps, highlight, shadow
 
@@ -120,7 +120,7 @@ Observation:
 - Highlight shape, shadow tone and whether the highlight moves with the camera: Not observable. Two in-game hair close-ups from different camera heights, in daylight, would resolve it.
 
 Technique:
-- Hair and fur are built from solid pointed clumps, with strand lines and the grey streaks painted on. [inferred]
+- Cap, locks, strand lines, the lighter locks and the fur built the same way: see [Hair construction](../aesthetics/hair-construction.md).
 - Highlights: see [Hair highlights](../aesthetics/hair-highlights.md). The white mark in viewer A would fit a painted mask shown as plain colour; this is unverified.
 
 ### 5. Skin: tone, shading bands, rim light
@@ -171,7 +171,7 @@ Observation:
 - Boots: navy, from the knee down, with a dark red V-shaped stripe at the top, rows of straps with silver buckles and pointed tabs down the sides and back, and a thick treaded sole with a silver plate at the toe. [viewer: B front, B side, A Footwear]
 - How pieces end: every edge is marked by contrast. The jacket sleeves end in spikes with a red line, the coat in red piping and studded cuffs, the boots in a red stripe and a silver toe plate, the collar in fur. [viewer: B front, B back]
 
-Technique: Large forms, spikes, studs, chains and straps are geometry. [inferred] Seams, stitches and quilting lines: see [Painted lines and fold shapes](../aesthetics/painted-lines-and-fold-shapes.md). Whether the tears in the arm wraps are cut-outs in the texture or modelled is unverified; a close-up of a forearm would resolve it.
+Technique: Large forms, trims and how pieces end: see [Ornament and garment edges](../aesthetics/ornament-and-garment-edges.md). Seams, stitches and quilting lines: see [Painted lines and fold shapes](../aesthetics/painted-lines-and-fold-shapes.md). Whether the tears in the arm wraps are cut-outs in the texture or modelled is unverified; a close-up of a forearm would resolve it.
 
 ### 8. Detail and ornament
 
@@ -191,7 +191,7 @@ Observation:
 - Metal is silver throughout; the only gold is the frame of the round gem. [viewer: B front, B back]
 - Silver pieces carry three or four flat tones, one per facet. [viewer: A Face, B back]
 
-Technique: Chains, studs, spikes and buckles are simple faceted geometry with one flat tone per facet. [inferred] Which emblems are raised and which are only painted is unverified; a close-up at a raking angle would resolve it.
+Technique: How ornament is built: see [Ornament and garment edges](../aesthetics/ornament-and-garment-edges.md). Which emblems are raised and which are only painted is unverified; a close-up at a raking angle would resolve it.
 
 ### 9. Materials
 
@@ -199,7 +199,7 @@ Observation:
 - How cloth, fur, silver, the wraps and the gems respond to light: Not observable. In-game close-ups of the chest emblem, a chain, the belt buckle, the fur collar and the round gem in direct sun, from two camera angles, would resolve it.
 - The viewers show only the painting underneath. Silver is painted in three or four flat greys per piece, each gem in lighter and darker facets, and the fur in two or three flat greys with darker lines. [viewer: A Face, B back]
 
-Technique: Unverified. One recreation describes metal as a matcap combined with a real-time specular term [breakdown: S4]; the other uses a matcap-style gradient lookup driven by the view and light directions. [breakdown: S3] Neither covers fur.
+Technique: Unverified in-game. How recreations shade metal: see [Palette and metal colour](../aesthetics/palette-and-metal-colour.md). Neither S3 nor S4 covers fur.
 
 ### 10. Colour
 
@@ -233,7 +233,7 @@ Observation: Base colours were sampled from B front and B back, the more evenly 
 - The grey of the lighter hair locks and the gold of the gem frame were not sampled: Not observable at this size. A close-up would resolve it.
 - Lit tone and shadow tone per colour: Not observable. In-game shots of the same pose in direct sun and in shade would resolve it.
 
-Technique: Each material region holds one flat base colour in the texture, with a few painted darker shapes. [inferred] Shadow colours: see [Shadow colour and self-shadowing](../aesthetics/shadow-colour-and-self-shadowing.md).
+Technique: Flat base colours: see [Palette and metal colour](../aesthetics/palette-and-metal-colour.md). A few darker shapes are painted. [inferred] Shadow colours: see [Shadow colour and self-shadowing](../aesthetics/shadow-colour-and-self-shadowing.md).
 
 ### 11. Weapon
 
