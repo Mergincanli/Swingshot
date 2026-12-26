@@ -70,7 +70,7 @@ Characters checked so far: Amber, Xilonen, Clorinde, Navia, Zhongli, Wriothesley
 ## C5. Hair is a cap plus thick pointed clumps with painted strand lines and gradient
 
 - Side: shape
-- Outcome: open
+- Outcome: promoted to [hair-construction.md](hair-construction.md)
 - Holds for: 7 of 7 for the cap, the clumps and the strand lines; 3 of 7 for the gradient
 - Amber: Holds. Straight locks and a slight crown-to-tip shift. [viewer: B back] [doc: amber, axis 4]
 - Xilonen: Holds. Curled clumps, braids modelled as geometry and a three-stop gradient. [viewer: B back] [doc: xilonen, axis 4]
