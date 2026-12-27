@@ -14,12 +14,12 @@ Links and capture details are in [references/shots.md](../references/shots.md). 
 
 ## Production brief: Blender
 
-Partial: shape only. These rules cover the model and its textures. There are no rules yet for outlines, shading bands, highlights, rim light or how materials respond to light.
+Partial: shape only. These rules cover the model and its textures. The rules for what light adds are game-wide and have their own docs: [Outlines](../aesthetics/outlines.md), [Face shading](../aesthetics/face-shading.md), [Shadow colour and self-shadowing](../aesthetics/shadow-colour-and-self-shadowing.md), [Hair highlights](../aesthetics/hair-highlights.md), [Rim light](../aesthetics/rim-light.md) and, for how metal responds to light, [Palette and metal colour](../aesthetics/palette-and-metal-colour.md). There are no rules yet for how other materials respond to light.
 
 1. Block out a tall, slim build in orthographic front and side views: about seven head-heights with high heels included, a waist about 0.6 heads wide, hips about one head wide, and legs below a short skirt taking a little over half the height. (Axis 1)
 2. Add headwear as its own shape that covers the top of the skull and rises about three-quarters of a head above it, and let its lowest point reach eye level while both irises stay visible. (Axis 1)
-3. Model the face as a smooth surface whose only clear relief is a small nose tip, and paint brows, lash bands, crease lines and a pale lip line in the face texture. (Axis 2)
-4. Paint each eye in Texture Paint as a narrow opening under a thick lash band, with an iris that runs from dark at the top to a bright rim at the bottom and one white highlight in the same place in both eyes. (Axis 3)
+3. Model the face as a smooth surface whose only clear relief is a small nose tip, paint a pale lip line in the face texture, and build each brow as a thin strip of its own, held just off the skin with the Offset of a Shrinkwrap modifier. (Axis 2. Brows that float off the skin: [breakdown: S7]; that they are a piece of their own: [inferred]; not seen on Clorinde)
+4. Shape each eye as a narrow opening, paint an iris in Texture Paint that runs from dark at the top to a bright rim at the bottom, and build the thick upper lash band, the crease line above it and one white highlight, in the same place in both eyes, as separate pieces. (Axis 3. Separate lash and crease line: [breakdown: S7]; separate highlights: [breakdown: S7, S8]; not seen on Clorinde)
 5. Build hair from a smooth cap, a few long, thin, pointed front locks and one long tapered tail, and paint strand lines and any differently coloured lock onto them instead of modelling strands. (Axis 4)
 6. Draw seams, creases, pleat lines and cloth patterns as thin strokes and flat shapes on the base-colour texture in Texture Paint, and keep them out of the mesh. (Axis 6)
 7. Layer the upper body from the inside out (shirt, corset, short cape, shoulder boards) and end every piece with a contrasting edge: a metal border, a white cuff, a lining in a brighter tone of the same hue, or a row of tassels. (Axis 7)
@@ -31,20 +31,30 @@ Sources for this brief:
 - Orthographic view: [Blender Manual, Perspective/Orthographic](https://docs.blender.org/manual/en/latest/editors/3dview/navigate/projections.html)
 - Texture Paint: [Blender Manual, Texture Paint introduction](https://docs.blender.org/manual/en/latest/sculpt_paint/texture_paint/introduction.html)
 - Mirror modifier: [Blender Manual, Mirror Modifier](https://docs.blender.org/manual/en/latest/modeling/modifiers/generate/mirror.html)
+- Shrinkwrap modifier and its Offset: [Blender Manual, Shrinkwrap Modifier](https://www.blender.org/manual/en/modeling/modifiers/deform/shrinkwrap.html)
+- Separate pieces in rules 3 and 4: [a study of one model released by miHoYo](https://blog.tenp-kukan.com/10741/) and, for the highlights, [a frame capture of the mobile version](https://habr.com/en/articles/874866). Game-wide: [Face construction](../aesthetics/face-construction.md) and [Eyes](../aesthetics/eyes.md).
+
+Changed on 2026-12-26: rules 3 and 4 used to say that the brows, lash bands, crease lines and highlight are painted.
 
 ## Production brief: Three.js / WebGPU
 
-Partial: shape only. The model and textures are authored elsewhere; these rules cover what the runtime must keep intact. There are no rules yet for shading, outlines or lighting.
+Partial: shape only. The model and textures are authored elsewhere; these rules cover what the runtime must keep intact. The rules for shading, outlines and lighting are game-wide and have their own docs: [Outlines](../aesthetics/outlines.md), [Face shading](../aesthetics/face-shading.md), [Shadow colour and self-shadowing](../aesthetics/shadow-colour-and-self-shadowing.md), [Hair highlights](../aesthetics/hair-highlights.md), [Rim light](../aesthetics/rim-light.md) and, for how metal responds to light, [Palette and metal colour](../aesthetics/palette-and-metal-colour.md).
 
 1. Check proportions through an `OrthographicCamera`, because the two viewers' cameras disagree: the skirt hem sat 38% of the way from chin to sole in one and 40% in the other. (Axis 1)
 2. Set `colorSpace = SRGBColorSpace` on every base-colour texture so the flat colours display as authored. (Axis 10)
 3. Take seams, creases, pleat lines and cloth patterns from the base-colour map, and do not generate them with an edge-detection pass. (Axis 6)
-4. Keep the eye highlight in the eye's base-colour map, and do not add a specular or reflection highlight to the eye material. (Axis 3)
+4. Draw the highlight in each eye as a small mesh of its own with a `MeshBasicMaterial`, fixed in front of the iris, and do not add a specular or reflection highlight to the eye material. (Axis 3. Separate highlights: [breakdown: S7, S8], not seen on Clorinde)
 5. Render hair locks, the hair tail and ribbon tails as opaque geometry with no alpha fade at the tips. (Axis 4)
+6. Load the brows, the upper lashes and the crease lines as meshes of their own, and set `polygonOffset = true` with a negative factor and negative units on their materials, so they do not flicker against the skin. (Axes 2 and 3. Separate lash and crease line: [breakdown: S7]; separate brows: [inferred] from brows that float off the skin in the same model; not seen on Clorinde)
 
 Sources for this brief:
 - Orthographic camera: [three.js docs, OrthographicCamera](https://threejs.org/docs/pages/OrthographicCamera.html)
 - Texture colour space: [three.js manual, Color Management](https://threejs.org/manual/pages/color-management.html) and [three.js docs, Texture](https://threejs.org/docs/pages/Texture.html)
+- Unlit material for the highlights: [three.js docs, MeshBasicMaterial](https://threejs.org/docs/pages/MeshBasicMaterial.html)
+- Depth offset: [three.js docs, Material](https://threejs.org/docs/pages/Material.html)
+- Separate pieces in rules 4 and 6: [a study of one model released by miHoYo](https://blog.tenp-kukan.com/10741/) and, for the highlights, [a frame capture of the mobile version](https://habr.com/en/articles/874866).
+
+Changed on 2026-12-26: rule 4 used to keep the eye highlights in the base-colour map, and rule 6 is new.
 
 ## Dissection
 
@@ -266,8 +276,8 @@ Technique: The developer says characters and scenes are rendered in separate pas
 Compared with [amber.md](amber.md) and [xilonen.md](xilonen.md).
 
 Shared:
-- Face: smooth, with a small nose point and features painted on. [viewer: A Face]
-- Eyes: a thick upper lash band, an iris darker at the top, a grey band on the white, and a painted highlight placed the same way in both eyes. [viewer: A Face]
+- Face: smooth, with a small nose point and features that read as drawn on. [viewer: A Face]
+- Eyes: a thick upper lash band, an iris darker at the top, a grey band on the white, and a highlight placed the same way in both eyes. [viewer: A Face]
 - Hair: a cap plus solid pointed clumps with painted strand lines and crisp tips. [viewer: B back]
 - Painted lines: seams, creases and patterns drawn on the surface. [viewer: B outfit front]
 - Gold metal: a desaturated khaki with flat facets. [viewer: B outfit front]
@@ -306,6 +316,8 @@ The candidates and their evidence are in [aesthetics/_candidates.md](../aestheti
 - S4. [bjayers on ArtStation, "Blender NPR: Recreating the Genshin Impact Shader"](https://bjayers.artstation.com/blog/category/5). A recreation in Blender, mixed with statements about how the game behaves.
 - S5. [GenshinBuilds, Clorinde](https://genshin-builds.com/en/character/clorinde). Names Sword of Honor as her default and only listed outfit, lists her weapon type as sword, places her in the Court of Fontaine, and lists her debut banner in version 4.7.
 - S6. [MyAnimeList, Clorinde, appearance text credited to the Genshin Impact Wiki](https://myanimelist.net/character/248827). Lists the pieces of her outfit, names the hat a bycocket, and puts the long cape on the left shoulder.
+- S7. [点P空間, a look at the structure of an MMD model in Blender (in Japanese)](https://blog.tenp-kukan.com/10741/). Describes one model released by miHoYo without naming the character: the upper lash, the crease line and the highlights are objects of their own, the lower lashes are painted, and the brows float slightly off the skin. Its author suspects that the released model differs from the one in the game.
+- S8. [Pavel Kornev on Habr, frame capture of the mobile version (in Russian)](https://habr.com/en/articles/874866). Says that the highlights in the eyes are geometry. Not tied to a named character.
 
 Tool documentation is listed under each brief.
 

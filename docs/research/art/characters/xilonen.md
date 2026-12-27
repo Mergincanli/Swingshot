@@ -14,11 +14,11 @@ Links and capture details are in [references/shots.md](../references/shots.md). 
 
 ## Production brief: Blender
 
-Partial: shape only. These rules cover the model and its textures. There are no rules yet for outlines, shading bands, highlights, rim light or how materials respond to light.
+Partial: shape only. These rules cover the model and its textures. The rules for what light adds are game-wide and have their own docs: [Outlines](../aesthetics/outlines.md), [Face shading](../aesthetics/face-shading.md), [Shadow colour and self-shadowing](../aesthetics/shadow-colour-and-self-shadowing.md), [Hair highlights](../aesthetics/hair-highlights.md), [Rim light](../aesthetics/rim-light.md) and, for how metal responds to light, [Palette and metal colour](../aesthetics/palette-and-metal-colour.md). There are no rules yet for how other materials respond to light.
 
 1. Block out a tall build in an orthographic front view: about 7.4 head-heights including platform shoes, shoulders about 1.2 heads wide, waist about 0.6, and legs a little over half the height. (Axis 1)
-2. Model the face as a smooth surface whose only clear relief is a small nose tip and slightly raised lips, and paint brows, lash lines, lip colour and a small highlight dot on the nose tip in the face texture. (Axis 2)
-3. Paint each eye in Texture Paint with a thick lash band, an iris that is darker at the top than at the bottom, a pupil mark and one highlight placed identically in both eyes. (Axis 3)
+2. Model the face as a smooth surface whose only clear relief is a small nose tip and slightly raised lips, paint the lip colour, the lower lash line and a small highlight dot on the nose tip in the face texture, and build each brow as a thin strip of its own, held just off the skin with the Offset of a Shrinkwrap modifier. (Axis 2. Brows that float off the skin: [breakdown: S7]; that they are a piece of their own: [inferred]; not seen on Xilonen)
+3. Paint each iris in Texture Paint, darker at the top than at the bottom and with a pupil mark, and build the thick upper lash band, the crease line above it and one highlight, placed identically in both eyes, as separate pieces. (Axis 3. Separate lash and crease line: [breakdown: S7]; separate highlights: [breakdown: S7, S8]; not seen on Xilonen)
 4. Build hair from a smooth cap plus thick, curled clumps with hooked, pointed tips, model braids as their own geometry, and paint strand lines and the root-to-tip colour gradient instead of modelling strands. (Axis 4)
 5. Shape fur on ears and tail as a few large jagged points, and paint its bands with zigzag borders instead of modelling fine fur. (Axis 4)
 6. Draw knee creases, seams, strand lines and flat body marks as thin strokes and flat shapes on the base-colour texture in Texture Paint, and keep them out of the mesh. (Axis 6)
@@ -31,22 +31,32 @@ Sources for this brief:
 - Orthographic view: [Blender Manual, Perspective/Orthographic](https://docs.blender.org/manual/en/latest/editors/3dview/navigate/projections.html)
 - Texture Paint: [Blender Manual, Texture Paint introduction](https://docs.blender.org/manual/en/latest/sculpt_paint/texture_paint/introduction.html)
 - Mirror modifier: [Blender Manual, Mirror Modifier](https://docs.blender.org/manual/en/latest/modeling/modifiers/generate/mirror.html)
+- Shrinkwrap modifier and its Offset: [Blender Manual, Shrinkwrap Modifier](https://www.blender.org/manual/en/modeling/modifiers/deform/shrinkwrap.html)
+- Separate pieces in rules 2 and 3: [a study of one model released by miHoYo](https://blog.tenp-kukan.com/10741/) and, for the highlights, [a frame capture of the mobile version](https://habr.com/en/articles/874866). Game-wide: [Face construction](../aesthetics/face-construction.md) and [Eyes](../aesthetics/eyes.md).
+
+Changed on 2026-12-26: rules 2 and 3 used to say that the brows, lash lines and highlight are painted.
 
 ## Production brief: Three.js / WebGPU
 
-Partial: shape only. The model and textures are authored elsewhere; these rules cover what the runtime must keep intact. There are no rules yet for shading, outlines or lighting.
+Partial: shape only. The model and textures are authored elsewhere; these rules cover what the runtime must keep intact. The rules for shading, outlines and lighting are game-wide and have their own docs: [Outlines](../aesthetics/outlines.md), [Face shading](../aesthetics/face-shading.md), [Shadow colour and self-shadowing](../aesthetics/shadow-colour-and-self-shadowing.md), [Hair highlights](../aesthetics/hair-highlights.md), [Rim light](../aesthetics/rim-light.md) and, for how metal responds to light, [Palette and metal colour](../aesthetics/palette-and-metal-colour.md).
 
 1. Check proportions through an `OrthographicCamera`, because the two viewers' perspective cameras gave 7.4 and 6.5 head-heights for the same model. (Axis 1)
 2. Set `colorSpace = SRGBColorSpace` on every base-colour texture so the flat colours display as authored. (Axis 10)
 3. Take knee creases, seams, strand lines and body marks from the base-colour map, and do not generate them with an edge-detection pass. (Axis 6)
-4. Keep the eye highlight in the eye's base-colour map, and do not add a specular or reflection highlight to the eye material. (Axis 3)
+4. Draw the highlight in each eye as a small mesh of its own with a `MeshBasicMaterial`, fixed in front of the iris, and do not add a specular or reflection highlight to the eye material. (Axis 3. Separate highlights: [breakdown: S7, S8], not seen on Xilonen)
 5. Render see-through cloth panels with `transparent = true` and an `opacity` below 1, so the skin behind them stays visible. (Axis 7)
 6. Render hair clumps and braids as opaque geometry with no alpha fade at the tips. (Axis 4)
+7. Load the brows, the upper lashes and the crease lines as meshes of their own, and set `polygonOffset = true` with a negative factor and negative units on their materials, so they do not flicker against the skin. (Axes 2 and 3. Separate lash and crease line: [breakdown: S7]; separate brows: [inferred] from brows that float off the skin in the same model; not seen on Xilonen)
 
 Sources for this brief:
 - Orthographic camera: [three.js docs, OrthographicCamera](https://threejs.org/docs/pages/OrthographicCamera.html)
 - Texture colour space: [three.js manual, Color Management](https://threejs.org/manual/pages/color-management.html) and [three.js docs, Texture](https://threejs.org/docs/pages/Texture.html)
 - Transparency: [three.js docs, Material](https://threejs.org/docs/pages/Material.html)
+- Unlit material for the highlights: [three.js docs, MeshBasicMaterial](https://threejs.org/docs/pages/MeshBasicMaterial.html)
+- Depth offset: [three.js docs, Material](https://threejs.org/docs/pages/Material.html)
+- Separate pieces in rules 4 and 7: [a study of one model released by miHoYo](https://blog.tenp-kukan.com/10741/) and, for the highlights, [a frame capture of the mobile version](https://habr.com/en/articles/874866).
+
+Changed on 2026-12-26: rule 4 used to keep the eye highlights in the base-colour map, and rule 7 is new.
 
 ## Dissection
 
@@ -263,8 +273,8 @@ Technique: The developer says characters and scenes are rendered in separate pas
 Compared with [amber.md](amber.md), the only other doc.
 
 Shared:
-- Face: smooth, with a small nose point and features painted on. [viewer: A Face]
-- Eyes: a thick upper lash band with a wing and one upward spike, an iris darker at the top, a grey band on the white, and painted highlights placed the same way in both eyes. [viewer: A Face]
+- Face: smooth, with a small nose point and features that read as drawn on. [viewer: A Face]
+- Eyes: a thick upper lash band with a wing and one upward spike, an iris darker at the top, a grey band on the white, and highlights placed the same way in both eyes. [viewer: A Face]
 - Hair: a cap plus thick pointed clumps, painted strand lines, and a painted root-to-tip colour shift. [viewer: B back]
 - Painted lines: the same two short strokes at each knee, front and back. Amber has them on boots, Xilonen on bare skin. [viewer: B front, B back]
 - Gold metal: a desaturated khaki with flat facets, `#AB9873` here against `#BFAB86` on Amber. [viewer: B front]
@@ -297,6 +307,8 @@ The candidates and their evidence are in [aesthetics/_candidates.md](../aestheti
 - S4. [bjayers on ArtStation, "Blender NPR: Recreating the Genshin Impact Shader"](https://bjayers.artstation.com/blog/category/5). A recreation in Blender, mixed with statements about how the game behaves.
 - S5. [GenshinBuilds, Xilonen](https://genshin-builds.com/eN/character/xilonen). Names Gold-Draped Gorge as her default and only listed outfit, describes it as a golden coat over short inner garments, and lists her debut in version 5.1.
 - S6. [RPG Site, "HoYoVerse teases Xilonen ahead of Genshin Impact 5.1"](https://www.rpgsite.net/news/16411-hoyoverse-teases-xilonen-ahead-genshin-impact-51-in-new-series-trailers). States that she is from Natlan.
+- S7. [点P空間, a look at the structure of an MMD model in Blender (in Japanese)](https://blog.tenp-kukan.com/10741/). Describes one model released by miHoYo without naming the character: the upper lash, the crease line and the highlights are objects of their own, the lower lashes are painted, and the brows float slightly off the skin. Its author suspects that the released model differs from the one in the game.
+- S8. [Pavel Kornev on Habr, frame capture of the mobile version (in Russian)](https://habr.com/en/articles/874866). Says that the highlights in the eyes are geometry. Not tied to a named character.
 
 Tool documentation is listed under each brief.
 

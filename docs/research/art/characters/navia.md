@@ -14,12 +14,12 @@ Links and capture details are in [references/shots.md](../references/shots.md). 
 
 ## Production brief: Blender
 
-Partial: shape only. These rules cover the model and its textures. There are no rules yet for outlines, shading bands, highlights, rim light or how materials respond to light.
+Partial: shape only. These rules cover the model and its textures. The rules for what light adds are game-wide and have their own docs: [Outlines](../aesthetics/outlines.md), [Face shading](../aesthetics/face-shading.md), [Shadow colour and self-shadowing](../aesthetics/shadow-colour-and-self-shadowing.md), [Hair highlights](../aesthetics/hair-highlights.md), [Rim light](../aesthetics/rim-light.md) and, for how metal responds to light, [Palette and metal colour](../aesthetics/palette-and-metal-colour.md). There are no rules yet for how other materials respond to light.
 
 1. Block out a tall build in an orthographic front view at an estimated seven to seven and a half head-heights with heels, with shoulders about 1.1 heads wide, a waist about 0.65, and legs below a short front skirt taking a little over half the height. (Axis 1)
 2. Make three shapes wider than the shoulders: a tilted hat brim about 1.8 heads wide, a hair mass about 2.5 heads wide at hip level, and layered skirt tails about 3 heads wide that hang behind the legs to mid-calf. (Axis 1)
-3. Model the face as a smooth surface whose only clear relief is a small nose tip, and paint brows, lash bands, crease lines and lip colour in the face texture. (Axis 2)
-4. Paint each eye in Texture Paint with a thick lash band that ends in a wing and carries one upward spike, an iris that is dark at the top and pale at the bottom, and two highlights placed on the same sides in both eyes, not mirrored. (Axis 3)
+3. Model the face as a smooth surface whose only clear relief is a small nose tip, paint the lip colour in the face texture, and build each brow as a thin strip of its own, held just off the skin with the Offset of a Shrinkwrap modifier. (Axis 2. Brows that float off the skin: [breakdown: S8]; that they are a piece of their own: [inferred], and it fits how both viewers draw Navia's brows, see the note under this brief)
+4. Paint each iris in Texture Paint, dark at the top and pale at the bottom, and build the thick upper lash band with its wing and one upward spike, the crease line above it and two highlights as separate pieces, with the highlights on the same sides in both eyes, not mirrored. (Axis 3. Separate lash and crease line: [breakdown: S8]; separate highlights: [breakdown: S8, S9]; not seen on Navia)
 5. Build hair from a smooth cap, a fringe of a few large flat pointed locks, and long ringlets modelled as thick spiral ribbons with pointed ends, and paint strand lines instead of modelling strands. (Axis 4)
 6. Draw lacing, lace patterns, embroidery scrolls, pleat lines and ruffle shapes as strokes and flat shapes on the base-colour texture in Texture Paint, and keep them out of the mesh. (Axis 6)
 7. Build the back of the skirt in tiers that alternate a saturated colour with dark patterned panels, and end every tier and every other garment edge with contrast: metal piping, a pale band, a lace hem or a painted ruffle. (Axis 7)
@@ -31,22 +31,32 @@ Sources for this brief:
 - Orthographic view: [Blender Manual, Perspective/Orthographic](https://docs.blender.org/manual/en/latest/editors/3dview/navigate/projections.html)
 - Texture Paint: [Blender Manual, Texture Paint introduction](https://docs.blender.org/manual/en/latest/sculpt_paint/texture_paint/introduction.html)
 - Mirror modifier: [Blender Manual, Mirror Modifier](https://docs.blender.org/manual/en/latest/modeling/modifiers/generate/mirror.html)
+- Shrinkwrap modifier and its Offset: [Blender Manual, Shrinkwrap Modifier](https://www.blender.org/manual/en/modeling/modifiers/deform/shrinkwrap.html)
+- Separate pieces in rules 3 and 4: [a study of one model released by miHoYo](https://blog.tenp-kukan.com/10741/) and, for the highlights, [a frame capture of the mobile version](https://habr.com/en/articles/874866). Game-wide: [Face construction](../aesthetics/face-construction.md) and [Eyes](../aesthetics/eyes.md).
+
+Changed on 2026-12-26: rules 3 and 4 used to say that the brows, lash bands, crease lines and highlights are painted. On Navia both viewers draw the brow strokes over the fringe locks that cross them, which fits a brow that is a separate piece. [viewer: A 1/4 Face, A 3/4 Face, B front] (Axis 2)
 
 ## Production brief: Three.js / WebGPU
 
-Partial: shape only. The model and textures are authored elsewhere; these rules cover what the runtime must keep intact. There are no rules yet for shading, outlines or lighting.
+Partial: shape only. The model and textures are authored elsewhere; these rules cover what the runtime must keep intact. The rules for shading, outlines and lighting are game-wide and have their own docs: [Outlines](../aesthetics/outlines.md), [Face shading](../aesthetics/face-shading.md), [Shadow colour and self-shadowing](../aesthetics/shadow-colour-and-self-shadowing.md), [Hair highlights](../aesthetics/hair-highlights.md), [Rim light](../aesthetics/rim-light.md) and, for how metal responds to light, [Palette and metal colour](../aesthetics/palette-and-metal-colour.md).
 
 1. Check proportions through an `OrthographicCamera` and measure from chin to sole, because headwear hides the top of the head and the two viewers' cameras put the skirt hem at 37% and 38% of that length. (Axis 1)
 2. Set `colorSpace = SRGBColorSpace` on every base-colour texture so the flat colours display as authored. (Axis 10)
 3. Take lacing, lace patterns, embroidery scrolls, pleat lines and ruffle shapes from the base-colour map, and do not generate them with an edge-detection pass. (Axis 6)
-4. Keep both eye highlights in the eye's base-colour map, and do not add a specular or reflection highlight to the eye material. (Axis 3)
+4. Draw both eye highlights as small meshes of their own with a `MeshBasicMaterial`, fixed in front of the iris, and do not add a specular or reflection highlight to the eye material. (Axis 3. Separate highlights: [breakdown: S8, S9], not seen on Navia)
 5. Render hair locks and ringlets as opaque geometry with no alpha fade at the tips. (Axis 4)
 6. Cut the holes and jagged edges of lace with the base-colour map's alpha channel and an `alphaTest` threshold, so that whatever lies behind the lace shows through. (Axis 7)
+7. Load the brows, the upper lashes and the crease lines as meshes of their own, and set `polygonOffset = true` with a negative factor and negative units on their materials, so they do not flicker against the skin. (Axes 2 and 3. Separate lash and crease line: [breakdown: S8]; separate brows: [inferred] from brows that float off the skin in the same model; not seen on Navia)
 
 Sources for this brief:
 - Orthographic camera: [three.js docs, OrthographicCamera](https://threejs.org/docs/pages/OrthographicCamera.html)
 - Texture colour space: [three.js manual, Color Management](https://threejs.org/manual/pages/color-management.html) and [three.js docs, Texture](https://threejs.org/docs/pages/Texture.html)
 - Alpha test: [three.js docs, Material](https://threejs.org/docs/pages/Material.html)
+- Unlit material for the highlights: [three.js docs, MeshBasicMaterial](https://threejs.org/docs/pages/MeshBasicMaterial.html)
+- Depth offset: [three.js docs, Material](https://threejs.org/docs/pages/Material.html)
+- Separate pieces in rules 4 and 7: [a study of one model released by miHoYo](https://blog.tenp-kukan.com/10741/) and, for the highlights, [a frame capture of the mobile version](https://habr.com/en/articles/874866).
+
+Changed on 2026-12-26: rule 4 used to keep the eye highlights in the base-colour map, and rule 7 is new.
 
 ## Dissection
 
@@ -272,8 +282,8 @@ Technique: The developer says characters and scenes are rendered in separate pas
 Compared with [amber.md](amber.md), [xilonen.md](xilonen.md) and [clorinde.md](clorinde.md).
 
 Shared:
-- Face: smooth, with a small nose point and features painted on. [viewer: A Face]
-- Eyes: a thick upper lash band with a wing and one upward spike, as on Amber and Xilonen; an iris darker at the top; a grey band on the white; painted highlights on the same sides in both eyes. [viewer: A Face]
+- Face: smooth, with a small nose point and features that read as drawn on. [viewer: A Face]
+- Eyes: a thick upper lash band with a wing and one upward spike, as on Amber and Xilonen; an iris darker at the top; a grey band on the white; highlights on the same sides in both eyes. [viewer: A Face]
 - Lashes in two colours, red-brown on the inner half, as on Xilonen. [viewer: A Face]
 - Hair: a cap plus solid pointed locks with painted strand lines and crisp tips. [viewer: B back]
 - Painted lines and patterns on the surface, and darker painted shapes at folds. [viewer: B back]
@@ -313,6 +323,8 @@ The candidates and their evidence are in [aesthetics/_candidates.md](../aestheti
 - S5. [GenshinBuilds, Navia](https://genshin-builds.com/en/character/navia). Names Yellow Velvet Salon as her default and only listed outfit, lists her weapon type as claymore, and lists her debut banner in version 4.3.
 - S6. [MyAnimeList, Navia, appearance text credited to the Genshin Impact Wiki](https://myanimelist.net/character/248826). Lists the pieces of her outfit, counts four curls at the back of her hair and two in front, puts the glove on the right arm and calls it sheer.
 - S7. [Gfinity Esports, "Genshin Impact Navia build"](https://www.gfinityesports.com/article/genshin-impact-navia-build). States that she is from Fontaine.
+- S8. [点P空間, a look at the structure of an MMD model in Blender (in Japanese)](https://blog.tenp-kukan.com/10741/). Describes one model released by miHoYo without naming the character: the upper lash, the crease line and the highlights are objects of their own, the lower lashes are painted, and the brows float slightly off the skin. Its author suspects that the released model differs from the one in the game.
+- S9. [Pavel Kornev on Habr, frame capture of the mobile version (in Russian)](https://habr.com/en/articles/874866). Says that the highlights in the eyes are geometry. Not tied to a named character.
 
 Tool documentation is listed under each brief.
 

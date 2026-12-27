@@ -14,12 +14,12 @@ Links and capture details are in [references/shots.md](../references/shots.md). 
 
 ## Production brief: Blender
 
-Partial: shape only. These rules cover the model and its textures. There are no rules yet for outlines, shading bands, highlights, rim light or how materials respond to light.
+Partial: shape only. These rules cover the model and its textures. The rules for what light adds are game-wide and have their own docs: [Outlines](../aesthetics/outlines.md), [Face shading](../aesthetics/face-shading.md), [Shadow colour and self-shadowing](../aesthetics/shadow-colour-and-self-shadowing.md), [Hair highlights](../aesthetics/hair-highlights.md), [Rim light](../aesthetics/rim-light.md) and, for how metal responds to light, [Palette and metal colour](../aesthetics/palette-and-metal-colour.md). There are no rules yet for how other materials respond to light.
 
 1. Block out a tall adult build in an orthographic front view at about seven and three-quarter head-heights with thick soles included, with shoulders about 1.7 heads wide and a waist about one head wide. (Axis 1)
 2. Hang a long outer garment from the shoulders like a cape, with its sleeves left empty, so that it stands about three heads wide behind a narrow body. (Axis 1)
-3. Model the face as a smooth surface whose only clear relief is a small nose tip, and paint brows, lash bands, crease lines, a short mouth line and any marks on the skin in the face texture. (Axis 2)
-4. Paint each eye in Texture Paint as a narrow opening under a thick lash band, with an iris that is dark at the top and has a pale crescent along its lower rim. (Axis 3)
+3. Model the face as a smooth surface whose only clear relief is a small nose tip, paint a short mouth line and any marks on the skin in the face texture, and build each brow as a thin strip of its own, held just off the skin with the Offset of a Shrinkwrap modifier. (Axis 2. Brows that float off the skin: [breakdown: S6]; that they are a piece of their own: [inferred]; not seen on Wriothesley)
+4. Shape each eye as a narrow opening, paint an iris in Texture Paint that is dark at the top and has a pale crescent along its lower rim, and build the thick upper lash band and the crease lines above it as separate pieces. (Axis 3. Separate lash and crease line: [breakdown: S6]; not seen on Wriothesley)
 5. Build hair from a smooth cap plus thick pointed locks swept up and back, and paint strand lines and any lighter streaks onto whole locks instead of modelling strands. (Axis 4)
 6. Draw seams, dashed stitch lines, quilting lines and panel lines as strokes on the base-colour texture in Texture Paint, and keep them out of the mesh. (Axis 6)
 7. End every piece with a contrasting edge: a line of piping in the accent colour, a row of metal studs, a spiked or pointed cuff, or a fur collar. (Axis 7)
@@ -31,10 +31,14 @@ Sources for this brief:
 - Orthographic view: [Blender Manual, Perspective/Orthographic](https://docs.blender.org/manual/en/latest/editors/3dview/navigate/projections.html)
 - Texture Paint: [Blender Manual, Texture Paint introduction](https://docs.blender.org/manual/en/latest/sculpt_paint/texture_paint/introduction.html)
 - Mirror modifier: [Blender Manual, Mirror Modifier](https://docs.blender.org/manual/en/latest/modeling/modifiers/generate/mirror.html)
+- Shrinkwrap modifier and its Offset: [Blender Manual, Shrinkwrap Modifier](https://www.blender.org/manual/en/modeling/modifiers/deform/shrinkwrap.html)
+- Separate pieces in rules 3 and 4: [a study of one model released by miHoYo](https://blog.tenp-kukan.com/10741/). Game-wide: [Face construction](../aesthetics/face-construction.md) and [Eyes](../aesthetics/eyes.md).
+
+Changed on 2026-12-26: rules 3 and 4 used to say that the brows, lash bands and crease lines are painted. No rule covers eye highlights, because none can be made out on Wriothesley at the size of the views.
 
 ## Production brief: Three.js / WebGPU
 
-Partial: shape only. The model and textures are authored elsewhere; these rules cover what the runtime must keep intact. There are no rules yet for shading, outlines or lighting.
+Partial: shape only. The model and textures are authored elsewhere; these rules cover what the runtime must keep intact. The rules for shading, outlines and lighting are game-wide and have their own docs: [Outlines](../aesthetics/outlines.md), [Face shading](../aesthetics/face-shading.md), [Shadow colour and self-shadowing](../aesthetics/shadow-colour-and-self-shadowing.md), [Hair highlights](../aesthetics/hair-highlights.md), [Rim light](../aesthetics/rim-light.md) and, for how metal responds to light, [Palette and metal colour](../aesthetics/palette-and-metal-colour.md).
 
 1. Check proportions through an `OrthographicCamera`, because the two viewers' cameras gave 7.7 and 6.9 head-heights for the same model. (Axis 1)
 2. Set `colorSpace = SRGBColorSpace` on every base-colour texture so the flat colours display as authored. (Axis 10)
@@ -42,11 +46,16 @@ Partial: shape only. The model and textures are authored elsewhere; these rules 
 4. Keep the iris painting in the eye's base-colour map, and do not add a specular or reflection highlight to the eye material. (Axis 3)
 5. Render hair locks and fur points as opaque geometry with no alpha fade at the tips. (Axis 4)
 6. Render both faces of a draped outer garment, with `side = DoubleSide` or with modelled inner faces, because its lining shows from the front and its outside from behind. (Axis 7)
+7. Load the brows, the upper lashes and the crease lines as meshes of their own, and set `polygonOffset = true` with a negative factor and negative units on their materials, so they do not flicker against the skin. (Axes 2 and 3. Separate lash and crease line: [breakdown: S6]; separate brows: [inferred] from brows that float off the skin in the same model; not seen on Wriothesley)
 
 Sources for this brief:
 - Orthographic camera: [three.js docs, OrthographicCamera](https://threejs.org/docs/pages/OrthographicCamera.html)
 - Texture colour space: [three.js manual, Color Management](https://threejs.org/manual/pages/color-management.html) and [three.js docs, Texture](https://threejs.org/docs/pages/Texture.html)
 - Material sides: [three.js docs, Material](https://threejs.org/docs/pages/Material.html)
+- Depth offset: [three.js docs, Material](https://threejs.org/docs/pages/Material.html)
+- Separate pieces in rule 7: [a study of one model released by miHoYo](https://blog.tenp-kukan.com/10741/).
+
+Changed on 2026-12-26: rule 7 is new.
 
 ## Dissection
 
@@ -265,7 +274,7 @@ Technique: The developer says characters and scenes are rendered in separate pas
 Compared with [zhongli.md](zhongli.md), [clorinde.md](clorinde.md) and [amber.md](amber.md).
 
 Shared:
-- Face: smooth, with a small nose point and features painted on. [viewer: A Face]
+- Face: smooth, with a small nose point and features that read as drawn on. [viewer: A Face]
 - Eyes: a thick upper lash band, an iris darker at the top, and a greyer band on the white. [viewer: A Face]
 - Hair: a cap plus solid pointed locks with painted strand lines and crisp tips. [viewer: B back]
 - Painted lines on the surface, and darker painted shapes at folds. [viewer: B front, B back]
@@ -301,6 +310,7 @@ The candidates and their evidence are in [aesthetics/_candidates.md](../aestheti
 - S3. [Adrian Mendez, "Genshin Impact Character Shader Breakdown (Unity URP)"](https://adrianmendez.artstation.com/projects/wJZ4Gg). A recreation in Unity; it does not claim the game uses the same methods.
 - S4. [bjayers on ArtStation, "Blender NPR: Recreating the Genshin Impact Shader"](https://bjayers.artstation.com/blog/category/5). A recreation in Blender, mixed with statements about how the game behaves.
 - S5. [GenshinBuilds, Wriothesley](https://genshin-builds.com/en/character/wriothesley). Names Night's Chilling Howl as his default and only listed outfit, describes it by a grey wolf chain, lists his weapon type as catalyst, names the Fortress of Meropide, and tags a version 4.1 banner as his debut.
+- S6. [点P空間, a look at the structure of an MMD model in Blender (in Japanese)](https://blog.tenp-kukan.com/10741/). Describes one model released by miHoYo without naming the character: the upper lash, the crease line and the highlights are objects of their own, the lower lashes are painted, and the brows float slightly off the skin. Its author suspects that the released model differs from the one in the game.
 
 Tool documentation is listed under each brief.
 
