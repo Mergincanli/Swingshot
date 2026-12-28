@@ -2,11 +2,11 @@
 
 Status: Established. The finding is on the shape side: lines and darker shapes sit in the same place under two viewers' lighting on four characters. Only one character's lines have been seen in-game so far.
 
-Checked on: Amber, Xilonen, Clorinde, Navia.
+Checked on: Amber, Xilonen, Clorinde, Navia. Lines and folds on single garments also on Hu Tao, Zhongli, Jean, Diluc, Tartaglia, Arlecchino, Yelan, Keqing, Kazuha, Arataki Itto, Wriothesley, Eula, Dehya, Xiao, Mavuika, Alhaitham and Furina, most of them in one viewer.
 
-Candidates taken in: C1, C2.
+Candidates taken in: C1, C2, C19, C25.
 
-This doc covers lines and darker shapes on cloth, skin, boots and gloves. Lines on the face are in [Face construction](face-construction.md) and lines in the hair in [Hair construction](hair-construction.md). Outlines are in [Outlines](outlines.md), and shading is in [Shadow colour and self-shadowing](shadow-colour-and-self-shadowing.md).
+This doc covers lines and darker shapes on cloth, skin, boots and gloves. Lines on the face are in [Face construction](face-construction.md) and lines in the hair in [Hair construction](hair-construction.md). Outlines are in [Outlines](outlines.md), and shading is in [Shadow colour and self-shadowing](shadow-colour-and-self-shadowing.md). Which garment carries which folds is in [Trousers, shorts and skirts](trousers-shorts-and-skirts.md), [Boots and shoes](boots-and-shoes.md) and [Coats, sleeves and gloves](coats-sleeves-and-gloves.md).
 
 ## Production brief: Blender
 
@@ -15,7 +15,9 @@ This doc covers lines and darker shapes on cloth, skin, boots and gloves. Lines 
 3. Mark a bare knee, or a knee in a plain light boot, with two short tapered strokes at the front and two at the back.
 4. Paint cloth patterns, embroidery, emblems and marks on the skin as flat shapes on the same texture.
 5. Paint folds as a few shapes in one darker tone of the base colour, placed beside fastenings, under overhangs such as a hood or a bust, and along ruffles.
-6. Model only the large forms and the main trims, and leave every smaller line and fold to the texture.
+6. Draw a fold as a wedge that is widest at the seam, fastening or outline where it starts and ends in a point, and show more bunching as small steps in the outline.
+7. Paint a strap in five parts: a dark line along its edge, a thin light line inside the upper edge, flat colour, a darker strip along the lower edge, and a dark band with a clean edge on the surface under it.
+8. Model only the large forms and the main trims, and leave every smaller line and fold to the texture.
 
 Sources for this brief:
 - Texture Paint: [Blender Manual, Texture Paint introduction](https://docs.blender.org/manual/en/latest/sculpt_paint/texture_paint/introduction.html)
@@ -50,6 +52,14 @@ Range:
 - Fold shapes are few and sit where cloth gathers or overhangs: sleeves, hood and under the bust on Amber; beside buttons and on a folded cuff on Clorinde; along ruffles and under skirt tiers on Navia. [doc: amber, axis 7] [doc: clorinde, axis 6] [doc: navia, axes 6 and 10]
 - Tone of the fold shapes, as viewer readings only: red `#A63F3F` with `#953C3C` and white `#EAE6E4` with `#CAC5C1` on Amber; yellow `#EFBC69` with `#CD9A4B` on Navia. [doc: amber, axis 10] [doc: navia, axis 10] Each pair keeps the hue and drops in value. Neither viewer is a reference for brightness, as recorded in [references/viewers.md](../references/viewers.md), so the numbers are not targets.
 
+From the study captures of seventeen more characters, single garments seen up close. [viewer: study legwear] [viewer: study footwear] [viewer: study coat] [viewer: study close-up]
+- **Folds start somewhere.** A fold is a wedge that begins at a seam, a fastening, the waist or the outline and ends in a point. Knees carry two to four of them or none, the crotch one or two on each side, and no thigh carries any.
+- **Bunching is in the outline.** At the knee, the ankle, the elbow and the cuff the outline has small steps, and the surface inside them stays almost empty.
+- **Light cloth shows more folds than dark cloth.** The clearest wedges sit on Tartaglia's white front, `#EBE9EA` with `#DBCECF`; on dark coats they are rare.
+- **How a strap is painted.** On the red band of Hu Tao's sock, from top to bottom: a dark line, a thin light line, flat colour, a darker strip, a dark line, then a dark band on the sock below. Parts of the same order are on others: a thin light line along the upper edge and a dark line under it on Tartaglia's boot straps, the same with a dark band on the boot below on Wriothesley's, and dark edge lines with a dark band below on Dehya's crossed straps.
+- **An overlap leaves a mark.** On nine of the sixteen characters whose legwear was studied, the garment below carries a darker shape with a clean edge where a coat, belt or strap lies over it. Details are in [Trousers, shorts and skirts](trousers-shorts-and-skirts.md).
+- Two men were seen in both viewers, and their folds show in the same places: the wedges on Tartaglia's white front and at his knee, and the darker triangles above Zhongli's trouser hem. [viewer: Tartaglia study close-up, Zhongli study close-up] The others were seen in one viewer, with the same light on every garment. What makes those painted and not cast is that the shape stays when the upper garment is hidden, or that it does not follow the light. [inferred]
+
 Exceptions:
 - None of the four breaks the finding on lines. [doc: amber, axis 6] [doc: xilonen, axis 6] [doc: clorinde, axis 6] [doc: navia, axis 6]
 - Fold shapes: Xilonen is not observable, not a break. Her views are too small to show any. [viewer: Xilonen B front]
@@ -73,6 +83,7 @@ Disagreements: none on this topic. The two recreations disagree on how outlines 
 - S3. [Adrian Mendez, "Genshin Impact Character Shader Breakdown (Unity URP)"](https://adrianmendez.artstation.com/projects/wJZ4Gg). A recreation in Unity; screen-space outline from depth and normals.
 - S4. [bjayers on ArtStation, "Blender NPR: Recreating the Genshin Impact Shader"](https://bjayers.artstation.com/blog/category/5). A recreation in Blender, mixed with statements about how the game behaves; painted shadows in the textures, inverted-hull outline.
 - Character docs: [amber.md](../characters/amber.md), [xilonen.md](../characters/xilonen.md), [clorinde.md](../characters/clorinde.md), [navia.md](../characters/navia.md).
+- Captures of the other characters: "Study captures" in [references/shots.md](../references/shots.md).
 - Viewer limits: [references/viewers.md](../references/viewers.md).
 
 Tool documentation is listed under each brief.
@@ -84,4 +95,4 @@ Tool documentation is listed under each brief.
 3. Which patterns and emblems are painted, and which are raised geometry? A close-up at a raking angle would show it.
 4. Does the game draw any inner line of its own on top of the painted ones? [Outlines](outlines.md) records one lead: a texture of detail lines whose thickness changes with distance. Close-ups of a seam at two distances would show whether it is used here.
 5. Do the two recreations say anything about painted seam lines? Re-reading them for this point would settle it.
-6. No male character is covered yet.
+6. Do the folds on the other six men of the study captures show under the other viewer's light too? Only Tartaglia and Zhongli were seen in both.

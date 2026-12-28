@@ -2,7 +2,7 @@
 
 Status: Established for the visible shape: seven characters, six of them in two viewers and one in a single viewer. How the head is split into parts is only Sourced: it rests mainly on one breakdown of one model. One character's face has been seen in-game.
 
-Checked on: Amber, Xilonen, Clorinde, Navia, Zhongli, Wriothesley, Valeriy. Adult builds only.
+Checked on: Amber, Xilonen, Clorinde, Navia, Zhongli, Wriothesley, Valeriy. Eye line and mouth line also on thirteen others, named under Range. Child builds are out of scope.
 
 Candidates taken in: C3, geometry side only.
 
@@ -12,7 +12,7 @@ This doc covers the surface of the face, nose, mouth, jaw, brows, ears, painted 
 
 These rules cover shape and paint. They hold no rule for shading.
 
-1. Block out the head in orthographic front and side views, with the eye line 59% to 67% of the way down from the top of the hair to the chin and the eyes 0.75 to 1.3 eye-widths apart.
+1. Block out the head in orthographic front and side views, with the eye line 59% to 69% and the mouth line 86% to 89% of the way down from the top of the hair to the chin and the eyes 0.75 to 1.3 eye-widths apart.
 2. Model half the face with a Mirror modifier as one smooth, rounded surface that runs into a small pointed chin, with no jaw corner, no line along the nose bridge and no nostrils.
 3. Keep an adult woman's face short, with full cheeks, and make an adult man's face longer and narrower.
 4. Pull the nose out as one small point that shows clearly only in profile.
@@ -79,6 +79,9 @@ Range:
 All values in the table: axis 2 of each character's doc. [doc: amber, axis 2] [doc: xilonen, axis 2] [doc: clorinde, axis 2] [doc: navia, axis 2] [doc: zhongli, axis 2] [doc: wriothesley, axis 2] [doc: valeriy, axis 2]
 
 - The eye line is measured from the top of the hair, not of the skull, so tall hair pushes the number up. [inferred]
+- Eye line on the study captures, in percent from hair top to chin: Keqing 66, Jean 65, Eula 64, Yelan 64, Arlecchino 64, Mavuika 64, Dehya 64, Kazuha 66, Xiao 69, Tartaglia 61, Diluc 65, Alhaitham 62, Wriothesley 63, Arataki Itto 64, Zhongli 59. Zhongli read about 62% on the smaller sheet. [viewer: study figure] [doc: zhongli, axis 2]
+- The mouth line sits at 86 to 89% on all fifteen of them. [viewer: study figure] It varies less than the eye line does.
+- Seen up close on Hu Tao, Jean, Arlecchino, Yelan, Wriothesley and Zhongli, the mouth is one line, with some colour under it on Arlecchino and Yelan, and no line is drawn for the nose from the front. [viewer: study head] Some of them show a small light spot at the tip; whether it is painted or comes from the viewer's light is unverified.
 - Eye size: on three women, each eye with its lash wings takes about a third of the face width. [doc: amber, axis 2] [doc: xilonen, axis 2] [doc: navia, axis 2] With the gaps above, both eyes and the space between them fill about 90% to 100% of the face from the front. [inferred] It was not measured on the other four.
 - Women and men: the three men have longer faces than the four women and no lip colour. [doc: zhongli, axis 2] [doc: wriothesley, axis 2] [doc: valeriy, axis 2] The gap between the eyes does not separate the two groups, and neither does brow thickness, because Valeriy's brows are thin. [inferred]
 - Lip colour is muted. Navia's reading works out at about 16% saturation and 81% value. [doc: navia, axis 2]
@@ -140,6 +143,7 @@ Disagreements:
 - S12. [Sportskeeda, version 5.7 patch notes](https://www.sportskeeda.com/esports/genshin-impact-5-7-patch-notes-new-characters-events).
 - S13. [Icy Veins, version Luna V patch notes](https://www.icy-veins.com/genshin-impact/news/genshin-impact-luna-v-released-patch-notes/), February 2026.
 - Character docs: [amber.md](../characters/amber.md), [xilonen.md](../characters/xilonen.md), [clorinde.md](../characters/clorinde.md), [navia.md](../characters/navia.md), [zhongli.md](../characters/zhongli.md), [wriothesley.md](../characters/wriothesley.md), [valeriy.md](../characters/valeriy.md).
+- Captures of the other characters: "Study captures" in [references/shots.md](../references/shots.md).
 - Viewer limits: [viewers.md](../references/viewers.md).
 
 Pages were read as extracted text, so pictures in them were not seen. Translations are ours. Tool documentation is listed under each brief.

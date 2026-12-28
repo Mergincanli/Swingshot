@@ -2,11 +2,11 @@
 
 Status: Established. The finding is on the shape side and holds for seven of seven characters on viewer sheets. Only Amber's ornament has also been seen in-game.
 
-Checked on: Amber, Xilonen, Clorinde, Navia, Zhongli, Wriothesley, Valeriy. All are adult builds. Valeriy was seen in one viewer only.
+Checked on: Amber, Xilonen, Clorinde, Navia, Zhongli, Wriothesley, Valeriy. Valeriy was seen in one viewer only. Single points under Range were also checked on others, named there. Child builds are out of scope.
 
 Candidates taken in: C7, C13, C14.
 
-This doc covers how garment pieces end, where ornament sits and what is left plain, and what sits on one side only. Lines and folds painted on the surface are in [painted-lines-and-fold-shapes.md](painted-lines-and-fold-shapes.md). The colour of gold and silver and the palette are in [Palette and metal colour](palette-and-metal-colour.md). Outlines, rim light and shading have their own docs: [Outlines](outlines.md), [Rim light](rim-light.md) and [Shadow colour and self-shadowing](shadow-colour-and-self-shadowing.md).
+This doc covers how garment pieces end, where ornament sits and what is left plain, and what sits on one side only. Lines and folds painted on the surface are in [painted-lines-and-fold-shapes.md](painted-lines-and-fold-shapes.md). Single garments are in [Trousers, shorts and skirts](trousers-shorts-and-skirts.md), [Boots and shoes](boots-and-shoes.md) and [Coats, sleeves and gloves](coats-sleeves-and-gloves.md). The colour of gold and silver and the palette are in [Palette and metal colour](palette-and-metal-colour.md). Outlines, rim light and shading have their own docs: [Outlines](outlines.md), [Rim light](rim-light.md) and [Shadow colour and self-shadowing](shadow-colour-and-self-shadowing.md).
 
 All colour numbers are viewer readings. Neither viewer is a reference for brightness, as recorded in [references/viewers.md](../references/viewers.md). Use the numbers as gaps between two tones, not as exact targets.
 
@@ -108,11 +108,13 @@ Range, clusters:
 - **Share of gold.** Where it could be counted by itself: Amber 8% of the front view and 4% of the back, Clorinde 8% and 16%, Valeriy 11% and 16%. [doc: amber, axis 10] [doc: clorinde, axis 10] [doc: valeriy, axis 10]
 - **Repeated motifs.** Six of the seven repeat one to three small shapes at several sizes: pyramid studs, diamonds and zigzags on Xilonen; a diamond or star and a three-lobed flower on Clorinde; bows, blue gems and lattice work on Navia; a rhombus and a square fret on Zhongli; chain links, diamond studs and spikes on Wriothesley; a long rhombus on Valeriy. [doc: xilonen, axis 8] [doc: clorinde, axis 8] [doc: navia, axis 8] [doc: zhongli, axis 8] [doc: wriothesley, axis 8] [doc: valeriy, axis 8] A diamond or rhombus is among them on five. No repeated motif is recorded for Amber.
 - **Facets.** Metal ornament carries two to four flat tones per piece, one per facet, on all seven. [doc: amber, axes 8 and 9] [doc: xilonen, axis 8] [doc: clorinde, axis 8] [doc: navia, axis 8] [doc: zhongli, axis 8] [doc: wriothesley, axis 8] [doc: valeriy, axis 8]
+- **Ornament that shrinks on the way down.** On five of the eleven characters in trousers or leggings that were studied up close, a row of ornament or one long inlay runs down the outer side of the leg and gets smaller toward the knee or the ankle: Jean, Arlecchino, Yelan, Alhaitham and Mavuika. [viewer: study legwear]
+- **Bright colour kept inside openings.** Pleats, slits, linings, heels and soles often carry a stronger colour than the cloth round them, so it shows only where something opens. It was seen on Itto, Keqing, Kazuha and Clorinde in the legwear [viewer: study legwear], on Eula, Furina, Yelan and Zhongli in the footwear [viewer: study footwear], on Hu Tao, Diluc, Wriothesley and Arlecchino in the coat linings, and on Tartaglia inside the cuffs. [viewer: study coat]
 - **At a distance.** On Amber in-game, at about 430 px tall, the red bands and white legs still separate clearly and the gold detail no longer reads. [shot: ingame-back] [doc: amber, axis 12] No other character has been seen at a distance.
 
 Range, one side only:
 - **What.** Not only accessories. Xilonen has a single sleeve, Navia a single glove, Wriothesley two different forearm wraps, Valeriy an armour arm on one side and a half-cape on the other. [doc: xilonen, axis 8] [doc: navia, axis 8] [doc: wriothesley, axis 8] [doc: valeriy, axis 8]
-- **Where.** A strap or clasp on one thigh recurs on five characters, each time on the right: Amber, Xilonen, Clorinde, Wriothesley and Valeriy. [doc: amber, axis 8] [doc: xilonen, axis 8] [doc: clorinde, axis 8] [doc: wriothesley, axis 8] [doc: valeriy, axis 8] An item at one hip or side of the waist recurs on the same five. [doc: amber, axis 8] [doc: xilonen, axis 8] [doc: clorinde, axis 8] [doc: wriothesley, axis 8] [doc: valeriy, axis 8]
+- **Where.** A strap or clasp on one thigh recurs on five characters, each time on the right: Amber, Xilonen, Clorinde, Wriothesley and Valeriy. [doc: amber, axis 8] [doc: xilonen, axis 8] [doc: clorinde, axis 8] [doc: wriothesley, axis 8] [doc: valeriy, axis 8] Four more characters carry a strap round one thigh: Mavuika, Diluc and Xiao on the right, Tartaglia on the left. [viewer: study legwear] [viewer: study figure] That makes eight of nine on the right. Straps on both legs, as on Dehya, are not counted. An item at one hip or side of the waist recurs on the first five. [doc: amber, axis 8] [doc: xilonen, axis 8] [doc: clorinde, axis 8] [doc: wriothesley, axis 8] [doc: valeriy, axis 8]
 - **Effect on the outline.** From none on Zhongli, whose pin and earring sit inside the figure, to a different outline on each side: Clorinde below the waist, Valeriy at the shoulders and arms. [doc: zhongli, axis 8] [doc: clorinde, axis 1] [doc: valeriy, axis 1]
 
 Exceptions:
@@ -145,6 +147,7 @@ Disagreements:
 - S4. [ShaderJoy on Juejin](https://juejin.cn/post/7207631397094948920), 7 March 2023, in Chinese. A repost of a Zhihu article; the alpha channel as a glow mask.
 - [Famitsu report of miHoYo's GDC 2021 talk](https://www.famitsu.com/news/202107/23228135.html), [bjayers](https://bjayers.artstation.com/blog/category/5) and [Adrian Mendez](https://adrianmendez.artstation.com/projects/wJZ4Gg) were read again for this topic. All three are silent on trims, clusters and one-sided items. The last two describe the shine on metal, which is in [Palette and metal colour](palette-and-metal-colour.md).
 - Character docs: [amber.md](../characters/amber.md), [xilonen.md](../characters/xilonen.md), [clorinde.md](../characters/clorinde.md), [navia.md](../characters/navia.md), [zhongli.md](../characters/zhongli.md), [wriothesley.md](../characters/wriothesley.md), [valeriy.md](../characters/valeriy.md).
+- Captures of the other characters named: "Study captures" in [references/shots.md](../references/shots.md).
 - Viewer limits: [references/viewers.md](../references/viewers.md).
 
 Tool documentation is listed under each brief.
@@ -156,5 +159,5 @@ Tool documentation is listed under each brief.
 3. Are lace holes, fringe, fur bands and torn cloth modelled, or cut out with the texture's alpha channel? Close-ups of Navia's lace hem, Xilonen's shorts, Valeriy's cape hem and Wriothesley's forearm would settle it.
 4. Do linings use their own part of the texture, and which colour is the inside of Zhongli's coat? No source opened covers the back faces of cloth. In-game shots of an open coat from behind would answer the second part.
 5. Does small ornament disappear at a distance on the other six as it does on Amber? In-game shots with the figure small in frame would show it.
-6. Is the right thigh a habit or chance? Five of seven is suggestive. More characters would show it.
+6. Is the right thigh a habit or chance? Eight of the nine characters with a strap round one thigh wear it on the right, and Tartaglia on the left. That points to a habit. Nothing from the developer explains it.
 7. Do new characters since version 7.0 follow the same pattern? Only Valeriy is that recent. He fits all three findings and is the most one-sided.
