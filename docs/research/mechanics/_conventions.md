@@ -60,7 +60,7 @@ The audience is veteran GunZ players. Rate each technique or rule as Essential t
 
 ## Action names
 
-Write inputs as game actions, not keys. Starting list: jump, dash, slash, block, shoot, reload, swap weapon, alt attack. Alt attack is the second attack input: a launch with a sword or kodachi on the floor, a lunge with a dagger, a wall hang when held in the air with a melee weapon. Add a new action name to this list before using it in a doc.
+Write inputs as game actions, not keys. Starting list: jump, dash, gun dash, slash, block, shoot, reload, swap weapon, alt attack. Gun dash is the dash input with a gun, grenade or item in hand; guides also call it a tumble or a roll. Alt attack is the second attack input: a launch with a sword or kodachi on the floor, a lunge with a dagger, a wall hang when held in the air with a melee weapon. Add a new action name to this list before using it in a doc.
 
 ## Doc header
 
@@ -125,3 +125,4 @@ Lowercase with hyphens, no version in the name: `slash-shot.md`. Raw Research re
 - 2026-11-13: source types news and repository added in `references/sources.md`; rule added for excerpt-only claims.
 - 2026-11-13: source code allowed as evidence; Code tag and Source code rules added.
 - 2026-11-13: confidence rule for code from another build; action name alt attack; default repositories for code claims.
+- 2026-12-30: action name gun dash, chosen by Mustafa. It replaces "tumble" in the docs. Names in the code and players' own words stay as they are.
