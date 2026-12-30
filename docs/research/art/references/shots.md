@@ -62,3 +62,19 @@ A viewer sheet is marked "not in-game" in the Shot column. What each viewer gets
 | Shot | Link | Game version or date | Lighting |
 |---|---|---|---|
 | Viewer sheet A, not in-game. 16 views: Front, 3/4 Front, 1/4 Front, Side, 3/4 Back, 1/4 Back, Back, Face, 1/4 Face, 3/4 Face, Footwear, Front Detail, 3/4 Front Detail, Back Detail, 3/4 Back Detail, Back of Head | pasted in chat, no link. Source: phoshco model-viewer | Provided 2026-11-13. Game version of the model unverified | Viewer lighting, black backdrop, bind pose |
+
+## Study captures
+
+Taken by Claude on 2026-12-26 and 2026-12-27 to study clothing, proportions and colour across eighteen characters: Hu Tao, Jean, Zhongli, Diluc, Tartaglia, Arlecchino, Yelan, Keqing, Kazuha, Arataki Itto, Wriothesley, Eula, Dehya, Xiao, Mavuika, Alhaitham, Furina and Clorinde. None is in-game. They are kept outside this repo and have no link.
+
+In the docs the tag is the character's name and the view, such as `[viewer: Jean study legwear]`. Without a name, the tag covers every character named in that sentence or table.
+
+| Shot | Link | Game version or date | Lighting |
+|---|---|---|---|
+| study figure, not in-game: whole figure from the front, about 1,700 px tall, all eighteen. Proportions and landmarks were read from the phoshco model-viewer, Zhongli's from Games Fashion Archive; colour shares from Games Fashion Archive | no link | Captured 2026-12-26 and 2026-12-27. Game version of the models unverified | Flat camera, bind pose. For colour: even viewer light |
+| study head, not in-game: head from the front. Hu Tao, Jean, Arlecchino, Yelan, Wriothesley, Zhongli. Source: phoshco model-viewer | no link | Same | The viewer's own light |
+| study legwear, not in-game: trousers, shorts or skirt by itself, two or three sides. Hu Tao, Jean, Zhongli, Diluc, Tartaglia, Arlecchino, Yelan, Keqing, Kazuha, Itto, Dehya, Xiao, Mavuika, Alhaitham, Furina, Clorinde. Source: Games Fashion Archive | no link | Same | Two-tone light and outlines added for the study |
+| study footwear, not in-game: boots or shoes by themselves. Hu Tao, Jean, Zhongli, Diluc, Tartaglia, Arlecchino, Keqing, Wriothesley, Eula, Dehya, Furina, Clorinde. Source: Games Fashion Archive | no link | Same | As above |
+| study coat, not in-game: coat or jacket by itself, front and back. Hu Tao, Jean, Zhongli, Diluc, Tartaglia, Arlecchino, Yelan, Itto, Wriothesley, Furina. Source: Games Fashion Archive | no link | Same | As above |
+| study glove, not in-game: gloves or hands. Jean, Zhongli, Diluc, Tartaglia, Arlecchino, Keqing, Wriothesley, Clorinde. Source: Games Fashion Archive | no link | Same | As above |
+| study close-up, not in-game: parts of a garment, enlarged. Either viewer | no link | Same | Mixed; used for painted detail only |

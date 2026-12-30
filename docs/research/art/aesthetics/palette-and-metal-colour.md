@@ -2,7 +2,7 @@
 
 Status: Established. The findings are on the shape side: the colours painted into the textures, read from viewer sheets. Some hold for more characters than others: no pure black on seven of seven, khaki gold on six, and the palette structure on three in full and three in part. Only Amber's colours have been seen in-game.
 
-Checked on: Amber, Xilonen, Clorinde, Navia, Zhongli, Wriothesley, Valeriy.
+Checked on: Amber, Xilonen, Clorinde, Navia, Zhongli, Wriothesley, Valeriy. Main readings also for fifteen others, in the last table under "Per character".
 
 Candidates taken in: C6, C8, C16.
 
@@ -103,6 +103,34 @@ Metal. [doc: each character named, axes 8, 9 and 10]
 | Valeriy | silver `#A8AAAC`, `#B1B4B7`, `#ACAFB2`, `#AAB5BB` | near neutral | 2–9% | 67–73% | a few |
 | Wriothesley | silver `#6F6D71`, `#6A666E`, `#8C8C8C`, `#838283` | near neutral | 0–7% | 43–55% | 3–4 |
 
+Eighteen figures from the study captures, front view, below the chin. [viewer: study figure] They come from viewer B with even light, front view only. "Dark" is the share of the figure under 40% value and "light" the share above 75%, skin included. Each colour is followed by its share in percent. Skin and the smallest tones are left out, so a row does not add up to 100.
+
+| Character | Dark / light | Main readings, largest first |
+|---|---|---|
+| Hu Tao | 50 / 20 | coat `#393132` 43, hair `#6B5356` 18, pattern `#887C6B` 5, hair tips `#6E4345` 5, gold `#BEAC91` 3, red `#883D35` 2 |
+| Keqing | 34 / 29 | tights `#675451` 28, hair `#A8A9C1` 15, violet dress `#4E416C` 14, dark violet `#39334B` 11, ribbons `#879AD7` 9, gold `#C5AC90` 6, pleat `#807EE8` 4 |
+| Jean | 19 / 37 | white `#DFDFDF` 26, navy `#3C435A` 18, white in shade `#B7B4B8` 14, copper `#B7967E` 10, blue lining `#5B7FA0` 7 |
+| Eula | 44 / 32 | slate `#474B58` 45, white `#E3E5E5` 14, white in shade `#BABDC2` 11, hair and cape `#7FA9C4` 7, cream `#F1DFA9` 6, blue `#4C65A9` 5, gold `#B09E83` 3 |
+| Yelan | 50 / 24 | violet navy `#3E3A50` 38, fur `#BFC7D2` 16, blue `#4348A5` 10, sheer brown `#5E515D` 10, glove `#83737F` 5, gold `#A79A89` 4 |
+| Arlecchino | 60 / 7 | charcoal `#403E3E` 53, grey `#6D6D70` 9, dark red `#602526` 8, light grey `#A5A6AB` 8, jacket `#C2C6CD` 7, red lining `#7D2A2B` 6, bright red `#9D2828` 2 |
+| Mavuika | 53 / 29 | suit `#3B3938` 50, orange hair `#D88D5D` 16, yellow hair `#DEB676` 10, bronze `#8B7860` 4, dark red `#60302D` 4, red orange `#AD5039` 3 |
+| Dehya | 47 / 15 | leather `#3D3839` 43, gold `#B19874` 10, dark gold `#7E664F` 9, red scarf `#95343D` 8, bright red `#BD2C25` 5, orange `#D8815C` 3 |
+| Clorinde | 42 / 10 | skirt `#45454E` 43, cape `#5557A1` 14, white `#CECDD2` 12, gold `#887A6B` 10, dark blue `#45457B` 8, tights `#796A70` 8, gem `#37A5C4` under 1 |
+| Furina | 30 / 23 | navy `#313A61` 28, shorts `#3D4355` 19, royal blue `#3A4383` 11, bright blue `#5265AE` 8, metal `#8B8689` 5, pale blue `#7B9BBA` 2 |
+| Zhongli | 74 / 4 | black `#2F2D2E` 43, brown `#5E483D` 19, dark brown `#463630` 16, gold `#948268` 7, warm brown `#6F4A37` 5, cream `#CDC3B4` 4, amber `#CAA134` under 1 |
+| Diluc | 83 / 6 | black `#3F3D41` 75, brown lace `#584C45` 13, cream vest `#E2DAC7` 5, buckles `#927E6D` 3, red lining `#733B37` 1, hair `#BB5F3B` under 1 |
+| Tartaglia | 36 / 7 | grey `#938D92` 24, boots `#433E41` 24, grey in shade `#736B6D` 17, light grey `#ABA6A9` 8, wine `#4F3436` 8, white `#E2E1E1` 7, red `#7A312C` 5 |
+| Wriothesley | 76 / 1 | black `#3B3C42` 47, wine `#51323B` 26, grey `#64616B` 21, red `#693741` 3, silver `#8E8B8E` 2 |
+| Alhaitham | 64 / 6 | green black `#3D4646` 49, lining `#877D69` 14, teal cape `#33575F` 10, gold `#C7B594` 8, light teal `#407175` 6, bright teal `#62C0CF` 1, neon green `#7BC148` under 1 |
+| Arataki Itto | 57 / 16 | black `#403E3D` 42, trousers `#5D5B60` 20, ochre lining `#BD9B77` 7, dark ochre `#8C7157` 6, red `#793632` 3, violet `#684A7A` 3, copper `#C0773F` under 1 |
+| Kazuha | 55 / 19 | coat `#393030` 31, brown trousers `#523C3A` 20, red `#BB392E` 9, shirt `#CBC1B9` 8, orange `#D16E4F` 6, dark red `#84302D` 6, pale orange `#DDA075` 6 |
+| Xiao | 32 / 29 | dark violet `#39324B` 14, teal `#5FA0AF` 13, black `#423B40` 13, navy `#424567` 13, pink panel `#D2A9A6` 11, violet `#7D6BB0` 6, gold `#AD9375` 6 |
+
+- The largest single reading is dark, at about 40% value or less, on sixteen of the eighteen. The other two are Jean, white, and Tartaglia, a mid grey level with his dark boots. [viewer: study figure]
+- The strong colour is small. The most saturated reading covers 10% of the figure or less on sixteen of the eighteen; the other two are Furina's royal blue at 11% and Xiao's teal at 13%. [viewer: study figure]
+- Gold stays the greyed khaki of the briefs on all nine whose gold was read: hue 31 to 39°, 18 to 34% saturation, 53 to 78% value. Yelan's is the greyest. Dehya's darker gold tone reads 29°, 37% and 49%. [viewer: study figure] Copper is a second metal: Jean's reads `#B7967E`, close to the gold, and Itto's `#C0773F`, far stronger at 67% saturation. [viewer: Jean study figure, Arataki Itto study figure]
+- Clorinde, Zhongli and Wriothesley are in both sets. Their main readings agree within a few points; the shares differ, because the earlier counts include the head and group the colours by role. [viewer: study figure] [doc: clorinde, axis 10] [doc: zhongli, axis 10] [doc: wriothesley, axis 10]
+
 Range:
 - **Gold against yellow.** Four characters carry both metal and a yellow or amber cloth or gem. On all four the metal is greyer than the readings named here:
   - Navia: gold 31–40% saturation, yellow skirt 54–57%, at nearly the same hue. Only the pale yellow rose on her hat, at 36%, is as grey as the metal. [doc: navia, axis 10]
@@ -172,6 +200,7 @@ Disagreements:
 - S10. [Pavel Kornev on Habr, frame capture of the mobile build](https://habr.com/en/articles/874866), in Russian.
 - S11. [Chang Ge and Danyang Chen, bachelor thesis in Game Design, 2023](https://www.diva-portal.org/smash/get/diva2:1765373/FULLTEXT01.pdf). Uses in-game observation, screenshots and official artwork, and does not say which one the colour estimates come from.
 - Character docs: [amber.md](../characters/amber.md), [xilonen.md](../characters/xilonen.md), [clorinde.md](../characters/clorinde.md), [navia.md](../characters/navia.md), [zhongli.md](../characters/zhongli.md), [wriothesley.md](../characters/wriothesley.md), [valeriy.md](../characters/valeriy.md).
+- Captures of the other characters: "Study captures" in [references/shots.md](../references/shots.md).
 - Viewer limits: [references/viewers.md](../references/viewers.md).
 
 Tool documentation is listed under each brief.

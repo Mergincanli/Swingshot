@@ -9,11 +9,11 @@ One `## ID. Statement` section per candidate, with these fields:
 - Side: shape (the model and its textures) or rendering (what the game's renderer adds)
 - Outcome: open; promoted, with a link to the doc; or dropped, with the reason
 - Holds for: how many of the characters checked
-- One line per character: Holds, Breaks or Not observable, a qualifier where needed, and the evidence tag
+- One line per character: Holds, Breaks or Not observable, a qualifier where needed, and the evidence tag. From C19 on, checked on the study captures, characters with the same outcome share a line
 
 IDs are never reused or renumbered.
 
-Characters checked so far: Amber, Xilonen, Clorinde, Navia, Zhongli, Wriothesley, Valeriy. In each character's line, `[viewer: ...]` and `[shot: ...]` use that character doc's own view and shot names, and `[doc: name, axis]` says where in the doc the evidence sits.
+Characters checked so far: Amber, Xilonen, Clorinde, Navia, Zhongli, Wriothesley, Valeriy for C1 to C18. The eighteen characters of the study captures, listed in [references/shots.md](../references/shots.md), for C19 to C26; Amber, Xilonen, Navia and Valeriy are not checked for those. In each character's line, `[viewer: ...]` and `[shot: ...]` use that character doc's own view and shot names, and `[doc: name, axis]` says where in the doc the evidence sits.
 
 ## C1. Stitches, seams, creases and trim edges are painted into the base-colour texture
 
@@ -239,7 +239,7 @@ Characters checked so far: Amber, Xilonen, Clorinde, Navia, Zhongli, Wriothesley
 ## C18. Build: about seven head-heights tall with shoes included, legs a little over half the height
 
 - Side: shape
-- Outcome: promoted to [body-build.md](body-build.md), as two builds, one for women and one for men
+- Outcome: promoted to [body-build.md](body-build.md), as two builds, one for women and one for men. Fifteen characters measured later with a flat camera are in that doc, not here
 - Holds for: 3 of 7, and 1 in part; 3 break on head-heights. The four women hold or hold in part; the three men break. Adult builds only
 - Amber: Holds. 6.9 head-heights; legs, crotch to sole, 54%. [viewer: A Front] [doc: amber, axis 1]
 - Xilonen: Holds. 7.4 head-heights including platform shoes; legs, crotch to sole, 56%. [viewer: A Front] [doc: xilonen, axis 1]
@@ -248,3 +248,70 @@ Characters checked so far: Amber, Xilonen, Clorinde, Navia, Zhongli, Wriothesley
 - Zhongli: Breaks on head-heights: about 8.4, between 8.2 and 8.6. Holds on legs: the trouser legs part 53% of the height above the soles. [viewer: A Front] [doc: zhongli, axis 1]
 - Wriothesley: Breaks on head-heights: about 7.7, between 7.5 and 7.9, with tall hair and thick soles in the count. Leg length is Not observable under loose trousers. [viewer: A Front] [doc: wriothesley, axis 1]
 - Valeriy: Breaks on head-heights: between 8.3 and 9.0, with flat hair. Leg length is Not observable under the coat. [viewer: A Front, A Side] [doc: valeriy, axis 1]
+
+## C19. Folds are few: each is a painted wedge that starts at a seam, a fastening or the outline, and bunching is cut into the outline
+
+- Side: shape
+- Outcome: promoted to [trousers-shorts-and-skirts.md](trousers-shorts-and-skirts.md); the painting itself is in [painted-lines-and-fold-shapes.md](painted-lines-and-fold-shapes.md)
+- Holds for: 16 of 16 in the legwear, none of which has a fold along the thigh
+- Folds at the knee, the crotch, the hip or the hem only: Hu Tao, Jean, Zhongli, Tartaglia, Arlecchino, Mavuika, Alhaitham, Arataki Itto, Kazuha, Furina, Clorinde. [viewer: study legwear]
+- No fold that stands out: Yelan, Xiao, Diluc, Dehya, Keqing. [viewer: study legwear]
+- Steps in the outline: Zhongli, Tartaglia, Arlecchino, Diluc, Alhaitham, Itto and Xiao. Jean, Mavuika and Yelan, in skin-tight cloth, have none. [viewer: study legwear]
+- Not checked: Eula and Wriothesley, whose legwear was not captured by itself.
+
+## C20. Where one garment lies over another, its shadow is painted on the garment below, with a clean edge
+
+- Side: shape
+- Outcome: promoted to [trousers-shorts-and-skirts.md](trousers-shorts-and-skirts.md)
+- Holds for: 9 of 16
+- Holds: Jean, Tartaglia, Diluc, Alhaitham, Xiao, Dehya, Itto, Furina, Hu Tao. [viewer: study legwear]
+- Not seen: Zhongli, Arlecchino, Mavuika, Yelan, Keqing, Kazuha, Clorinde. Some of them have a soft change of colour in the same place, without an edge. [viewer: study legwear]
+
+## C21. A boot is a wide top, a plain shaft and a strong foot, and toe, sole and heel share one accent
+
+- Side: shape
+- Outcome: promoted to [boots-and-shoes.md](boots-and-shoes.md)
+- Holds for: 6 of 8 boots for the wide top; 7 of 16 characters for the shared accent
+- Wide top: Jean, Wriothesley, Dehya, Clorinde, Tartaglia, Diluc. Breaks on Eula, whose boot fits the thigh, and on Arlecchino, whose shaft is straight. [viewer: study footwear]
+- Shared accent: Jean, Dehya, Clorinde, Arlecchino, Alhaitham, Eula, Wriothesley. [viewer: study footwear] [viewer: study legwear]
+
+## C22. A coat is tight to the waist and opens below it into separate panels, with a lining that is a second design and cuffs wider than the arm
+
+- Side: shape
+- Outcome: promoted to [coats-sleeves-and-gloves.md](coats-sleeves-and-gloves.md)
+- Holds for: 7 of 9 in full
+- Holds: Hu Tao, Zhongli, Jean, Diluc, Tartaglia, Furina, Wriothesley. Zhongli's front lining is unsettled, because the two viewers disagree. [viewer: study coat]
+- Holds in part: Arataki Itto, whose coat hangs open at the waist and has wide sleeves without a cuff. [viewer: study coat]
+- Breaks: Arlecchino, whose jacket ends above the waist and has no panels. [viewer: study coat]
+
+## C23. The brightest colour is tucked inside pleats, slits, linings, heels and soles
+
+- Side: shape
+- Outcome: promoted to [trousers-shorts-and-skirts.md](trousers-shorts-and-skirts.md); the list over all garments is in [ornament-and-garment-edges.md](ornament-and-garment-edges.md)
+- Holds for: 13 of 18
+- In the legwear: Itto, Keqing, Kazuha, Clorinde. [viewer: study legwear] In the footwear: Eula, Furina, Yelan, Zhongli. [viewer: study footwear] In the coat lining: Hu Tao, Diluc, Wriothesley, Arlecchino. Inside the cuff and the coat tail: Tartaglia. [viewer: study coat]
+- Not seen: Jean, whose coat lining is only a lighter blue, Dehya, Xiao, Mavuika, Alhaitham. [viewer: study legwear] [viewer: study coat]
+
+## C24. A column of ornament runs down the outer leg and gets smaller on the way
+
+- Side: shape
+- Outcome: promoted to [trousers-shorts-and-skirts.md](trousers-shorts-and-skirts.md)
+- Holds for: 5 of 11 in trousers or leggings
+- Holds: Jean, Arlecchino, Yelan, Alhaitham, Mavuika. [viewer: study legwear]
+- Not seen: Zhongli, Tartaglia, Itto, Xiao, Diluc, Dehya. [viewer: study legwear]
+
+## C25. A strap is painted as dark line, light line, flat colour, darker strip, with a dark band on the surface under it
+
+- Side: shape
+- Outcome: promoted to [painted-lines-and-fold-shapes.md](painted-lines-and-fold-shapes.md)
+- Holds for: 1 in full, 3 in part; the other characters were not checked for the full order
+- Holds: Hu Tao, on the red band of the sock. [viewer: Hu Tao study close-up]
+- Holds in part: Tartaglia, light line above and dark line below on the boot straps; Wriothesley, light upper edge, dark lines and a dark band on the boot below the strap; Dehya, dark edge lines and a dark band below on the crossed straps. [viewer: study close-up] [viewer: Dehya study legwear]
+
+## C26. One or two pale, hard-edged painted shapes decide whether a surface looks shiny or matt
+
+- Side: shape
+- Outcome: promoted to [boots-and-shoes.md](boots-and-shoes.md)
+- Holds for: 3 with hard-edged shapes, 3 with a soft patch
+- Hard-edged: Arlecchino, Yelan, Wriothesley. Soft: Furina, Hu Tao, Zhongli. [viewer: study footwear] [viewer: study close-up]
+- Seen in both viewers on Arlecchino only. On the others the viewer's own light may add to it. [viewer: Arlecchino study close-up]

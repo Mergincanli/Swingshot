@@ -2,7 +2,7 @@
 
 Model viewers used for viewer sheets, and how each differs from the game. Read this before using a viewer sheet. Update it whenever a sheet is checked against an in-game shot.
 
-One `## Viewer name` section per viewer, with these fields:
+One `## Viewer name` section per viewer, with these fields, and one section at the end for captures drawn with a flat camera:
 
 - Link:
 - Views it gives:
@@ -30,7 +30,7 @@ Called viewer A in the character docs. Lines that start with a character's name 
 - Not reliable for:
   - Pose. It shows the bind pose only. Against the idle pose in-game, that widens the outline of sleeves and hair. [viewer: A Front] [shot: ingame-front]
   - Xilonen: the tail sticks straight out behind, where the other viewer shows it hanging. Which of the two is the model's rest pose is unverified. [viewer: A Side, B side]
-  - Outline. It draws none. [viewer: A Front]
+  - Outline. It draws none on the seven characters above. [viewer: A Front] On Hu Tao's page it does draw one, thin and dark red-brown; on Jean's page it draws none. [viewer: Hu Tao study close-up, Jean study close-up] So its outline differs per character and is not evidence.
   - Shading. It adds soft gradients of its own: on the face, as a pale band across the back of the hair, and as a cool lilac tone, about `#D0CED8`, on one side of the white boots. [viewer: A Face, A Back of Head, A Front] In-game, both boots sample at one flat value across their width. [shot: ingame-front]
   - Colour values. It agrees with the Games Fashion Archive viewer on hue but reads darker. [viewer: A Front, B front] The in-game colours are darker and more saturated than both viewers. [shot: ingame-front]
   - Xilonen: the brightness relation flipped. Here it reads brighter than the other viewer, skin `#F7C4AA` against `#E1B299`, while the hues still agree. Neither viewer is a reference for brightness. [viewer: A Front, B front]
@@ -98,3 +98,24 @@ Called viewer B in the character docs. Lines that start with a character's name 
   - Zhongli: 7.6 head-heights against 8.4 in the phoshco Front view, a ratio of about 0.90. [viewer: B front, A Front]
   - Wriothesley: 6.9 head-heights against 7.7 in the phoshco Front view, again a ratio of about 0.90. [viewer: B front, A Front] Over six characters the ratio has run from 0.83 to 0.96, always below 1. [inferred]
 - Checked against: `ingame-front` and `ingame-back`, YouTube playthrough footage captured by Mustafa, in [characters/amber.md](../characters/amber.md). No other character has an in-game shot yet, so their lines compare the two viewers with each other only.
+
+## Drawn with a flat camera
+
+Both viewers are web pages that hold the model as a 3D scene. For the study captures of December 2026 the scene was drawn from inside the page with a camera placed far away and a narrow angle of view, about 12.6 degrees, which comes close to an orthographic view. The captures are listed under "Study captures" in [shots.md](shots.md).
+
+- Reliable for:
+  - Proportions. Drawn this way, the two viewers give the same proportions for the same character. Compared side by side on Jean, Keqing, Eula, Diluc, Kazuha and Mavuika. [viewer: study figure] The difference between the viewers' own views is therefore a matter of camera, not of model. [inferred]
+  - Single garments. Games Fashion Archive can show one garment by itself, so what an upper layer hides can be seen, and its textures are the sharper of the two. [viewer: study legwear] [viewer: study coat]
+- Not reliable for:
+  - Light and outlines. The two-tone light, the hard shadows and the outlines on the study captures were added for the study. They come from neither viewer nor from the game. The study heads keep the phoshco viewer's own light.
+  - Skin in Games Fashion Archive. Most full figures show grey or violet skin there. [viewer: study figure]
+- Measurements: Yes, to about 0.2 to 0.3 head-heights. The figures are about 1,700 px tall.
+
+How far each viewer's own view is off, on the two men measured all three ways:
+
+| Character | phoshco Front view | Flat camera | Games Fashion Archive front |
+|---|---|---|---|
+| Zhongli | 8.4 | 8.0 | 7.6 |
+| Wriothesley | 7.7 | 7.3 | 6.9 |
+
+[viewer: A Front, B front] [viewer: study figure] On these two the phoshco view reads about 5% too high and the other viewer about 5% too low. Head-heights in the character docs were read from the viewers' own views and have not been corrected.

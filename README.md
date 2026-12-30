@@ -4,6 +4,53 @@ High skill 3rd person game.
 
 One repo. Research in, product out. Research describes what other games do; production is what we make.
 
+Two games are being researched:
+
+- **Genshin Impact**, for how its characters look: shapes, clothing, colour, lines and shading.
+- **GunZ: The Duel**, for how its movement, sword fighting, blocking and shooting worked.
+
+The docs hold findings in our own words, with a source or a viewer reading behind them. There are no pictures, models or files from either game here.
+
+## Where things stand
+
+As of 28 December 2026. Every written doc is a draft until Mustafa has read it.
+
+| Part | State | Full list |
+|---|---|---|
+| Genshin look | 15 topics, 7 characters and one rendering report written. Enemies and regions not started | [Art index](docs/research/art/INDEX.md) |
+| GunZ mechanics | Version history and 6 systems written. Techniques and play styles not started | [Mechanics index](docs/research/mechanics/INDEX.md) |
+| Production briefs | None yet | [docs/briefs](docs/briefs) |
+| Decisions | None yet | [Decisions](docs/decisions.md) |
+| Blender files and web demo | None yet | [blender](blender), [web](web) |
+
+### Genshin Impact: how characters look
+
+| Topic | Docs |
+|---|---|
+| Body and head | [Body build](docs/research/art/aesthetics/body-build.md), [Face construction](docs/research/art/aesthetics/face-construction.md), [Eyes](docs/research/art/aesthetics/eyes.md), [Hair construction](docs/research/art/aesthetics/hair-construction.md) |
+| Clothing | [Coats, sleeves and gloves](docs/research/art/aesthetics/coats-sleeves-and-gloves.md), [Trousers, shorts and skirts](docs/research/art/aesthetics/trousers-shorts-and-skirts.md), [Boots and shoes](docs/research/art/aesthetics/boots-and-shoes.md), [Ornament and garment edges](docs/research/art/aesthetics/ornament-and-garment-edges.md) |
+| Colour and painted detail | [Palette and metal colour](docs/research/art/aesthetics/palette-and-metal-colour.md), [Painted lines and fold shapes](docs/research/art/aesthetics/painted-lines-and-fold-shapes.md) |
+| Light and lines added by the game | [Outlines](docs/research/art/aesthetics/outlines.md), [Face shading](docs/research/art/aesthetics/face-shading.md), [Shadow colour and self-shadowing](docs/research/art/aesthetics/shadow-colour-and-self-shadowing.md), [Rim light](docs/research/art/aesthetics/rim-light.md), [Hair highlights](docs/research/art/aesthetics/hair-highlights.md) |
+| Characters, one by one | [Amber](docs/research/art/characters/amber.md), [Xilonen](docs/research/art/characters/xilonen.md), [Clorinde](docs/research/art/characters/clorinde.md), [Navia](docs/research/art/characters/navia.md), [Zhongli](docs/research/art/characters/zhongli.md), [Wriothesley](docs/research/art/characters/wriothesley.md), [Valeriy](docs/research/art/characters/valeriy.md) |
+| Report | [How Genshin Impact renders its characters](docs/research/art/references/reports/2026-12-26-character-rendering.md) |
+
+Each topic and character doc opens with two short production briefs, one for Blender and one for Three.js / WebGPU. They are the quickest way in.
+
+### GunZ: The Duel: how it played
+
+| Topic | Docs |
+|---|---|
+| Which version we describe, and why | [Versions](docs/research/mechanics/versions.md) |
+| Systems | [Movement](docs/research/mechanics/systems/movement.md), [Animation cancel](docs/research/mechanics/systems/animation-cancel.md), [Melee](docs/research/mechanics/systems/melee.md), [Blocking](docs/research/mechanics/systems/blocking.md), [Ranged](docs/research/mechanics/systems/ranged.md), [Hit registration](docs/research/mechanics/systems/hit-registration.md) |
+| Terms and evidence tags | [Conventions](docs/research/mechanics/_conventions.md) |
+| Report | [First survey of sources](docs/research/mechanics/references/reports/2026-11-13-landscape.md) |
+
+### How sure a doc is
+
+- **Status** says whether it has been read: `draft`, then `reviewed`. Only Mustafa sets `reviewed`.
+- **Confidence** says how strong the evidence is. The two index files explain the scale each research uses.
+- Tags in square brackets, such as `[official]` or `[viewer: ...]`, show where a statement comes from. What is not known is written down as unknown, under "Open questions" where a doc has that section.
+
 ## Layout
 
 ```
@@ -19,14 +66,14 @@ docs/
       enemies/                one file per enemy type
       regions/                one file per region
       references/sources.md   every link used, with what it was used for
-      references/shots.md     links to in-game screenshots and viewer sheets, grouped by subject
+      references/shots.md     in-game screenshots, viewer sheets and study captures, grouped by subject; links where there is one
       references/viewers.md   model viewers used for viewer sheets, and how each differs from the game
       references/reports/     raw Research reports, saved unedited; never rewritten
     mechanics/                written only by the GunZ mechanics research
       INDEX.md                every doc, status, confidence, reference version
       _conventions.md         agreed vocabulary: version labels, evidence tags, importance scale, action names, doc formats; change only by agreement
       versions.md             version landscape: which builds exist, what differs, which one is the reference
-      systems/                game-wide rules, one file per system; explained once, linked from techniques. Starting set, may change after versions.md:
+      systems/                game-wide rules, one file per system; explained once, linked from techniques
         movement.md           dash, wall-run, wall-jump, air control, tumble
         animation-cancel.md   which actions interrupt which animations, and when
         melee.md              sword and dagger attacks, hitboxes, launch
@@ -75,7 +122,7 @@ Under `docs/research/`, a doc file exists only once it has been written. The nam
 
 ## Updating a brief
 
-Research doc changes → its Production Brief section is re-read → the matching file in `docs/briefs/` is updated by hand, with the research commit noted.
+When a research doc changes, its Production Brief section is read again, and the matching file in `docs/briefs/` is updated by hand, with the research commit noted.
 
 ## What does not belong here
 
