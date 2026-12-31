@@ -4,7 +4,7 @@ Reference version: IJJI
 Confidence: Low
 Status: draft
 
-First researched 2026-11-13, updated 2026-12-26. Confidence stays Low by the rule in `_conventions.md`, because most rows rest on one source, often the developer's own patch notes, and what `KR-MS` shipped is still Unknown. The parts the other docs lean on are firmer: the main timeline and lead on `IJJI` are Verified, and the comparison of the two client generations is Code. Mustafa confirmed the reference version on 2026-11-13.
+First researched 2026-11-13, updated 2026-12-30. Confidence stays Low by the rule in `_conventions.md`, because most rows rest on one source, often the developer's own patch notes, and accounts of what `KR-MS` shipped contradict each other (C5). The parts the other docs lean on are firmer: the main timeline and lead on `IJJI` are Verified, and the comparison of the two client generations is Code. Mustafa confirmed the reference version on 2026-11-13.
 
 ## How to read this doc
 
@@ -23,7 +23,7 @@ First researched 2026-11-13, updated 2026-12-26. Confidence stays Low by the rul
 3. From June 2013 to August 2026, players in North America and Europe had only private servers (`PS`), built from leaked files of two client generations, "1.0" (`L10`) and "1.5" (`L15`). [Verified]
 4. Hit registration is the build difference that sources agree on most: lead in `IJJI`, anti-lead added by `PS`, and a room option for either in `STEAM`. [Verified]
 5. `IJJI` itself changed client. Its first 1.5 update came on or just before 24 February 2011. Before that date `IJJI` was the older generation. [Single-source: S49]
-6. No source describes a change to movement or cancel rules between the official MAIET-era services. In code, the two client generations share the same movement rules and values, and the same cancel rules apart from two small points. [Code; `PS-RG` fork + `L15` mod]
+6. No source describes a change to movement or cancel rules between the official MAIET-era services. One Korean wiki tells of an early bug in slash shot that was fixed there (C18). [Single-source; `KR`] In code, the two client generations share the same movement rules and values, and the same cancel rules apart from two small points. [Code; `PS-RG` fork + `L15` mod]
 7. One rule in the code was built only for ijji: attacks that arrive from too far away are ignored. [Code; `L15` mod]
 8. Documented rule changes come mostly from Masangsoft's builds: `KR-MS` test channels without block directly after slash, and a run of `STEAM` patches on hit detection, input and weapon values. [Single-source each, mostly the developer]
 9. Competitive players have not settled on one build. They use ijji as the yardstick and disagree on lead versus anti-lead. [Community consensus]
@@ -35,15 +35,15 @@ First researched 2026-11-13, updated 2026-12-26. Confidence stays Low by the rul
 
 | Label | Build | Operator | Period | Hit registration | Tag and sources |
 |---|---|---|---|---|---|
-| `KR` | Korean service, MAIET era | MAIET, published on Netmarble | Closed beta planned for 18 to 25 Dec 2003 (S39). Open beta from 11 Feb 2004 (S40). Paid items from April 2004 (S41). Ended 14 Aug 2014 (S44) | Unknown. Peer to peer (S45) | Operator, 2004 start and 2014 end: Verified (S1, S22, S28, S40, S41, S44). Other dates: Single-source |
+| `KR` | Korean service, MAIET era | MAIET, published on Netmarble | Closed beta planned for 18 to 25 Dec 2003 (S39). Open beta from 11 Feb 2004 (S40). Paid items from April 2004 (S41). Ended 14 Aug 2014 (S44, S93) | Unknown. Peer to peer (S45) | Operator, 2004 start and 2014 end: Verified (S1, S22, S28, S40, S41, S44). Other dates: Single-source |
 | `INT` | International Edition, also called International GunZ or iGunz. An open beta that never left beta | MAIET | First beta by 2 June 2005 (S55). Still running in March 2007, after most players had left for ijji (S3). Shutdown date Unknown | Lead, if the 2007 guide's "all the same rules apply" covers it (S3) | Start in 2005: Verified (S1, S3, S55). Hit registration: Single-source |
 | `IJJI` | ijji GunZ, North America and Europe | NHN USA, ijji portal | Closed beta ended 17 Nov 2006, live 29 Nov 2006 (S1). First 1.5 update by 24 Feb 2011 (S49). Moved to Aeria in 2012 | Lead (S3, S11, S13) | Operator, start in Nov 2006 and lead: Verified (S1, S3, S11, S13, S22, S50). Exact days: Single-source |
 | `AERIA` | Aeria GunZ, continuation of the ijji service | Aeria Games | March 2012 (S1) or July 2012 (S53) to 31 May 2013 (S1, S54) | Lead (S13) | End date: Verified. Hit registration: Single-source |
 | `JP` | Japanese service. From Dec 2008 it was called GUNZWEI | CJ Internet Japan on Netmarble, then GameOn | Open beta 30 Sep 2005 (S56), official 21 Oct 2005 (S27), Netmarble service to end 8 Aug 2008 (S57). GUNZWEI from 17 Dec 2008 (S58) to 13 Oct 2010 (S59) | Lead in 2007 (S60) | Operators: Verified (S22, S56, S58, S66). Dates and lead: Single-source each |
 | `BR` | Brazilian service, titled The Duel | Level Up! Games | From July 2006 (S1). Ended 5 Aug 2011 (S61) | Unknown | Operator: Verified (S1, S22, S62). Dates: Single-source |
 | `IN` | Indian service | Level Up! Games | Closed beta from 14 April, year not shown (S62). Launch announced 22 June 2006 (S63). End Unknown | Unknown | Operator and 2006 start: Verified (S1, S22, S63) |
-| `LATAM` | GunZ Ultra, Latin America | Kaybo | In open beta by 27 Jan 2012, still running 27 Jan 2013 (S64). Later closed, date Unknown (S66) | Unknown | Existence and operator: Verified (S64, S65, S66). Dates: Single-source |
-| `KR-MS` | Korean relaunch | Masangsoft | First test 7 to 14 Jan 2016 (S47), second beta 28 Jan to 4 Feb 2016 (S14), service from 17 March 2016, 18:00 (S46). Still running 30 Sep 2024 (S26). Whether it runs now: Unknown | Unknown | Relaunch: Verified (S1, S28, S46). Dates: Single-source |
+| `LATAM` | GunZ Ultra, Latin America | Kaybo | In open beta by 27 Jan 2012, still running 27 Jan 2013 (S64). Later closed, date Unknown (S66). S93 places Kaybo in Spain | Unknown | Existence and operator: Verified (S64, S65, S66). Dates: Single-source |
+| `KR-MS` | Korean relaunch | Masangsoft | First test 7 to 14 Jan 2016 (S47), second beta 28 Jan to 4 Feb 2016 (S14), service from 17 March 2016, 18:00 (S46). S93 gives the same dates for the first test and the start. In June 2020 one of its servers had 75 players online (S93). Still running 30 Sep 2024 (S26). Whether it runs now: Unknown | Unknown | Relaunch: Verified (S1, S28, S46). First test and start: Verified (S46, S47, S93). The rest: Single-source |
 | `STEAM` | Steam release, marketed as Remastered | Masangsoft | Launch 13 Aug 2026, 17:00 PDT (S8). Test rounds and patches below. Since 19 Nov 2026 players in Korea join the same servers through their own launcher (S48) | Room option, lead or anti-lead (S37) | Verified (S6, S8, S37). Korean access: Single-source |
 
 `STEAM` is a live build that is still being patched. Write the date with every `STEAM` claim, for example "`STEAM`, patch of 9 Nov 2026".
@@ -119,7 +119,7 @@ FxP GunZ is one of the two servers a player recommended over `STEAM` in August 2
 
 The repository `fxpgunz/gunz-1.0`, which these docs read as the "`PS-RG` fork", carries the server's name on GitHub, but its README calls it a deliberately vulnerable server based on Refined Gunz. The live server says it is based on 1.5. No source links the two, so code from that repository must not be labelled `PS-FXP`. [Single-source each: R1, S68]
 
-Other servers named in sources: APEX: The Duel, in closed beta, where the match server checks hits against stored positions and movement stays with the client (S72); RealGunZ, anti-lead on by default and switchable by the room host (S32); gunz.vn, where a room tag turns anti-lead off (S33); DarkGunZ, ArticGamers and Hero Gamers (S2). [`PS`; Single-source each]
+Other servers named in sources: APEX: The Duel, in closed beta, where the match server checks hits against stored positions and movement stays with the client (S72); RealGunZ, anti-lead on by default and switchable by the room host (S32); gunz.vn, where a room tag turns anti-lead off (S33); DarkGunZ, ArticGamers and Hero Gamers (S2); a port of the game to the browser, reported finished on 23 March 2026 under the working name WebGunZ, maker and base not stated (S93). [`PS`; Single-source each]
 
 ### Labels added on 2026-12-26
 
@@ -136,7 +136,7 @@ GUNZWEI needs no label. Write `JP (GUNZWEI)` where the period matters.
 ### Names that cause confusion
 
 - "International GunZ" and "iGunZ" mean two things: MAIET's 2005 beta (`INT`) and the private server at igunz.net (`PS-IGZ`). [Verified: S3, S5, S19]
-- "Classic" in Korea is the name of a planned `KR-MS` rule set, not the original game (S14). [Single-source]
+- "Classic" in Korea is not the original game. It is the name of a `KR-MS` rule set planned in January 2016 (S14), and later of a channel with changed weight and movement speed (S93). [Single-source each]
 - "Remastered" is the Steam release (S1, S31, S48). [Verified; `STEAM`] The private server gunz.vn also calls its version "Remastered" (S33). [Single-source; `PS`]
 - "GunZ Ultra" is the Latin American service, not an edition of the game. [Verified: S64, S66]
 - GunZ 2: The Second Duel is a separate sequel, not a build of this game (S1). It is out of scope. [Single-source]
@@ -144,7 +144,7 @@ GUNZWEI needs no label. Write `JP (GUNZWEI)` where the period matters.
 
 ### Date conflicts
 
-- **Korean start.** Korean press and MAIET's chief executive give February 2004 (S40, S41). June 2003 (S1) and June 2004 (S2) have no Korean source behind them. S2 links to S1's article, so it is not an independent source.
+- **Korean start.** Korean press and MAIET's chief executive give February 2004 (S40, S41). June 2003 (S1) and June 2004 (S2) have no Korean source behind them. S2 links to S1's article, so it is not an independent source. S93 counts a million members in June 2004, four months after the opening, which fits February; one of its footnotes says 2003.
 - **`INT` start.** June 2005 (S1) fits a forum post of 5 June 2005 that calls it "the first beta release" (S55). February 2005 is excerpt only (X6).
 - **ijji closed beta end.** 17 Nov 2006 (S1) or 15 Nov 2006 (X6, excerpt only).
 - **Move to Aeria.** March 2012 (S1), or July 2012 by the press release of 24 July 2012 (S53) and a second Wikipedia article (S88). Not reconciled.
@@ -184,7 +184,7 @@ The rules themselves are in [systems/movement.md](systems/movement.md).
 | # | Difference | Builds | Tag | Sources |
 |---|---|---|---|---|
 | M1 | The one source that compares services says all versions are "essentially the same in game mechanics" and the same rules apply to `INT` and `IJJI`. | `INT`, `IJJI`, MAIET-era services in general | Single-source | S3 |
-| M2 | No difference in dash, wall run, wall jump, tumble or air control was found. No text describes one, and the movement code of the two generations gives the same speeds, gravity, jump heights, wall angles and timers. | `L10` line and `L15` in code; the services by silence only | Code; `PS-RG` fork + `L15` mod | R1, R2: ZMyCharacter.cpp, ZCharacter.cpp and their headers; S23 |
+| M2 | No difference in dash, gun dash, wall run, wall jump or air control was found. No text describes one, and the movement code of the two generations gives the same speeds, gravity, jump heights, wall angles and timers. | `L10` line and `L15` in code; the services by silence only | Code; `PS-RG` fork + `L15` mod | R1, R2: ZMyCharacter.cpp, ZCharacter.cpp and their headers; S23 |
 | M3 | The 9 Nov 2026 patch changed how movement data is updated and how frame intervals are handled in "environments running at 200 FPS or higher". What behaved differently before the patch is not stated. | `STEAM`, patch of 9 Nov 2026 | Single-source, developer | S7 |
 | M4 | Frame rate. (a) A forum moderator reported on 31 May 2011 that MAIET had added a frame limiter; which service got it is not stated (S51). (b) The `L15` mod has the option, and of its text files only the one for ijji names it: unlimited, 60, 120, 240. The code sets 67, 125 and 250. (c) A player recalled that slowing the client on ijji gave "a unfair advantage" (S52). (d) Private-server advice to cap at 250 or 333 is excerpt only (X4, X12). | (a) unclear; (b) `L15` mod; (c) `IJJI`; (d) `PS` | (a) and (c) Single-source; (b) Code; (d) excerpt only | S51, S52; R2 RealSpace2.cpp, XML/USA/strings.xml |
 | M5 | Camera lock during wall-run was removed for the second playtest. The older code locks the view there; see movement.md. | `STEAM`, from Dec 2025 | Single-source, developer | S9 |
@@ -199,11 +199,11 @@ The rules themselves are in [systems/animation-cancel.md](systems/animation-canc
 
 | # | Difference | Builds | Tag | Sources |
 |---|---|---|---|---|
-| C1 | K-style cancels exist in every MAIET-era build that a source describes, and MAIET left them in. A 2007 guide calls them "an oversight in the game's code" that MAIET then "programmed AROUND". Korean and Japanese press taught or described slash shot and butterfly in 2005 and 2006. | `KR`, `INT`, `IJJI`, `JP`, `BR` | Verified that MAIET-era builds had them, with one source per service: S89 `KR`, S90 `JP`, S3 `IJJI`, S91 `BR`. MAIET's stance: Single-source | S3, S21, S89, S90, S91 |
-| C2 | Conflict. (a) MAIET once shipped a fix for K-style and withdrew it after an outcry. S21 puts it in the first months after release, S77 in a February 2004 beta, S14 in the ijji years with a return after 24 to 48 hours. None names a source. (b) MAIET never patched K-style (X1, excerpt only). No patch note or press report of a fix was found. | `KR` or `IJJI` | Community consensus for (a), with no primary evidence and no agreed date | S14, S21, S77; X1 |
+| C1 | K-style cancels exist in every MAIET-era build that a source describes, and MAIET left them in. A 2007 guide calls them "an oversight in the game's code" that MAIET then "programmed AROUND". Korean and Japanese press taught or described slash shot and butterfly in 2005 and 2006. A Korean wiki says MAIET's own guidebook explained how to do such moves, and that this was all the support they got. | `KR`, `INT`, `IJJI`, `JP`, `BR` | Verified that MAIET-era builds had them, with one source per service: S89 `KR`, S90 `JP`, S3 `IJJI`, S91 `BR`. MAIET's stance: Single-source each | S3, S21, S89, S90, S91, S93 |
+| C2 | Conflict. (a) MAIET once shipped a fix for K-style and withdrew it after an outcry. S21 puts it in the first months after release, S77 in a February 2004 beta, S14 in the ijji years with a return after 24 to 48 hours. None names a source. (b) No patch and no balance change was ever aimed at K-style under MAIET; only a few bugs were fixed, such as one that made attacks faster. The first real change came with Masangsoft's relaunch (S93). No patch note or press report of a fix was found. | `KR` or `IJJI` for (a); `KR` for (b) | Community consensus for (a), with no primary evidence and no agreed date; Single-source for (b) | S14, S21, S77; S93 |
 | C3 | Planned "Masangsoft Server" rule set: block directly after slash removed, which the source labels "BF and DBF" (butterfly and double butterfly); the roughly 400 ms shooting delay after a slash shot made to vary by weapon; 3 seconds of invulnerability after spawn. | `KR-MS` (plan, Jan 2016) | Single-source (fan translation of a developer note) | S14 |
 | C4 | Planned "Classic Server" rule set: block directly after slash kept; animation delay after swap weapon reduced to 500 ms. A blog of March 2016 describes a classic mode with a longer swap delay "to nerf K-Style"; it links a thread about a possible remake and names neither Korea nor Masangsoft. | `KR-MS` (plan, Jan 2016) | Single-source each | S14; S24 |
-| C5 | What shipped in Korea: board posts describe a free channel where steps are blocked except butterfly and dagger steps and where reload cancelling does not work, and a classic channel where steps work. A wiki describes the reverse: a free channel that allows K-style and a classic channel with changed weight and movement speed. It also says Masangsoft later returned to the old version. The accounts are undated and not reconciled. | `KR-MS`, 2016 onward | Excerpt only | X1, X2 |
+| C5 | Conflict on what shipped in Korea. (a) A wiki: a free channel that allows K-style and a classic channel with changed weight and movement speed. By June 2020 the classic one was as good as abandoned, and after protests Masangsoft decided to return to the old version, date not given. (b) Board posts describe the reverse: a free channel where steps are blocked except butterfly and dagger steps and where reload cancelling does not work, and a classic channel where steps work. The posts are undated. Not reconciled. | `KR-MS`, 2016 onward | (a) Single-source; (b) excerpt only | S93; X2 |
 | C6 | The developer says K-style is kept ("maintain the iconic K-style gameplay"). A community guide says the butterfly sequence "has not changed". | `STEAM` | Single-source each | S10, S82 |
 | C7 | Reviewer reports that slash range was increased. Three players report that a blocked slash rarely or never stuns; two of them tie it to a low ping, below 30 or below 40. One blames the tick-rate change. | `STEAM`, 13 Aug to 21 Oct 2026* | Slash range: Single-source (S15). Missing stun: Community consensus (S15, two reviews; S83) | S15, S83 |
 | C8 | A 20 ms mouse-wheel delay was added for the second playtest. What it gates is not stated. | `STEAM`, from Dec 2025 | Single-source, developer | S9 |
@@ -216,6 +216,7 @@ The rules themselves are in [systems/animation-cancel.md](systems/animation-canc
 | C15 | A jump attack right after a charged dagger attack no longer breaks off. The heading limits it to female characters; the text does not. | `STEAM`, 24 Aug 2026 | Single-source, developer | S37 |
 | C16 | Conflict on the shotgun switch. One player says an "entire second" between shots has gone missing since ijji. Another says "It hasn't changed one bit" and that the client comes from the same 1.5 source as ijji's. Neither gives evidence. | `STEAM`, 9 Aug 2026*, before launch | Single-source each | S81 |
 | C17 | MAIET's only statement found on K-style is about the sequel: it would not be in GunZ 2, because it "holds many derivative problems". | MAIET, Nov 2011 | Single-source | S78 |
+| C18 | A bug in the first period of the service: in a slash shot or a half step the sword's motion was dropped and the gun fired a third faster. It was fixed. No date is given. | `KR` | Single-source | S93 |
 
 ### Weapon behaviour
 
@@ -233,7 +234,8 @@ The rules themselves are in [systems/ranged.md](systems/ranged.md) and [systems/
 | W8 | January 2016 Korean plan, for both rule sets: no level limit on weapons; gloves add ammo, rings add maximum weight, torso adds maximum HP, bottoms add AP. | `KR-MS` (plan) | Single-source | S14 |
 | W9 | Private servers edit items heavily: about 2,000 items on Freestyle GunZ in 2013. | `PS-FGZ` | Single-source | S18 |
 | W10 | The gun data of the two generations is nearly the same: 97 of 98 shared guns are equal in both, and 73 of the 76 guns in the ijji guide equal the fork's data. | `PS-RG` fork, `L15` mod, `IJJI` | Code; for the 73 guns Verified | S3, R1, R2; the comparison in ranged.md |
-| W11 | Revolvers send 70% of a body hit straight to HP in the fork. The mod does the same with its lead setting on and 60% with it off. Who chose the lower share is not stated. | `PS-RG` fork, `L15` mod | Code | R1, R2 ZItem.cpp, GetPiercingRatio |
+| W11 | Revolvers send 70% of a body hit straight to HP in the fork. The mod does the same with its lead setting on and 60% with it off. Who chose the lower share is not stated. A Japanese wiki of 2007 gives 72%, close to the higher one. | `PS-RG` fork, `L15` mod; `JP` | Code; Single-source for `JP` | R1, R2 ZItem.cpp, GetPiercingRatio; S60 |
+| W12 | The same wiki gives other HP shares than both code lines in two places: machine gun 33% to the body and 50% to the head, against 40% and 80%, and a shotgun's head hit 40%, against 20%. Whether the service differed or the wiki is off is not known. The other shares are within 5 points; see ranged.md. | `JP`, 2007; `PS-RG` fork, `L15` mod | Single-source; Code | S60; R1, R2 ZItem.cpp, GetPiercingRatio |
 
 ### Values
 
@@ -305,10 +307,12 @@ Three facts to keep in mind when using it:
 
 ## Open questions
 
+Checks that need a running game are parked since 2026-12-30: Mustafa does not run `STEAM` for now, so they wait for clips, screenshots or posts by other players.
+
 1. Which service did the `L10` source come from, the one Refined Gunz builds on? Forum posts tie two sets of server files to Brazil (S73, S74), not the source. Check: the first posts of the RaGEZONE thread for the 2007 source, which did not open (X3). Read only.
 2. Did ijji's own change of client on 24 February 2011 alter any movement, cancel or weapon rule? Code of both generations says no; no player report was found either way. Check: ijji footage of the same technique from before and after that date.
-3. Did MAIET ever ship and withdraw a K-style fix (C2)? Three posts say so and give three different periods. Check: open the NamuWiki page (X1) and paste the K-style section with its footnotes 2 and 3.
-4. What did the Korean relaunch ship, what do its channels do, and does it still run beside `STEAM` (C5)? Check: the same NamuWiki page, and the three Korean board posts (X2).
+3. Did MAIET ever ship and withdraw a K-style fix (C2)? Three posts say so and give three different periods. S93, a Korean wiki, says no patch was ever aimed at K-style. None of the four names a source. Check: a notice or news post of the time that announces the fix or its return.
+4. What did the Korean relaunch ship, what do its channels do, and does it still run beside `STEAM` (C5)? S93 answers the first two and names no source; the board posts say the reverse. Check: the three Korean board posts (X2).
 5. What did the `STEAM` anti-lead values between 0 and 100 do, what is the default now, and does the option cover slashes? Check: a screenshot of the room options with the tooltip.
 6. What is the `STEAM` tick rate, and what was it before (N10)? Check: ask in the official Discord's developer-notes channel.
 7. Which techniques behave differently on `STEAM` than on `IJJI` (C6, C7, C16, M6)? Text cannot settle this. Check: film slash range, block stun at a known ping, one butterfly and one shotgun switch on `STEAM`, and compare with a period ijji clip.
@@ -397,7 +401,7 @@ Twelve core files of R1, among them ZMyCharacter.cpp, ZCharacter.cpp, ZGame.cpp 
 | S57 | 4Gamer, 1 Aug 2008, in Japanese. https://www.4gamer.net/games/012/G001225/20080801054/ | `JP` | End of the Netmarble service, licence to GameOn |
 | S58 | 4Gamer, 17 Dec 2008, in Japanese. https://www.4gamer.net/games/012/G001225/20081217037/ | `JP (GUNZWEI)` | Start of GUNZWEI |
 | S59 | 4Gamer, 26 Aug 2010, in Japanese. https://www.4gamer.net/games/012/G001225/20100826009/ | `JP (GUNZWEI)` | End of GUNZWEI |
-| S60 | Japanese GunZ player wiki, last changed 5 Sep 2007. https://w.atwiki.jp/gunzwiki/pages/21.html | `JP` | Lead, distance to aim ahead |
+| S60 | Japanese GunZ player wiki, last changed 5 Sep 2007. https://w.atwiki.jp/gunzwiki/pages/21.html . Gun pages, read on 2026-12-30: https://w.atwiki.jp/gunzwiki/pages/39.html (revolver), and pages 42 (machine gun) and 43 (shotgun) of the same wiki | `JP` | Lead, distance to aim ahead; HP shares |
 | S61 | GameVicio, 20 June 2011, quoting Level Up!, in Portuguese. https://www.gamevicio.com/noticias/2011/06/depois-de-5-anos-the-duel-br-chega-ao-fim/ | `BR` | End of service |
 | S62 | MAIET news page, in Korean. https://www.maiet.co.kr/news/ | `BR`, `IN` | Contract with Level Up! of 11 Nov 2005, Indian closed beta |
 | S63 | AnimationXpress, 22 June 2006. https://www.animationxpress.com/games/level-up-announces-india-launch-of-gunz-the-duel/ | `IN` | Launch announcement |
@@ -430,14 +434,14 @@ Twelve core files of R1, among them ZMyCharacter.cpp, ZCharacter.cpp, ZGame.cpp 
 | S90 | 4Gamer, reader review, 2 Nov 2006, in Japanese. https://www.4gamer.net/review/rev_con/gunz/gunz.shtml | `JP` | Slash shot and butterfly |
 | S91 | Ultima Ficha, 7 Aug 2018, in Portuguese. https://ultimaficha.com.br/2018/08/07/gunz-the-duel-a-k-a-the-duel-no-brasil-e-seus-eternos-orfaos-frustrados/ | `BR` | K-style on the Brazilian service |
 | S92 | Sina Games, 18 July 2011, in Chinese. http://games.sina.com.cn/y/n/2011-07-18/1041514460.shtml | none | Licence for Taiwan, Hong Kong and Macau |
+| S93 | NamuWiki, "건즈 더 듀얼" (GunZ: The Duel), in Korean, page last edited 8 Dec 2026. https://namu.wiki/w/%EA%B1%B4%EC%A6%88%20%EB%8D%94%20%EB%93%80%EC%96%BC . Mustafa supplied the full text on 2026-12-30. It names no sources for what is used here | `KR`, `KR-MS`, `LATAM` | K-style under MAIET, early slash-shot bug, channels and dates of the relaunch, browser port |
 
 ### Not opened, seen as search excerpts only
 
-These refused the fetch. Do not file them in `references/sources.md` until someone has opened them. X9, X10 and X11 of the first version have been opened since and are now S35, S88 and S70.
+These refused the fetch. Do not file them in `references/sources.md` until someone has opened them. X9, X10 and X11 of the first version have been opened since and are now S35, S88 and S70. X1 is now S93.
 
 | ID | Page | What the excerpt said |
 |---|---|---|
-| X1 | NamuWiki, Korean-language article on GunZ: The Duel. https://namu.wiki/w/%EA%B1%B4%EC%A6%88%20%EB%8D%94%20%EB%93%80%EC%96%BC | Korean service history, channels, no K-style patch under MAIET, return to the old version |
 | X2 | Masangsoft Korean board posts: gz.masanggames.co.kr/GZ_BOARD5/1529266, www.masanggames.co.kr/GZ_BOARD3/1686267, nx.masanggames.co.kr/GZ_BOARD3/2826060 | Which channel allows steps, reload shot in each channel |
 | X3 | RaGEZONE threads: "[STEAM GUNZ] Steam GunZ Private Server Developement Blog" and the release thread of the 2007 source behind Refined Gunz | Peer-to-peer combat layer in the Steam client; origin of the 1.0 source |
 | X4 | Universe GunZ forum, thread 2346 (now redirects to the home page) | Frame-rate advice of 250 and 333 |
@@ -462,7 +466,7 @@ gunz-the-duel.wiki, gunztheduel.online and the ExitLag blog. They read as genera
 - A description in text of rule differences between the 1.0 and 1.5 clients.
 - An official statement that `STEAM` is or is not peer to peer, a tick-rate number, and the meaning of the anti-lead values.
 - Dates and changes of the 4th beta test, and change lists for the third and final tests. Searched in English, Korean, Japanese and Portuguese.
-- What the released `KR-MS` service did with steps, block after slash and swap delay, and whether it has closed.
+- What the released `KR-MS` service did with block after slash and swap delay, a firm account of its channels (C5), and whether it has closed.
 - A competitive body or top player naming a reference build.
 - Shutdown dates for `INT`, `IN` and `LATAM`.
 - Official services in mainland China, Vietnam, Thailand, Indonesia, Malaysia, Singapore, Turkey, Russia, Germany, France or Spain.

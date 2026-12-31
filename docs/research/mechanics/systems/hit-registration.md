@@ -4,7 +4,7 @@ Reference version: IJJI
 Confidence: Medium
 Status: draft
 
-Researched 2026-12-26. This doc says which player's computer decides that a hit counts, what it compares when it decides, and what players see when two computers disagree.
+Researched 2026-12-26, updated 2026-12-30. This doc says which player's computer decides that a hit counts, what it compares when it decides, and what players see when two computers disagree.
 
 Confidence is Medium: for guns, "the target's client decides" is Verified for `IJJI`, and most other rules are Code from two later builds. No `IJJI` build was read.
 
@@ -75,7 +75,7 @@ Who decides what, with lead:
 
 ### Slashes and blocks
 
-14. Every client holds an arriving slash back by 0.10, 0.15, 0.20 or 0.25 s for combo steps 1 to 4 before testing it. This includes the attacker's own client. Dagger stabs, launches, lunges and charged slashes are held back 0.15 s. [Code; `L15` mod, and `PS-RG` fork in "vanilla" rooms. ZGame.cpp, FilterDelayedCommand]
+14. Every client holds an arriving slash back by 0.10, 0.15, 0.20 or 0.25 s for combo steps 1 to 4 before testing it. This includes the attacker's own client. Dagger stabs, launches, lunges and charged slashes are held back 0.15 s. [Code; `L15` mod, and `PS-RG` fork in "vanilla" rooms. ZGame.cpp, FilterDelayedCommand] S19 says of the kodachi that its fourth slash takes long until it hits, so that the opponent is often in time to block. [Single-source; `JP`]
 15. The slash message carries a time and a position, but the test uses neither. It uses where the attacker stands and faces on the testing client when the hold-back ends. [Code; `L15` mod, and `PS-RG` fork in "vanilla" rooms. ZGame.cpp, OnPeerShot_Melee]
 16. Slash damage follows rule 7, so the target's client decides. A 2023 sword guide for duels on Freestyle GunZ describes the effect: by the time the opponent's client registers your slash, it lands on their block. [Code; `PS-RG` fork + `L15` mod. The effect: Single-source, `PS-FGZ`; S6]
 17. A wall between attacker and target stops the slash. R2 cuts the coordinates to whole units first. Its note says each client judges for itself and can get a slightly different result. [The wall test: Code; `PS-RG` fork + `L15` mod. The rounding and note: Code; `L15` mod only. R1: ZGame.cpp, CheckWall; R2: ZGame.cpp, IsWallBlocked]
@@ -103,7 +103,7 @@ Who decides what, with lead:
 ### Ping and lost connections
 
 29. The ping on the scoreboard is half the round trip between two players. It is measured every 3 s, and only while the scoreboard is open. [Code; `PS-RG` fork + `L15` mod. ZGame.cpp, OnPeerPong and PostPeerPingInfo]
-30. A player who sends nothing for more than 1 s gets a lost-connection icon and stands still on the other screens. [Code; `PS-RG` fork + `L15` mod. ZCharacter.cpp, CheckLostConn]
+30. A player who sends nothing for more than 1 s gets a lost-connection icon and stands still on the other screens. [Code; `PS-RG` fork + `L15` mod. ZCharacter.cpp, CheckLostConn] S23 describes a shorter stall: on a slow computer, taking a screenshot during a dash or a jump makes the player seem to teleport on the opponent's screen. [Single-source; `KR`]
 31. While that icon shows, neither player can hurt the other. [Verified that they cannot fight: S1 (`IJJI`), S5 (version unclear)]
 32. A ping of 999 means the two clients cannot reach each other, so neither can hit the other. The Japanese wiki says the same of a ping of 0. [Verified for 999: S2 (`IJJI`), S5, S19 (`JP`). For 0: Single-source, S19]
 33. Conflict on whether lag helps the lagging player. (a) It gives no advantage, because the lagging player's own hits fail too (S4). (b) Lagging players teleport, still hurt others and only go down once the lag stops (S7). Not reconciled. [Single-source each; versions unclear]
@@ -185,7 +185,7 @@ Spread, damage and weapon ranges belong in [ranged.md](ranged.md) and [melee.md]
   - One reviewer calls anti-lead opt-in and asks what 30 on the slider of that time means. [Single-source; `STEAM`, 15 Aug 2026; S16]
   - At setting 100, one player reports kills without hit sound or marker. [Single-source; `STEAM`; S18]
 - **`JP`, 2007:** lead, as on `IJJI`. The shooter sees the target where it was one ping ago and has to aim ahead (rules 24, 32, 35 and 36). The page says nothing about who decides a slash or a block. [Single-source; S19]
-- **`KR`, `INT`, `BR`, `IN`, `KR-MS`:** Unknown beyond versions.md. Searched in English, Korean and Japanese for a MAIET statement on how hits are judged. None was found.
+- **`KR`, `INT`, `BR`, `IN`, `KR-MS`:** Unknown beyond versions.md. Searched in English, Korean and Japanese for a MAIET statement on how hits are judged. None was found. S23, a long Korean wiki article, calls the guns hitscan and does not say who decides a hit.
 
 ## Techniques that depend on it
 
@@ -199,6 +199,8 @@ Lead shooting is itself a technique taught in S1, S2, S3 and S8. No doc is plann
 
 ## Open questions
 
+Checks that need a running game are parked since 2026-12-30: Mustafa does not run `STEAM` for now, so they wait for clips, screenshots or posts by other players.
+
 1. Did `IJJI` use these values? Check: name someone who kept an ijji client, or a private server known to run unmodified files.
 2. On `IJJI`, who decided a slash and a block? Only later code says, and S6 for `PS-FGZ`. Mustafa's memory (Version differences) does not settle it, because it is vague and mostly from spectating, where the screen shows a third client's own test (rule 39). Check: ijji-era sword footage recorded by one of the two fighters, not by a spectator. Look for a slash with a hit marker and no HP loss, and separately for a block that does not stun.
 3. Did a blocked target end the slash for everyone behind it, as in R2, or not, as in R1? Check: on any build, slash two opponents standing together while the nearer one blocks. Repeat with their places swapped.
@@ -209,8 +211,8 @@ Lead shooting is itself a technique taught in S1, S2, S3 and S8. No doc is plann
 8. Does block still fail to stun at low ping on `STEAM`? The reports found do not show whether the patch of 2 November changed it. Check: two players in the same region, one holding block and one slashing, 20 tries, with the ping on screen.
 9. Does lag help the lagging player (rule 33)? Text does not settle it.
 10. Does frame rate change hits? Nothing was found, and the code was not read for it.
-11. Two YouTube clips could show lead shooting at a known ping: n5svsMboxLI ("GunZ ping lag lead shooting guide - 100 ping") and ir-YSZrwvNc (70 ping). Check: watch where the crosshair sits when the target's HP drops, and note the build. Titles were seen in search results only.
-12. Pages that refused to open, as leads only: the wikifoundry "Leadshot" guide; RaGEZONE threads 842048, 867355, 929929 and 631371 on anti-lead; the UniverseGunz forum threads 9201 and 9235, one of which asks whether anti-lead applies to close combat; NamuWiki; GameFAQs boards. Check: open them in a browser and paste any line on who decides a hit.
+11. Two YouTube clips could show lead shooting at a known ping: n5svsMboxLI ("GunZ ping lag lead shooting guide - 100 ping") and ir-YSZrwvNc (70 ping). Check: watch where the crosshair sits when the target's HP drops, and note the build. Titles were seen in search results only. Mustafa was asked on 2026-12-30 where one had to aim at 100 ping and cannot say, it is too long ago.
+12. Pages that refused to open, as leads only: the wikifoundry "Leadshot" guide; RaGEZONE threads 842048, 867355, 929929 and 631371 on anti-lead; the UniverseGunz forum threads 9201 and 9235, one of which asks whether anti-lead applies to close combat; GameFAQs boards. Check: open them in a browser and paste any line on who decides a hit. NamuWiki was refused too and has been read since (S23). It has no such line.
 
 ## Sources
 
@@ -259,12 +261,13 @@ No file was read from start to end. These functions were:
 | S16 | Steam reviews, top rated, Aug 2026. https://steamcommunity.com/app/3139440/reviews/?browsefilter=toprated | forum | `STEAM` | No block stun below 30 ping; slider |
 | S17 | Masangsoft press release, 1 Dec 2025, on Games Press. https://www.gamespress.com/GunZ-The-Duel-Announces-Second-Global-Playtest | developer | `STEAM` | Slider 0 to 100 |
 | S18 | Steam discussion, "How Antilead works", 14 Sep, no year shown. https://steamcommunity.com/app/3139440/discussions/0/563667940587736552/ | forum | `STEAM` | Kills without marker |
-| S19 | Japanese GunZ wiki on atwiki, techniques page, last changed 5 Sep 2007. https://w.atwiki.jp/gunzwiki/pages/21.html | wiki | `JP`; the wiki's [top page](https://w.atwiki.jp/gunzwiki/) says it covers the Netmarble service | Lead, 0.2 s at around 100 ping; misses that look like hits; ping 999 or 0; narrow passages |
+| S19 | Japanese GunZ wiki on atwiki, techniques page, last changed 5 Sep 2007. https://w.atwiki.jp/gunzwiki/pages/21.html . Kodachi page, read on 2026-12-30: https://w.atwiki.jp/gunzwiki/pages/36.html | wiki | `JP`; the wiki's [top page](https://w.atwiki.jp/gunzwiki/) says it covers the Netmarble service | Lead, 0.2 s at around 100 ping; misses that look like hits; ping 999 or 0; narrow passages; fourth kodachi slash |
 | S20 | Steam news, patch notes of 2 Nov 2026. https://store.steampowered.com/news/app/3139440/view/719046160957835876 | developer | `STEAM` | Anti-lead ON or OFF; hit detection changed |
 | S21 | Steam news, known issue of 3 Nov 2026. https://store.steampowered.com/news/app/3139440/view/719046730650222719 | developer | `STEAM` | Wrong anti-lead default fixed |
 | S22 | Steam discussion in the GunZ 2 forum, "Is Anti-Lead an option?", 27 Feb 2014. https://steamcommunity.com/app/242720/discussions/0/558749190684404879/ | forum | `IJJI`, `AERIA`, `PS` | Hits registered on the receiver's client; no anti-lead on official servers |
+| S23 | NamuWiki, "건즈 더 듀얼" (GunZ: The Duel), in Korean, page last edited 8 Dec 2026. https://namu.wiki/w/%EA%B1%B4%EC%A6%88%20%EB%8D%94%20%EB%93%80%EC%96%BC . Full text supplied by Mustafa on 2026-12-30 | wiki | `KR`. Names no sources for its claims on play | Teleporting after a stall; guns called hitscan |
 
-All pages were read through a tool that returns a summary with short quotes, not the full text. Quoted wording was asked for word for word, but check it against the page before reusing it.
+All pages but S23 were read through a tool that returns a summary with short quotes, not the full text. Quoted wording was asked for word for word, but check it against the page before reusing it.
 
 ### Not opened
 
